@@ -3,6 +3,7 @@
   * **Symmetric / Asymmetric key algorithm** 대칭키와 비대칭 키란 무엇이며, 그 차이점에 대해서 설명하시오 
     * https://blog.naver.com/ehcibear314/221992210012
     * https://blog.naver.com/nine01223/221572807611
+    * https://blog.naver.com/roser111/221661634460
 
 * PKI 에 대해서 설명하시오 
   * **pki 구성 요소**
