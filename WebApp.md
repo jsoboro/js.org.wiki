@@ -26,23 +26,3 @@
 * 형상 관리 툴을 포함한 사용해 본 개발 도구
 * git / svn 차이
 
-## Security
-* Encryption Algorithm
-  * **Symmetric / Asymmetric key algorithm** 대칭키와 비대칭 키란 무엇이며, 그 차이점에 대해서 설명하시오 
-    * https://blog.naver.com/ehcibear314/221992210012
-
-* PKI 에 대해서 설명하시오 
-  * **pki 구성 요소**
-* https의 역할
-* SSL 
-  * SSL 의 동작 원리 (HTTPS Site에 접속하였을 때, 어떤 절차를 통해서 암호화된 통신을 수행하는지) 
-* cdn 에서 사용되는 보안장비는?
-* 최신 ddos 공격
-
-* ips / ids 차이
-* utm 에 탑재 되는 보안 모듈
-
-* syn flooding 막는 방법
-* udp flooding 의 공격 대상은
-* 웹 방화벽에 탑재되는 룰셋은?
-* SQL Injection 이란?
