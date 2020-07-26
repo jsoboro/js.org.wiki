@@ -16,9 +16,9 @@
 
 ## WebApp
 
-* web framework
+* Web Application Framework 에 대해서 설명하시오 
 
-* 3 tier web architecture에서 각각에 어떠한 보안 사항을 취할 수 있는지
+* **3-tier web architecture를 설계할 때 보안을 강화하기 위한 방안 **
 
 * web service traffic이 많아지면 어떻게 대응하겠는가
 
