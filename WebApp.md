@@ -1,7 +1,8 @@
 ## AppDev
 * Spring의 DI가 무엇인지?
 
-* compiler, interpreter 차이
+* Compile Language와 Interpreter Language 의 차이점 
+  * 각각 의 장단점
 
 * deadlock에 대한 설명
 
@@ -10,6 +11,8 @@
 * 만약 api에서 DB에 연결할 수 없다는 에러가 뜨면 어떻게 조치할 것인지
 
 * FIFO queue에 대한 설명(자료 구조)
+
+* CI/CD? 
 
 ## WebApp
 
