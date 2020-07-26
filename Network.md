@@ -5,11 +5,13 @@
 ## Protocol
 * MQTT와 CoAP의 차이점은?
 
-## IP
+## IP / DNS
 
 * IP란
 * IP Routing은 어떻게 이루어 지는지
 * IPv6는 무엇이고 왜 사용하는지
+* DNS의 구조 
+* DNS 쿼리를 실행하였을 때 어떤 과정을 통해서 IP를 받아오는가 (DNS 의 상세 동작원리) 
 
 *** 
 
