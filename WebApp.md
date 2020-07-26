@@ -1,7 +1,7 @@
 ## AppDev
 * Spring의 DI가 무엇인지?
 
-* Compile Language와 Interpreter Language 의 차이점 
+* **Compile Language와 Interpreter Language 의 차이점** 
   * 각각 의 장단점
 
 * deadlock에 대한 설명
