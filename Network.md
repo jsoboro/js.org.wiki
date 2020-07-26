@@ -1,6 +1,6 @@
 ## Bandwidth, Latency
-* Bandwidth 와 Latency 에 대한 각각의 의미
-* Latency 가 늘어나는 이유  
+* **Bandwidth 와 Latency 에 대한 각각의 의미와 차이점**
+  * Latency 가 늘어나는 이유  
 
 ## Protocol
 * MQTT와 CoAP의 차이점은?
