@@ -1,4 +1,4 @@
-* storage caching이란
+
 * **NAS/SAN**
   * SAN / NAS / DAS 에 대해서 각각 설명하시오 
   * SAN / NAS 에서 사용되는 프로토콜은?
@@ -7,5 +7,5 @@
  
 * 사용한 파일 시스템 종류 말해보기
 * RAID
- 
+* storage caching이란 
 * 자신이 Blog 를 운영한다고 가정했을 때, 해당 사이트의 용량이 초과되었을 때 어떻게 해결할 것인가
