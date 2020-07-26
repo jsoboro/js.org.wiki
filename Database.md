@@ -1,5 +1,9 @@
 * RDBMS/NoSQL 차이
 
+* DB 가용성에 대해서 설명
+
+* RAC가 무엇인가?
+
 * NoSQL 종류 
 
 * Hadoop의 Map-Redce 방식
