@@ -16,7 +16,7 @@
 
 ## WebApp
 
-* web- web framework
+* web framework
 
 * 3 tier web architecture에서 각각에 어떠한 보안 사항을 취할 수 있는지
 
