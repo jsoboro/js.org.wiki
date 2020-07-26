@@ -22,6 +22,9 @@
 
 * web service traffic이 많아지면 어떻게 대응하겠는가
 
+## Configuration Management
+* 형상 관리 툴을 포함한 사용해 본 개발 도구
+* git / svn 차이
 
 ## Security
 * Encryption Algorithm
