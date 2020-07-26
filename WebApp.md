@@ -25,11 +25,11 @@
 
 ## Security
 * Encryption Algorithm
-  * Symmetric / Asymmetric key algorithm 대칭키와 비대칭 키란 무엇이며, 그 차이점에 대해서 설명하시오 
+  * **Symmetric / Asymmetric key algorithm** 대칭키와 비대칭 키란 무엇이며, 그 차이점에 대해서 설명하시오 
     * https://blog.naver.com/ehcibear314/221992210012
 
 * PKI 에 대해서 설명하시오 
-  * (자주 출제) pki 구성 요소
+  * **pki 구성 요소**
 * https의 역할
 * SSL 
   * SSL 의 동작 원리 (HTTPS Site에 접속하였을 때, 어떤 절차를 통해서 암호화된 통신을 수행하는지) 
