@@ -22,7 +22,7 @@
 
 * OSI 7 layer 설명
 
-
+* load balance 원리 
 
 
 
