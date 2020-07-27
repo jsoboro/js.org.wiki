@@ -9,11 +9,13 @@
 ## IP / DNS
 
 * IP란
-* IP Routing은 어떻게 이루어 지는지
-* IPv6는 무엇이고 왜 사용하는지
+  * IP Routing은 어떻게 이루어 지는지
+  * IPv6는 무엇이고 왜 사용하는지
+  * https://www.digitalocean.com/community/tutorials/understanding-ip-addresses-subnets-and-cidr-notation-for-networking
 * DNS의 구조 
-* DNS 쿼리를 실행하였을 때 어떤 과정을 통해서 IP를 받아오는가 (DNS 의 상세 동작원리) 
-* https://www.digitalocean.com/community/tutorials/understanding-ip-addresses-subnets-and-cidr-notation-for-networking
+  * DNS 쿼리를 실행하였을 때 어떤 과정을 통해서 IP를 받아오는가 (DNS 의 상세 동작원리) 
+  * https://judo0179.tistory.com/37
+
 
 ## TCP/UDP
 * **TCP/UDP 차이?**
