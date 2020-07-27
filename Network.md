@@ -18,6 +18,7 @@
 * **TCP/UDP 차이?**
   * 영상 서비스에 TCP를 쓸지 UDP를 쓸지
 * tcp 에서 신뢰성 확보 방안은?
+  * https://evan-moon.github.io/2019/10/08/what-is-http3/
 
 *** 
 
