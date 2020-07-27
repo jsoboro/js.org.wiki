@@ -12,7 +12,6 @@
 
 * FIFO queue에 대한 설명(자료 구조)
 
-* CI/CD? 
 
 ## WebApp
 
@@ -24,5 +23,8 @@
 
 ## Configuration Management
 * 형상 관리 툴을 포함한 사용해 본 개발 도구
-* git / svn 차이
+* GIT / SVN 차이
+  * Centeralized Version Control System: SVN, 
+  * Distributed Version Control System: Git, Mecurial, Bazaar, Darcs
 
+* CI(Continuous Integration)/CD(Continuous Delivery/Deployment)
