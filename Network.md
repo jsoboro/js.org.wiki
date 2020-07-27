@@ -8,13 +8,15 @@
 
 ## IP / DNS
 
-* IP란
+* IP란 https://hyoje420.tistory.com/10
   * IP Routing은 어떻게 이루어 지는지
   * IPv6는 무엇이고 왜 사용하는지
   * https://www.digitalocean.com/community/tutorials/understanding-ip-addresses-subnets-and-cidr-notation-for-networking
 * DNS의 구조 
   * DNS 쿼리를 실행하였을 때 어떤 과정을 통해서 IP를 받아오는가 (DNS 의 상세 동작원리) 
   * https://judo0179.tistory.com/37
+* Network class에 대한 설명하시오 
+  * http://blog.daum.net/99lib/644
 
 
 ## TCP/UDP
@@ -35,8 +37,6 @@
 
 * vLAN
 * LAN에서 Host 끼리 어떻게 통신하는지 
-* Network class에 대한 설명하시오 
-
 * Private network 대역에 대해서 설명하시오 
   * Private network 대역은 어떤 특성을 가지고 있는가
 * CDN의 전송방식은?
