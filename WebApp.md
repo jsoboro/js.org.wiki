@@ -24,7 +24,7 @@
 ## Configuration Management
 * 형상 관리 툴을 포함한 사용해 본 개발 도구
 * GIT / SVN 차이
-  * Centeralized Version Control System: SVN, 
+  * Centeralized Version Control System: SVN, CVS
   * Distributed Version Control System: Git, Mecurial, Bazaar, Darcs
 
 * CI(Continuous Integration)/CD(Continuous Delivery/Deployment)
