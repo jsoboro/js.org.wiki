@@ -24,9 +24,9 @@
 * OSI 7 layer 설명
   * https://www.digitalocean.com/community/tutorials/an-introduction-to-networking-terminology-interfaces-and-protocols
 
-* load balance 원리 
-
-
+* load balancing 원리 
+  * https://m.post.naver.com/viewer/postView.nhn?volumeNo=27046347&memberNo=2521903
+  * https://jins-dev.tistory.com/entry/L4-L7-%EB%A1%9C%EB%93%9C%EB%B0%B8%EB%9F%B0%EC%8B%B1Load-Balancing-%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC
 
 * vLAN
 * LAN에서 Host 끼리 어떻게 통신하는지 
