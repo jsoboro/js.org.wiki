@@ -33,3 +33,5 @@
 * 일 이외 IT 관련 취미
 * 해당 포지션이 Hands-on도 많이 필요한 포지션인데 관련 준비가 되어있는지? 
 
+## Helpful Links.
+* https://docs.microsoft.com/ko-kr/azure/architecture/guide/architecture-styles/n-tier
