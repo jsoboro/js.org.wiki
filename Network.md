@@ -22,6 +22,7 @@
 *** 
 
 * OSI 7 layer 설명
+  * https://www.digitalocean.com/community/tutorials/an-introduction-to-networking-terminology-interfaces-and-protocols
 
 * load balance 원리 
 
