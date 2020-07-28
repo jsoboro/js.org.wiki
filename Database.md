@@ -1,7 +1,7 @@
 * **RDBMS/NoSQL 차이**
 
 * **DB 가용성에 대해서** 설명
-  * DB 가용성 확보 방안 (DB 가 full 인 경우 확보 방안)
+
 * RAC가 무엇인가?
   * https://seandb.tistory.com/entry/RAC%EC%9D%98-%EA%B0%9C%EB%85%90
     * Single Server: SPOF(Single Point Of Failure)
