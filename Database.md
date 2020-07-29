@@ -32,4 +32,5 @@
 
 ## Hadoop
 * 하둡의 가장 큰 특징
-* **Hadoop의 Map-Redce 방식**
+* **Hadoop의 Map-Reduce 방식**
+* https://blog.naver.com/sohyunst?Redirect=Log&logNo=221617253997
