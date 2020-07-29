@@ -1,6 +1,7 @@
 
 * **NAS/SAN**
   * SAN / NAS / DAS 에 대해서 각각 설명하시오
+    * http://blog.naver.com/neoonet/130187149301
   * SAN / NAS 의 차이?  
   * SAN / NAS 에서 사용되는 프로토콜은?
   * SAN Storage disk 의 성능이 임계치에 다다랐을 경우, 개선하기 위한 방안 
