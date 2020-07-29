@@ -9,7 +9,7 @@
     * OPS(Oracle Parallel Server): Active-Active, RAC Ping 문제점(Storage 거치고 Instance#2에서 조회 가능)
     * RAC(Real Application Cluster): Cache Fusion 기능(Storage 거치지않고 Instance로 가지고 올수 있고, 이로써 RAC Ping 문제점 해결), InterConnect 가 있어서 가능. 
   * https://byline.network/2019/04/18-53/
-
+    * 아쉽게도 AWS에서는 Oracle RAC 구성은 어려우나, 삼성에서 AWS 이전시 Oracle -> Postgre DB로 옮기면서 Shared Storage를 이용하여 자체 RAC 구성한 사례를 들었습니다. 
 
 * NoSQL 종류 
   * 사용해본 NoSQL 종류 
@@ -19,6 +19,7 @@
 * OLAP, OLTP 개념
 
 * DB 캐시 서버(왜 캐시를 사용하는지)
+  * Memcached, Redis 등이 있음. AWS 완전 관리형 Redis DB 캐시 서버 이용 가능하다고 알고 있습니다. 
 
 ## ETL과 EAI 차이? 
 * https://bcho.tistory.com/334 
