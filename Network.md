@@ -38,16 +38,22 @@
   * https://jins-dev.tistory.com/entry/L4-L7-%EB%A1%9C%EB%93%9C%EB%B0%B8%EB%9F%B0%EC%8B%B1Load-Balancing-%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC
 
 * vLAN
+
 * LAN에서 Host 끼리 어떻게 통신하는지 
+
 * Private network 대역에 대해서 설명하시오 
   * https://rcsecurity.tistory.com/4
   * Private network 대역은 어떤 특성을 가지고 있는가
   * https://itpassion.tistory.com/entry/VPN-Virtual-Private-Network
 
 * CDN의 전송방식은?
+  * https://ijbgo.tistory.com/32
+
 * RAID 구성방법들에 대해서 설명해봐라
   * https://blog.naver.com/appeal7712/221692120473
+
 * IOPS는 무엇인가?
+  * http://blog.naver.com/qortmdwn0918/220257416041
 
 
 
