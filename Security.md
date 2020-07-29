@@ -24,8 +24,11 @@
 
 ## Firewall
 * 웹 방화벽에 탑재되는 룰셋은?
-  * SQL Injection 이란?
+  * SQL Injection 
+  * XSS(Cross Site Scripting)
+  * https://blog.naver.com/web_sh/220841921809
 
+***
 
 ## Helpful Links.
 * https://kin.naver.com/qna/detail.nhn?d1id=1&dirId=110&docId=73649776&qb=cGtpIOq1rOyEsQ==&enc=utf8&section=kin&rank=2&search_sort=0&spq=0
