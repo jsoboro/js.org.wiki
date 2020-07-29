@@ -16,10 +16,15 @@
 * ips / ids 차이
 * utm 에 탑재 되는 보안 모듈
 
+## DDOS
 * syn flooding 막는 방법
-* udp flooding 의 공격 대상은
+  * https://blog.naver.com/yooka7710/221622465946
+* udp flooding 의 공격 대상은: DNS
+  * https://blog.naver.com/heeju5517/221873972049
+
+## Firewall
 * 웹 방화벽에 탑재되는 룰셋은?
-* SQL Injection 이란?
+  * SQL Injection 이란?
 
 
 ## Helpful Links.
