@@ -1,6 +1,12 @@
 * VM과 Container의 차이
+  * VM: 하드웨어 가상화
+  * Container: OS 레벨의 가상화
+  * https://bcho.tistory.com/805?category=731548
 
 * 하이퍼바이져란 그리고 그 종류는?
+  * 호스트 OS에서 다수의 게스트 OS를 돌리기 위한 플랫폼, 대표적으로 VMWare, VirtualBox.
+  * Full Virtualization / Paravirtualization 
+  * https://blog.naver.com/tommybee/221141977081
 
 * 만약 VM에 swap이 많이 발생하고 있다면 어떻게 조치를 취할 것인지
 
