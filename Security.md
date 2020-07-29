@@ -11,7 +11,9 @@
 * SSL 
   * SSL 의 동작 원리 (HTTPS Site에 접속하였을 때, 어떤 절차를 통해서 암호화된 통신을 수행하는지) 
 * cdn 에서 사용되는 보안장비는?
-* 최신 ddos 공격
+  * WAF(Web Application Firewall), 웹방화벽으로 웹서버를 보호. 
+
+
 
 * ips / ids 차이
 * utm 에 탑재 되는 보안 모듈
@@ -21,6 +23,8 @@
   * https://blog.naver.com/yooka7710/221622465946
 * udp flooding 의 공격 대상은: DNS
   * https://blog.naver.com/heeju5517/221873972049
+* 최신 ddos 공격? DDoS반사/증폭(Reflection/Amplification)공격
+  * https://aws.amazon.com/ko/blogs/korea/how-to-help-prepare-for-ddos-attacks-by-reducing-your-attack-surface/
 
 ## Firewall
 * 웹 방화벽에 탑재되는 룰셋은?
