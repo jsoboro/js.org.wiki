@@ -38,6 +38,7 @@
   * https://jins-dev.tistory.com/entry/L4-L7-%EB%A1%9C%EB%93%9C%EB%B0%B8%EB%9F%B0%EC%8B%B1Load-Balancing-%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC
 
 * vLAN
+  * https://blog.naver.com/cnsys2015/220720569216
 
 * LAN에서 Host 끼리 어떻게 통신하는지 
 
