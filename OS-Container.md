@@ -20,8 +20,10 @@
 
 * **Linux 서버가 부팅이 되지 않는 경우 해결 방안**
   * 파일시스템 손상시 부팅 안될경우가 가장 흔하며, Repair file system mode 로 진입하여 파일 시스템 점검 및 recovery. 
+  * 복구 모드(Rescue mode) 이용. 
 
 
-* GRUB 수행전 부트 로그는 어디에 기록되는지  
+* GRUB(부트로더) 수행전 부트 로그는 어디에 기록되는지  
+  * ROM-BIOS > /var/log/dmesg
  
 * 해당 로그나 커널덤프를 어디에서 확인할 수 있는지 
