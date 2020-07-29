@@ -4,6 +4,7 @@
     * http://blog.naver.com/neoonet/130187149301
   * SAN / NAS 의 차이?  
   * SAN / NAS 에서 사용되는 프로토콜은?
+    * https://ezrealdev.tistory.com/22
   * SAN Storage disk 의 성능이 임계치에 다다랐을 경우, 개선하기 위한 방안 
 * Host disk 를 모니터링 하기 위한 툴은 어떤게 있으며, 해당 툴을 통해 어떤 데이터를 수집할 수 있는지
  
