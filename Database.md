@@ -31,6 +31,7 @@
 * https://velog.io/@eeeclipse/%EC%9E%90%EC%82%B0%EA%B4%80%EB%A6%AC%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A0%88%EC%9D%B4%ED%81%AC-%EA%B5%AC%EC%B6%95%EA%B8%B0-001  
 
 ## Hadoop
-* 하둡의 가장 큰 특징
+* 하둡의 가장 큰 특징: HDFS 와 Map-Reduce
 * **Hadoop의 Map-Reduce 방식**
 * https://blog.naver.com/sohyunst?Redirect=Log&logNo=221617253997
+* https://blog.naver.com/jinty/221739140271
