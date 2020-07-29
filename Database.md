@@ -1,4 +1,6 @@
-* **RDBMS/NoSQL 차이**
+* **RDBMS/NoSQL**
+  * Structured / Relational Data 여부
+  * NoSQL 종류: Key-Value(Redis), Column, Document(MongoDB), Graph, Time-series(Prometheus, InfluxDB), Searchengine(Elasticsearch)
 
 * **DB 가용성에 대해서** 설명
 
@@ -11,15 +13,12 @@
   * https://byline.network/2019/04/18-53/
     * 아쉽게도 AWS에서는 Oracle RAC 구성은 어려우나, 삼성에서 AWS 이전시 Oracle -> Postgre DB로 옮기면서 Shared Storage를 이용하여 자체 RAC 구성한 사례를 들었습니다. 
 
-* NoSQL 종류 
-  * 사용해본 NoSQL 종류 
-  * NoSQL 사용 시 데이터 저장 장소는?
-
 
 * OLAP, OLTP 개념
 
 * DB 캐시 서버(왜 캐시를 사용하는지)
   * Memcached, Redis 등이 있음. AWS 완전 관리형 Redis DB 캐시 서버 이용 가능하다고 알고 있습니다. 
+  * 캐시는 어플리케이션 별 여러 유스 케이스 존재. 아키텍처 적으로 필요성을 설명하자면, 여러 분산 서버 간의 캐시 데이터의 동기화를 위한 솔루션이라고 생각. 
 
 ## ETL과 EAI 차이? 
 * https://bcho.tistory.com/334 
