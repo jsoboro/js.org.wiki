@@ -6,6 +6,7 @@
 ## Protocol
 * MQTT와 CoAP의 차이점은?
   * https://blog.naver.com/mds_datasecurity/221835518470
+  * https://roazium.tistory.com/90
 
 ## IP / DNS
 
