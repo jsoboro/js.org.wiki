@@ -41,6 +41,8 @@
 * LAN에서 Host 끼리 어떻게 통신하는지 
 * Private network 대역에 대해서 설명하시오 
   * Private network 대역은 어떤 특성을 가지고 있는가
+  * https://itpassion.tistory.com/entry/VPN-Virtual-Private-Network
+
 * CDN의 전송방식은?
 * RAID 구성방법들에 대해서 설명해봐라
 * IOPS는 무엇인가?
