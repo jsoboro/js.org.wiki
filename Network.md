@@ -11,6 +11,8 @@
   * https://roazium.tistory.com/90
 
 ## IP / DNS
+* IP / MAC 
+  * https://blockdmask.tistory.com/186?category=257298
 
 * IP란 https://hyoje420.tistory.com/10
   * IP Routing은 어떻게 이루어 지는지
