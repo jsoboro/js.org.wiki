@@ -59,7 +59,7 @@
 
 
 
-* CDN의 전송방식은?
+* CDN(Contents Delivery Network)의 전송방식은?
   * https://ijbgo.tistory.com/32
 
 * RAID 구성방법들에 대해서 설명해봐라
