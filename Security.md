@@ -18,12 +18,6 @@
 
 
 
-* IPS / IDS 차이
-* UTM(Unified Threat Management)에 탑재 되는 보안 모듈
-  * Antispam Filtering
-  * Content Filtering
-  * Web Filtering
-  * Antivirus
 
 ## DDOS
 * syn flooding 막는 방법
@@ -33,11 +27,21 @@
 * 최신 ddos 공격? DDoS반사/증폭(Reflection/Amplification)공격
   * https://aws.amazon.com/ko/blogs/korea/how-to-help-prepare-for-ddos-attacks-by-reducing-your-attack-surface/
 
-## Firewall
+## IPS/IDS/Firewall
 * 웹 방화벽에 탑재되는 룰셋은?
   * SQL Injection 
   * XSS(Cross Site Scripting)
   * https://blog.naver.com/web_sh/220841921809
+
+* IPS(Intrusion Preventing System) / IDS(Intrusion Detection System) 차이
+  * https://catchingitsecure.tistory.com/4
+
+* UTM(Unified Threat Management)에 탑재 되는 보안 모듈
+  * Antispam Filtering
+  * Content Filtering
+  * Web Filtering
+  * Antivirus
+
 
 ***
 
