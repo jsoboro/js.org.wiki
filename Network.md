@@ -24,6 +24,7 @@
 
 * DNS의 구조 
   * DNS 쿼리를 실행하였을 때 어떤 과정을 통해서 IP를 받아오는가 (DNS 의 상세 동작원리) 
+    * Local DNS -> Root DNS ( -> .com DNS ) 
   * https://judo0179.tistory.com/37
 * Network class에 대한 설명하시오 
   * http://blog.daum.net/99lib/644
