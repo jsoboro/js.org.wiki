@@ -43,6 +43,7 @@
   * https://blog.naver.com/cnsys2015/220720569216
 
 * LAN에서 Host 끼리 어떻게 통신하는지 
+  * https://blog.naver.com/w0427/220728950872
   * https://blog.naver.com/samsjang/220448714307
 
 * Private network 대역에 대해서 설명하시오 
