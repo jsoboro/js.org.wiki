@@ -62,8 +62,6 @@
 * CDN(Contents Delivery Network)의 전송방식은?
   * https://ijbgo.tistory.com/32
 
-* RAID 구성방법들에 대해서 설명해봐라
-  * https://blog.naver.com/appeal7712/221692120473
 
 * IOPS는 무엇인가?
   * http://blog.naver.com/qortmdwn0918/220257416041
