@@ -28,7 +28,7 @@
   * https://judo0179.tistory.com/37
 * Network class에 대한 설명하시오 
   * http://blog.daum.net/99lib/644
-
+  * CIDR / Subnet https://yagi815.tistory.com/171
 * Private network 대역에 대해서 설명하시오 
   * https://rcsecurity.tistory.com/4
   * Private network 대역은 어떤 특성을 가지고 있는가
