@@ -11,7 +11,7 @@
   * https://roazium.tistory.com/90
 
 ## IP / DNS
-* IP / MAC 
+* IP / MAC Address
   * https://blockdmask.tistory.com/186?category=257298
 
 * IP란 https://hyoje420.tistory.com/10
