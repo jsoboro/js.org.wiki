@@ -6,6 +6,8 @@
 * 하이퍼바이져란 그리고 그 종류는?
   * 호스트 OS에서 다수의 게스트 OS를 돌리기 위한 플랫폼, 대표적으로 VMWare, VirtualBox.
   * Full Virtualization / Paravirtualization 
+    * https://blog.naver.com/alice_k106/220218878967
+    * http://blog.naver.com/complusblog/220990379931
   * https://blog.naver.com/tommybee/221141977081
 
 * 만약 VM에 swap이 많이 발생하고 있다면 어떻게 조치를 취할 것인지
