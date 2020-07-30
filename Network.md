@@ -31,6 +31,7 @@
   * CIDR / Subnet 
     * https://yagi815.tistory.com/171
     * https://www.nakjunizm.com/2020/01/29/Cidr/
+    * https://blog.naver.com/leejaeyun95/221937328206
 * Private network 대역에 대해서 설명하시오 
   * https://rcsecurity.tistory.com/4
   * Private network 대역은 어떤 특성을 가지고 있는가
