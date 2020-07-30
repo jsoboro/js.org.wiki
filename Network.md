@@ -1,7 +1,9 @@
-## Bandwidth, Latency
+## Performance(Throughput / Bandwidth / Latency)
 * **Bandwidth 와 Latency 에 대한 각각의 의미와 차이점**
+  * https://blog.naver.com/timschel85/220975645799
   * Latency 가 늘어나는 원인
-  * http://blog.daum.net/endlessole/174
+    * http://blog.daum.net/endlessole/174
+    * http://www.terms.co.kr/latency.htm
 
 ## Protocol
 * MQTT와 CoAP의 차이점은?
