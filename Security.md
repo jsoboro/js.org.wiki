@@ -13,6 +13,7 @@
 * https의 역할
 * SSL 
   * SSL 의 동작 원리 (HTTPS Site에 접속하였을 때, 어떤 절차를 통해서 암호화된 통신을 수행하는지) 
+    * https://blog.naver.com/cogns84/220369370586
 * cdn 에서 사용되는 보안장비는?
   * WAF(Web Application Firewall), 웹방화벽으로 웹서버를 보호. 
 
