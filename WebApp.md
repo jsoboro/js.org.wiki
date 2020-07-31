@@ -3,6 +3,7 @@
 
 * **Compile Language와 Interpreter Language 의 차이점** 
   * 각각 의 장단점
+  * https://blankspace-dev.tistory.com/219
 
 * function을 사용하는 이유
 
