@@ -18,7 +18,7 @@
 ## WebApp
 
 * Web Application Framework 에 대해서 설명하시오 
-
+  * https://exifeedi.tistory.com/179
 * **3-tier web architecture를 설계할 때 보안을 강화하기 위한 방안**
 
 * web service traffic이 많아지면 어떻게 대응하겠는가
