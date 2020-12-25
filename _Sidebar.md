@@ -12,7 +12,7 @@
 <details open><summary>GCP</summary>
 
 * [[Solutions|Solutions]]
-* [[Case Study|CaseStudy]]
+* [[Case Studies|CaseStudy]]
   * [[Gaming|Gaming]]
   * [[IoT|IoT]]
   * [[AppDev|AppDev]]
