@@ -13,6 +13,7 @@
 
 * [[Solutions|Solutions]]
 * [[Case Study|CaseStudy]]
+  * [[Gaming|Gaming]]
   * [[IoT|IoT]]
 
 </details>
