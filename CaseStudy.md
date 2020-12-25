@@ -22,18 +22,32 @@
 
 ## [[Dress4Win|https://cloud.google.com/certification/guides/cloud-architect/casestudy-dress4win-rev2]]
 * Industry
+  * E-Commerce (Personal Wardrobe)
 * Current Environment
+  * On Premise
 * Migration Approach
+  * Phase wise. Dev + Test in 1st Phase. 
+  * DR in Cloud -> Hybrid Cloud. Rehost
 * Compute
+  * MIG with Custom Machine Type
+  * OS: Ubuntu LTS v16.04(Supported)
 * Storage & Database
+  * MySQL -> CloudSQL with PD Cluster
+  * Redis -> Memory Store/ Redis on GCE
+  * NAS -> Cloud Storage
 * Big Data
+  * Apache Hadoop -> DataProc
+  * Rabbit MQ -> Pub/Sub (Refactor) or Rabbit MQ on Compute Engine(GCE) which is Rehost(Lift & Shift)
 * Others
-* Proposed Architecture
+  * Stackdriver, Jenkins, Cloud Deployment Manager, Cloud VPN, DR
 
 ## [[TerramEarth|https://cloud.google.com/certification/guides/cloud-architect/casestudy-terramearth-rev2]]
 * Industry
+  * Heavy Equipment Manufacturer
 * Current Environment
+  * On Premise
 * Migration Approach
+  * Decrease unplanned vehicle downtime by moving to GCP
 * Compute
 * Storage & Database
 * Big Data
