@@ -15,6 +15,7 @@
 * [[Case Study|CaseStudy]]
   * [[Gaming|Gaming]]
   * [[IoT|IoT]]
+  * [[E-Commerce|Commerce]]
   * [[AppDev|AppDev]]
   * [[Serverless|Serverless]]
   * [[DevOps|DevOps]]
