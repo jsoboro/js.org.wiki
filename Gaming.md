@@ -5,6 +5,10 @@
 * https://cloud.google.com/solutions/gaming/cloud-game-infrastructure
 * https://cloud.google.com/docs/tutorials#gaming
 
+* MIG
+  * https://cloud.google.com/solutions/autoscaling-instance-group-with-custom-stackdrivers-metric
+
+
 ## Solutions
 * https://gcp.solutions/workload/Gaming
   * [[Real-Time AAA Game Servers|https://gcp.solutions/diagram/gaming-aaa-servers]]
