@@ -49,7 +49,15 @@
 * Migration Approach
   * Decrease unplanned vehicle downtime by moving to GCP
 * Compute
+  * Compute Engine with Custom Machine Type & BigQuery Access Scope enabled
+  * OS: Linux & Windows (2008 R2)
 * Storage & Database
+  * Gzip CSV File upload -> Cloud Storage
 * Big Data
+  * Data Warehouse -> BigQuery with ML
+  * Dataflow
+  * Pub/Sub
 * Others
+  * Backup Strategy (DR)
 * Proposed Architecture
+  * [[IoT based Architecture|https://gcp.solutions/diagram/iot-mqtt]]
