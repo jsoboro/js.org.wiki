@@ -1,3 +1,3 @@
-## Official Page
+## Official Site
 
 * https://gcp.solutions/
