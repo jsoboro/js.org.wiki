@@ -11,6 +11,7 @@
 </details>
 <details open><summary>GCP</summary>
 
+* [[Solutions|Solutions]]
 * [[Case Study|CaseStudy]]
   * [[IoT|IoT]]
 
