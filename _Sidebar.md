@@ -1,4 +1,4 @@
-<details open><summary>IT Infra</summary>
+<details open><summary>IT Infra General</summary>
 
 * [[General Interview Questions|general-interview-questions]]
 * [[WebApp|WebApp]]
@@ -9,5 +9,10 @@
 * [[Storage|Storage]]
 
 </details>
+<details open><summary>GCP</summary>
 
+* [[Case Study|CaseStudy]]
+  * [[IoT|IoT]]
+
+</details>
 
