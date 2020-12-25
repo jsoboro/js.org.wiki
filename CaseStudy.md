@@ -8,7 +8,7 @@
 * Migration Approach
   * Another cloud to GCP
 * Compute
-  * Managed Instance Group(MIG) + Autoscaled. 
+  * Managed Instance Group(MIG) w/ Autoscaling enabled
   * OS: Hardened Linux distro
 * Storage & Database
   * File Uploading -> Cloud Storage
