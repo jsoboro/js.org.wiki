@@ -7,7 +7,8 @@
   * https://cloud.google.com/solutions/jenkins-on-kubernetes-engine-tutorial
 * https://cloud.google.com/solutions/continuous-delivery-spinnaker-kubernetes-engine
 * https://cloud.google.com/solutions/distributed-load-testing-using-gke
-
+* https://cloud.google.com/solutions/application-deployment-and-testing-strategies
+  * https://cloud.google.com/solutions/implementing-deployment-and-testing-strategies-on-gke
 
 ## Solutions (https://gcp.solutions/workload/DevOps)
   * https://gcp.solutions/diagram/dt-jenkins
