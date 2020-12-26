@@ -3012,11 +3012,15 @@ D. Create a single G Suite account to manage users with one project for the
 development/test/staging environment and one project for the production environment.
 
 
+***
 
-NO.175 For this question, refer to the TerramEarth case study. To be compliant with European GDPR
+## NO.175 
+```
+For this question, refer to the TerramEarth case study. To be compliant with European GDPR
 regulation, TerramEarth is required to delete data generated from its European customers after a
 period of 36 months when it contains personal data. In the new architecture, this data will be stored
 in both Cloud Storage and BigQuery. What should you do?
+
 A. Create a BigQuery table for the European data, and set the table retention period to 36 months.
 For Cloud Storage, use gsutil to enable lifecycle management using a DELETE action with an Age
 condition of 36 months.
@@ -3029,3 +3033,4 @@ action with an Age condition of 36 months.
 D. Create a BigQuery time-partitioned table for the European data, and set the partition period to 36
 months. For Cloud Storage, use gsutil to create a SetStorageClass to NONE action with an Age
 condition of 36 months.
+```
