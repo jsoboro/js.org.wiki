@@ -82,14 +82,163 @@ F is correct because this improves system security by making it more resistant t
 
 ***
 
-## Sample Study#3. TerramEarth - Q2
+## Sample Study#3. TerramEarth - Q4
 ```
+Which of TerramEarth’s legacy enterprise processes will experience significant change as a result of increased Google Cloud Platform adoption?
+
+A. OpEx/CapEx allocation, LAN change management, capacity planning
+B. Capacity planning, TCO calculations, OpEx/CapEx allocation 
+C. Capacity planning, utilization measurement, data center expansion
+D. Data center expansion,TCO calculations, utilization measurement
 ```
 ### Feedback
+A is not correct because LAN change management processes don't need to change significantly. TerramEarth can easily peer their on-premises LAN with their Google Cloud Platform VPCs, and as devices and subnets move to the cloud, the LAN team's implementation will change, but the change management process doesn't have to.
+
+B is correct because all of these tasks are big changes when moving to the cloud. Capacity planning for cloud is different than for on-premises data centers; TCO calculations are adjusted because TerramEarth is using services, not leasing/buying servers; OpEx/CapEx allocation is adjusted as services are consumed vs. using capital expenditures.
+
+C is not correct because measuring utilization can be done in the same way, often with the same tools (along with some new ones). Data center expansion is not a concern for cloud customers; it is part of the undifferentiated heavy lifting that is taken care of by the cloud provider.
+
+D is not correct because data center expansion is not a concern for cloud customers; it is part of the undifferentiated heavy lifting that is taken care of by the cloud provider. Measuring utilization can be done in the same way, often with the same tools (along with some new ones).
+
+### References
+* https://assets.kpmg/content/dam/kpmg/pdf/2015/11/cloud-economics.pdf
 
 ***
 
-## Sample Study#3. TerramEarth - Q2
+## Sample Study#3. TerramEarth - Q5
 ```
+You analyzed TerramEarth’s business requirement to reduce downtime and 
+ found that they can achieve a majority of time saving by reducing customers’ wait time for parts. 
+You decided to focus on reduction of the 3 weeks’ aggregate reporting time. 
+Which modifications to the company’s processes should you recommend?
+
+A. Migrate from CSV to binary format, migrate from FTP to SFTP transport, and develop machine learning analysis of metrics.
+B. Migrate from FTP to streaming transport, migrate from CSV to binary format, and develop machine learning analysis of metrics. 
+C. Increase fleet cellular connectivity to 80%, migrate from FTP to streaming transport, and develop machine learning analysis of metrics.
+D. Migrate from FTP to SFTP transport, develop machine learning analysis of metrics, and increase dealer local inventory by a fixed factor.
 ```
 ### Feedback
+A is not correct because machine learning analysis is a good means toward the end of reducing downtime, but shuffling formats and transport doesn't directly help at all.
+
+B is not correct because machine learning analysis is a good means toward the end of reducing downtime, and moving to streaming can improve the freshness of the information in that analysis, but changing the format doesn't directly help at all.
+
+C is correct because using cellular connectivity will greatly improve the freshness of data used for analysis from where it is now, collected when the machines are in for maintenance. Streaming transport instead of periodic FTP will tighten the feedback loop even more. Machine learning is ideal for predictive maintenance workloads.
+
+D is not correct because machine learning analysis is a good means toward the end of reducing downtime, but the rest of these changes don't directly help at all.
+
+***
+
+## Sample Study#1. KirkGames- Q1
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Etc#1. 
+```
+
+Your company wants to deploy several microservices to help their system handle elastic loads. 
+Each microservice uses a different version of software libraries. 
+You want to enable their developers to keep their development environment 
+ in sync with the various production services. 
+Which technology should you choose?
+
+A. RPM/DEB
+B. Containers
+C. Chef/Puppet
+D. Virtual machines
+```
+
+### Feedback
+A is not correct because although OS packages are a convenient way to distribute and deploy libraries, they don't directly help with synchronizing. Even with a common repository, the development environments will probably deviate from production.
+
+B is correct because using containers for development, test, and production deployments abstracts away system OS environments, so that a single host OS image can be used for all environments. Changes that are made during development are captured using a copy on-write filesystem, and teams can easily publish new versions of the microservices in a repository.
+
+C is not correct because although infrastructure configuration as code can help unify production and test environments, it is very difficult to make all changes during development this way.
+
+D is not correct because virtual machines run their own OS, which will eventually deviate in each environment, just as now.
+
+***
+
+## Etc#2. 
+```
+
+Your company wants to track whether someone is present in a meeting room reserved for a scheduled meeting. 
+There are 1000 meeting rooms across 5 offices on 3 continents. 
+Each room is equipped with a motion sensor that reports its status every second. 
+You want to support the data ingestion needs of this sensor network. 
+The receiving infrastructure needs to account for the possibility 
+ that the devices may have inconsistent connectivity. 
+Which solution should you design?
+
+A. Have each device create a persistent connection to a Compute Engine instance and write messages to a custom application.
+B. Have devices poll for connectivity to Cloud SQL and insert the latest messages on a regular interval to a device specific table.
+C. Have devices poll for connectivity to Cloud Pub/Sub and publish the latest messages on a regular interval to a shared topic for all devices. 
+D. Have devices create a persistent connection to an App Engine application fronted by Cloud Endpoints, which ingest messages and write them to Cloud Datastore.
+```
+
+### Feedback
+A is not correct because having a persistent connection does not handle the case where the device is disconnected.
+
+B is not correct because Cloud SQL is a regional, relational database and not the best fit for sensor data. Additionally, the frequency of the writes has the potential to exceed the supported number of concurrent connections.
+
+C is correct because Cloud Pub/Sub can handle the frequency of this data, and consumers of the data can pull from the shared topic for further processing.
+
+D is not correct because having a persistent connection does not handle the case where the device is disconnected.
+
+### References
+* https://cloud.google.com/sql/
+* https://cloud.google.com/pubsub/
+
+***
+
+## Etc#3. 
+```
+Your company wants to try out the cloud with low risk. 
+They want to archive approximately 100 TB of their log data to the cloud
+ and test the serverless analytics features available to them there,
+ while also retaining that data as a long-term disaster recovery backup. 
+Which two steps should they take? (choose two)
+
+A. Load logs into BigQuery. 
+B. Load logs into Cloud SQL.
+C. Import logs into Cloud Logging.
+D. Insert logs into Cloud Bigtable.
+E. Upload log files into Cloud Storage.
+
+```
+
+### Feedback
+A is correct because BigQuery is a serverless warehouse for analytics and supports the volume and analytics requirement.
+
+B is not correct because Cloud SQL does not support the expected 100 TB. Additionally, Cloud SQL is a relational database and not the best fit for time-series log data formats.
+
+C is not correct because Cloud Logging is optimized for monitoring, error reporting, and debugging instead of analytics queries.
+
+D is not correct because Cloud Bigtable is optimized for read-write latency and analytics throughput, not analytics querying and reporting.
+
+E is correct because Cloud Storage provides the Coldline and Archive storage classes to support long-term storage with infrequent access, which would support the long-term disaster recovery backup requirement.
+
+### References
+* https://cloud.google.com/storage/docs/storage-classes#coldline
+* https://cloud.google.com/bigtable/
+* https://cloud.google.com/products/operations
+* https://cloud.google.com/sql/
+* https://cloud.google.com/bigquery/
+
+***
+
+## Etc#1. 
+```
+```
+
+### Feedback
+
+
+### References
+* 
