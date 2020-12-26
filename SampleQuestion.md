@@ -3,8 +3,11 @@ Because you do not know every possible future use for the data TerramEarth colle
 
 ### Choices
 A. Have the vehicles in the field stream the data directly into BigQuery.
+
 B. Have the vehicles in the field pass the data to Cloud Pub/Sub and dump it into a Cloud Dataproc cluster that stores data in Apache Hadoop Distributed File System (HDFS) on persistent disks.
+
 C. Have the vehicles in the field continue to dump data via FTP, adjust the existing Linux machines, and use a collector to upload them into Cloud Dataproc HDFS for storage.
+
 D. Have the vehicles in the field continue to dump data via FTP, and adjust the existing Linux machines to immediately upload it to Cloud Storage with gsutil.
 
 ### Feedback
