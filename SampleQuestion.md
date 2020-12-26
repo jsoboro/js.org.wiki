@@ -52,7 +52,9 @@ D is not correct because the objective is to minimize latency, and although BigQ
 
 ## Sample Study#3. TerramEarth - Q3
 ```
-Your agricultural division is experimenting with fully autonomous vehicles. You want your architecture to promote strong security during vehicle operation. Which two architecture characteristics should you consider? (choose two)
+Your agricultural division is experimenting with fully autonomous vehicles. 
+You want your architecture to promote strong security during vehicle operation. 
+Which two architecture characteristics should you consider? (choose two)
 
 A. Use multiple connectivity subsystems for redundancy.
 B. Require IPv6 for connectivity to ensure a secure address space.
