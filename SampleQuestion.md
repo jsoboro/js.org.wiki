@@ -99,7 +99,105 @@ D is not correct because you cannot reserve a single frontend IP for cloud funct
 
 ***
 
+## Sample Study#1. Dress4Win- Q1
+```
+For this question, refer to the Dress4Win case study. You are responsible for the security of data
+stored in Cloud Storage for your company, Dress4Win. You have already created a set of Google
+Groups and assigned the appropriate users to those groups. You should use Google best practices
+and implement the simplest design to meet the requirements.
+Considering Dress4Win's business and technical requirements, what should you do?
+
+A. Assign custom IAM roles to the Google Groups you created in order to enforce security
+requirements.
+Encrypt data with a customer-supplied encryption key when storing files in Cloud Storage.
+B. Assign custom IAM roles to the Google Groups you created in order to enforce security
+requirements.
+Enable default storage encryption before storing files in Cloud Storage.
+C. Assign predefined IAM roles to the Google Groups you created in order to enforce security
+requirements. Utilize Google's default encryption at rest when storing files in Cloud Storage.
+D. Assign predefined IAM roles to the Google Groups you created in order to enforce security
+requirements. Ensure that the default Cloud KMS key is set before storing files in Cloud Storage.
+
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Sample Study#1. Dress4Win- Q2
+```
+For this question, refer to the Dress4Win case study. To be legally compliant during an audit,
+Dress4Win must be able to give insights in all administrative actions that modify the configuration or
+metadata of resources on Google Cloud.
+What should you do?
+A. Use Stackdriver Trace to create a trace list analysis.
+B. Use Stackdriver Monitoring to create a dashboard on the project's activity.
+C. Enable Cloud Identity-Aware Proxy in all projects, and add the group of Administrators as a
+member.
+D. Use the Activity page in the GCP Console and Stackdriver Logging to provide the required insight.
+
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
 ## Sample Study#1. Mountkirk Games- Q1
+```
+For this question, refer to the Mountkirk Games case study. You are in charge of the new Game
+Backend Platform architecture. The game communicates with the backend over a REST API.
+You want to follow Google-recommended practices. How should you design the backend?
+
+A. Create an instance template for the backend. For every region, deploy it on a multi-zone managed
+instance group. Use an L4 load balancer.
+B. Create an instance template for the backend. For every region, deploy it on a single-zone managed
+instance group. Use an L4 load balancer.
+C. Create an instance template for the backend. For every region, deploy it on a multi-zone managed
+instance group. Use an L7 load balancer.
+D. Create an instance template for the backend. For every region, deploy it on a single-zone managed
+instance group. Use an L7 load balancer.
+
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Sample Study#1. Mountkirk Games- Q1
+```
+
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Sample Study#1. Dress4Win- Q1
+```
+
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+
+## Sample Study#1. TerramEarth- Q1
 ```
 
 ```
@@ -238,6 +336,32 @@ B is not correct because machine learning analysis is a good means toward the en
 C is correct because using cellular connectivity will greatly improve the freshness of data used for analysis from where it is now, collected when the machines are in for maintenance. Streaming transport instead of periodic FTP will tighten the feedback loop even more. Machine learning is ideal for predictive maintenance workloads.
 
 D is not correct because machine learning analysis is a good means toward the end of reducing downtime, but the rest of these changes don't directly help at all.
+
+
+***
+
+
+## Sample Study#1. TerramEarth- Q6
+```
+For this question, refer to the TerramEarth case study. Considering the technical requirements, how
+should you reduce the unplanned vehicle downtime in GCP?
+A. Use BigQuery as the data warehouse. Connect all vehicles to the network and stream data into
+BigQuery using Cloud Pub/Sub and Cloud Dataflow. Use Google Data Studio for analysis and
+reporting.
+B. Use BigQuery as the data warehouse. Connect all vehicles to the network and upload gzip files to a
+Multi-Regional Cloud Storage bucket using gcloud. Use Google Data Studio for analysis and reporting.
+C. Use Cloud Dataproc Hive as the data warehouse. Upload gzip files to a MultiRegional Cloud
+Storage bucket. Upload this data into BigQuery using gcloud. Use Google data Studio for analysis and
+reporting.
+D. Use Cloud Dataproc Hive as the data warehouse. Directly stream data into prtitioned Hive tables.
+Use Pig scripts to analyze data.
+
+```
+
+### Feedback
+
+### References
+* 
 
 ***
 
@@ -514,3 +638,505 @@ D is not correct because the DB administration team is requesting help with thei
 ### References
 * https://cloud.google.com/compute/docs/disks/performance
 * https://cloud.google.com/compute/docs/disks/#pdspecs
+
+***
+
+## Etc#10. 
+```
+You need to ensure reliability for your application and operations by supporting reliable task
+a scheduling for compute on GCP. Leveraging Google best practices, what should you do?
+
+A. Using the Cron service provided by App Engine, publishing messages directly to a messageprocessing
+utility service running on Compute Engine instances.
+B. Using the Cron service provided by App Engine, publish messages to a Cloud Pub/Sub topic.
+Subscribe to that topic using a message-processing utility service running on Compute Engine
+instances.
+C. Using the Cron service provided by Google Kubernetes Engine (GKE), publish messages directly to a
+message-processing utility service running on Compute Engine instances.
+D. Using the Cron service provided by GKE, publish messages to a Cloud Pub/Sub topic. Subscribe to
+that topic using a message-processing utility service running on Compute Engine instances.
+
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Etc#11. 
+```
+You are using Cloud CDN to deliver static HTTP(S) website content hosted on a Compute
+Engine instance group. You want to improve the cache hit ratio.
+What should you do?
+
+A. Customize the cache keys to omit the protocol from the key.
+B. Shorten the expiration time of the cached objects.
+C. Make sure the HTTP(S) header "Cache-Region" points to the closest region of your users.
+D. Replicate the static content in a Cloud Storage bucket. Point CloudCDN toward a load balancer on
+that bucket.
+
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Etc#12. 
+```
+You want to automate the creation of a managed instance group and a startup script to install
+the OS package dependencies. You want to minimize the startup time for VMs in the instance group.
+What should you do?
+
+A. Use Terraform to create the managed instance group and a startup script to install the OS package
+dependencies.
+B. Create a custom VM image with all OS package dependencies. Use Deployment Manager to create
+the managed instance group with the VM image.
+C. Use Puppet to create the managed instance group and install the OS package dependencies.
+D. Use Deployment Manager to create the managed instance group and Ansible to install the OS
+package dependencies.
+
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Etc#13. 
+```
+Your company acquired a healthcare startup and must retain its customers' medical
+information for up to 4 more years, depending on when it was created. Your corporate policy is to
+securely retain this data, and then delete it as soon as regulations allow.
+Which approach should you take?
+A. Store the data in Google Drive and manually delete records as they expire.
+B. Anonymize the data using the Cloud Data Loss Prevention API and store it indefinitely.
+C. Store the data using the Cloud Storage and use lifecycle management to delete files when they
+expire.
+D. Store the data in Cloud Storage and run a nightly batch script that deletes all expired data.
+
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Etc#14. 
+```
+You have been engaged by your client to lead the migration of their application infrastructure
+to GCP. One of their current problems is that the on-premises high performance SAN is requiring
+frequent and expensive upgrades to keep up with the variety of workloads that are identified as
+follows: 20TB of log archives retained for legal reasons; 500 GB of VM boot/data volumes and
+templates; 500 GB of image thumbnails; 200 GB of customer session state data that allows customers
+to restart sessions even if off- line for several days.
+Which of the following best reflects your recommendations for a cost-effective storage allocation?
+A. Local SSD for customer session state data. Lifecycle-managed Cloud Storage for log archives,
+thumbnails, and VM boot/data volumes.
+B. Memcache backed by Cloud Datastore for the customer session state data. Lifecycle- managed
+Cloud Storage for log archives, thumbnails, and VM boot/data volumes.
+C. Memcache backed by Cloud SQL for customer session state data. Assorted local SSD-backed
+instances for VM boot/data volumes. Cloud Storage for log archives and thumbnails.
+D. Memcache backed by Persistent Disk SSD storage for customer session state data. Assorted local
+SSD-backed instances for VM boot/data volumes. Cloud Storage for log archives and thumbnails.
+
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Etc#15. 
+```
+You need to design a solution for global load balancing based on the URL path being
+requested.
+You need to ensure operations reliability and end-to-end in-transit encryption based on Google best
+practices.
+What should you do?
+A. Create a cross-region load balancer with URL Maps.
+B. Create an HTTPS load balancer with URL maps.
+C. Create appropriate instance groups and instances. Configure SSL proxy load balancing.
+D. Create a global forwarding rule. Configure SSL proxy balancing.
+
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Etc#16. 
+```
+All compute Engine instances in your VPC should be able to connect to an Active Directory
+server on specific ports. Any other traffic emerging from your instances is not allowed. You want to
+enforce this using VPC firewall rules.
+How should you configure the firewall rules?
+A. Create an egress rule with priority 1000 to deny all traffic for all instances. Create another egress
+rule with priority 100 to allow the Active Directory traffic for all instances.
+B. Create an egress rule with priority 100 to deny all traffic for all instances. Create another egress
+rule with priority 1000 to allow the Active Directory traffic for all instances.
+C. Create an egress rule with priority 1000 to allow the Active Directory traffic. Rely on the implied
+deny egress rule with priority 100 to block all traffic for all instances.
+D. Create an egress rule with priority 100 to allow the Active Directory traffic. Rely on the implied
+deny egress rule with priority 1000 to block all traffic for all instances.
+
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Etc#17. 
+```
+Your customer runs a web service used by e-commerce sites to offer product
+recommendations to users. the company has begun experimenting with a machine learning model on
+Google Cloud Platform to improve the quality of results.
+What should the customer do to improve their model's results over time?
+A. Export Cloud Machine Learning Engine performance metrics from Stackdriver to BigQuery, to be
+used to analyze the efficiency of the model.
+B. Build a roadmap to move the machine learning model training from Cloud GPUs to Cloud TPUs,
+which offer better results.
+C. Monitor Compute Engine announcements for availability of newer CPU architectures, and deploy
+the model to them as soon as they are available for additional performance.
+D. Save a history of recommendations and results of the recommendations in BigQuery, to be used
+as training data.
+
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Etc#18. 
+```
+For this question, refer to the Dress4Win case study. You want to ensure that your on-premises
+architecture meets business requirements before you migrate your solution.
+What change in the on-premises architecture should you make?
+A. Replace RabbitMQ with Google Pub/Sub.
+B. Downgrade MySQL to v5.7, which is supported by Cloud SQL for MySQL.
+C. Resize compute resources to match predefined Compute Engine machine types.
+D. Containerize the micro services and host them in Google Kubernetes Engine.
+
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Etc#19. 
+```
+You have an App Engine application that needs to be updated. You want to test the update
+with production traffic before replacing the current application version.
+What should you do?
+A. Deploy the update using the Instance Group Updater to create a partial rollout, which allows for
+canary testing.
+B. Deploy the update as a new version in the App Engine application, and split traffic between the
+new and current versions.
+C. Deploy the update in a new VPC, and use Google's global HTTP load balancing to split traffic
+between the update and current applications.
+D. Deploy the update as a new App Engine application, and use Google's global HTTP load balancing
+to split traffic between the new and current applications.
+
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Etc#20. 
+```
+Your web application uses Google Kubernetes Engine to manage several workloads. One
+workload requires a consistent set of hostnames even after pod scaling and relaunches.
+Which feature of Kubernetes should you use to accomplish this?
+A. StatefulSets
+B. Role-based access control
+C. Container environment variables
+D. Persistent Volumes
+
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Etc#21. 
+```
+
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Etc#11. 
+```
+
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+You want your Google Kubernetes Engine cluster to automatically add or remove nodes
+based on CPUload.
+What should you do?
+A. Configure a HorizontalPodAutoscaler with a target CPU usage. Enable the Cluster Autoscaler from
+the GCP Console.
+B. Configure a HorizontalPodAutoscaler with a target CPU usage. Enable autoscaling on the managed
+instance group for the cluster using the gcloud command.
+C. Create a deployment and set the maxUnavailable and maxSurge properties. Enable the Cluster
+Autoscaler using the gcloud command..
+D. Create a deployment and set the maxUnavailable and maxSurge properties. Enable autoscaling on
+the cluster managed instance group from the GCP Console.
+
+***
+
+NO.99 Your customer wants to do resilience testing of their authentication layer. This consists of a
+regional managed instance group serving a public REST API that reads from and writes to a Cloud SQL
+instance.
+What should you do?
+A. Engage with a security company to run web scrapes that look your users' authentication data om
+malicious websites and notify you if any if found.
+B. Deploy intrusion detection software to your virtual machines to detect and log unauthorized
+access.
+C. Schedule a disaster simulation exercise during which you can shut off all VMs in a zone to see how
+your application behaves.
+D. Configure a red replica for your Cloud SQL instance in a different zone than the master, and then
+manually trigger a failover while monitoring KPIs for our REST API.
+
+***
+
+NO.103 Your company is building a new architecture to support its data-centric business focus. You
+are responsible for setting up the network. Your company's mobile and web-facing applications will
+be deployed on-premises, and all data analysis will be conducted in GCP. The plan is to process and
+load 7 years of archived .csv files totaling 900 TB of data and then continue loading 10 TB of data
+daily. You currently have an existing 100-MB internet connection.
+What actions will meet your company's needs?
+A. Compress and upload both achieved files and files uploaded daily using the qsutil -m option.
+B. Lease a Transfer Appliance, upload archived files to it, and send it, and send it to Google to
+transfer archived data to Cloud Storage. Establish a connection with Google using a Dedicated
+Interconnect or Direct Peering connection and use it to upload files daily.
+C. Lease a Transfer Appliance, upload archived files to it, and send it, and send it to Google to
+transfer archived data to Cloud Storage. Establish one Cloud VPN Tunnel to VPC networks over the
+public internet, and compares and upload files daily using the gsutil -m option.
+D. Lease a Transfer Appliance, upload archived files to it, and send it to Google to transfer archived
+data to Cloud Storage. Establish a Cloud VPN Tunnel to VPC networks over the public internet, and
+compress and upload files daily.
+
+***
+
+NO.106 For this question, refer to the TerramEarth case study. You are asked to design a new architecture for
+the ingestion of the data of the 200,000 vehicles that are connected to a cellular network. You want
+to follow Google-recommended practices.
+Considering the technical requirements, which components should you use for the ingestion of the
+data?
+A. Google Kubernetes Engine with an SSL Ingress
+B. Cloud IoT Core with public/private key pairs
+C. Compute Engine with project-wide SSH keys
+D. Compute Engine with specific SSH keys
+
+***
+
+NO.108 Your company operates nationally and plans to use GCP for multiple batch workloads,
+including some that are not time-critical. You also need to use GCP services that are HIPAA-certified
+and manage service costs.
+How should you design to meet Google best practices?
+A. Provisioning preemptible VMs to reduce cost. Discontinue use of all GCP services and APIs that are
+not HIPAA-compliant.
+B. Provisioning preemptible VMs to reduce cost. Disable and then discontinue use of all GCP and APIs
+that are not HIPAA-compliant.
+C. Provision standard VMs in the same region to reduce cost. Discontinue use of all GCP services and
+APIs that are not HIPAA-compliant.
+D. Provision standard VMs to the same region to reduce cost. Disable and then discontinue use of all
+GCP services and APIs that are not HIPAA-compliant.
+
+***
+
+NO.124 You need to develop procedures to test a disaster plan for a mission-critical application. You
+want to use Google-recommended practices and native capabilities within GCP.
+What should you do?
+A. Use Deployment Manager to automate service provisioning. Use Activity Logs to monitor and
+debug your tests.
+B. Use Deployment Manager to automate provisioning. Use Stackdriver to monitor and debug your
+tests.
+C. Use gcloud scripts to automate service provisioning. Use Activity Logs monitor and debug your
+tests.
+D. Use gcloud scripts to automate service provisioning. Use Stackdriver to monitor and debug your
+tests.
+
+***
+
+NO.125 A development team at your company has created a dockerized HTTPS web application. You
+need to deploy the application on Google Kubernetes Engine (GKE) and make sure that the
+application scales automatically.
+How should you deploy to GKE?
+A. Use the Horizontal Pod Autoscaler and enable cluster autoscaling. Use an Ingress resource to loadbalance
+the HTTPS traffic.
+B. Use the Horizontal Pod Autoscaler and enable cluster autoscaling on the Kubernetes cluster. Use a
+Service resource of type LoadBalancer to load-balance the HTTPS traffic.
+C. Enable autoscaling on the Compute Engine instance group. Use an Ingress resource to load
+balance the HTTPS traffic.
+D. Enable autoscaling on the Compute Engine instance group. Use a Service resource of type
+LoadBalancer to load-balance the HTTPS traffic.
+
+
+***
+
+NO.134 You have an application that makes HTTP requests to Cloud Storage. Occasionally the
+requests fail with HTTP status codes of 5xx and 429.
+How should you handle these types of errors?
+A. Use gRPC instead of HTTP for better performance.
+B. Implement retry logic using a truncated exponential backoff strategy.
+C. Make sure the Cloud Storage bucket is multi-regional for geo-redundancy.
+D. Monitor https://status.cloud.google.com/feed.atom and only make requests if Cloud Storage is
+not reporting an incident.
+
+***
+
+NO.135 Your architecture calls for the centralized collection of all admin activity and VM system logs
+within your project.
+How should you collect these logs from both VMs and services?
+A. All admin and VM system logs are automatically collected by Stackdriver.
+B. Stackdriver automatically collects admin activity logs for most services. The Stackdriver Logging
+agent must be installed on each instance to collect system logs.
+C. Launch a custom syslogd compute instance and configure your GCP project and VMs to forward all
+logs to it.
+D. Install the Stackdriver Logging agent on a single compute instance and let it collect all audit and
+access logs for your environment.
+
+***
+
+NO.136 Your BigQuery project has several users. For audit purposes, you need to see how many
+queries each user ran in the last month.
+A. Connect Google Data Studio to BigQuery. Create a dimension for the users and a metric for the
+amount of queries per user.
+B. In the BigQuery interface, execute a query on the JOBS table to get the required information.
+C. Use `bq show' to list all jobs. Per job, use `bq Is' to list job information and get the required
+information.
+D. Use Cloud Audit Logging to view Cloud Audit Logs, and create a filter on the query operation to get
+the required information.
+
+***
+
+NO.140 Your company captures all web traffic data in Google Analytics 260 and stores it in
+BigQuery.
+Each country has its own dataset. Each dataset has multiple tables. You want analysts from each
+country to be able to see and query only the data for their respective countries.
+How should you configure the access rights?
+A. Create a group per country. Add analysts to their respective country-groups. Create a single group
+`all_analysts', and add all country-groups as members. Grant the `all-analysis' group the IAM role of
+BigQuery jobUser. Share the appropriate dataset with view access with each respective analyst
+country-group.
+B. Create a group per country. Add analysts to their respective country-groups. Create a single group
+`all_analysts', and add all country-groups as members. Grant the `all-analysis' group the IAM role of
+BigQuery jobUser. Share the appropriate tables with view access with each respective analyst
+country- group.
+C. Create a group per country. Add analysts to their respective country-groups. Create a single group
+`all_analysts', and add all country-groups as members. Grant the `all-analysis' group the IAM role of
+BigQuery dataViewer. Share the appropriate dataset with view access with each respective analyst
+country-group.
+D. Create a group per country. Add analysts to their respective country-groups. Create a single group
+`all_analysts', and add all country-groups as members. Grant the `all-analysis' group the IAM role of
+BigQuery dataViewer. Share the appropriate table with view access with each respective analyst
+country-group.
+
+***
+
+NO.147 For this question, refer to the TerramEarth case study. A new architecture that writes all incoming
+data to BigQuery has been introduced. You notice that the data is dirty, and want to ensure data
+quality on an automated daily basis while managing cost.
+What should you do?
+A. Set up a streaming Cloud Dataflow job, receiving data by the ingestion process. Clean the data in a
+Cloud Dataflow pipeline.
+B. Create a Cloud Function that reads data from BigQuery and cleans it. Trigger it. Trigger the Cloud
+Function from a Compute Engine instance.
+C. Create a SQL statement on the data in BigQuery, and save it as a view. Run the view daily, and save
+the result to a new table.
+D. Use Cloud Dataprep and configure the BigQuery tables as the source. Schedule a daily job to clean
+the data.
+
+***
+
+NO.149 You are developing a globally scaled frontend for a legacy streaming backend data API. This
+API expects events in strict chronological order with no repeat data for proper processing.
+Which products should you deploy to ensure guaranteed-once FIFO (first-in, first-out) delivery of
+data?
+A. Cloud Pub/Sub alone
+B. Cloud Pub/Sub to Cloud DataFlow
+C. Cloud Pub/Sub to Stackdriver
+D. Cloud Pub/Sub to Cloud SQL
+
+***
+
+NO.164 You are deploying a PHP App Engine Standard service with SQL as the backend. You want to
+minimize the number of queries to the database.
+What should you do?
+A. Set the memcache service level to dedicated. Create a key from the hash of the query, and return
+database values from memcache before issuing a query to Cloud SQL.
+B. Set the memcache service level to dedicated. Create a cron task that runs every minute to
+populate the cache with keys containing query results.
+C. Set the memcache service level to shared. Create a cron task that runs every minute to save all
+expected queries to a key called "cached-queries".
+D. Set the memcache service level to shared. Create a key called "cached-queries", and return
+database values from the key before using a query to Cloud SQL.
+
+***
+
+NO.171 Your company creates rendering software which users can download from the company
+website.
+Your company has customers all over the world. You want to minimize latency for all your customers.
+You want to follow Google-recommended practices.
+How should you store the files?
+A. Save the files in a Multi-Regional Cloud Storage bucket.
+B. Save the files in a Regional Cloud Storage bucket, one bucket per zone of the region.
+C. Save the files in multiple Regional Cloud Storage buckets, one bucket per zone per region.
+D. Save the files in multiple Multi-Regional Cloud Storage buckets, one bucket per multi-region.
+
+***
+
+NO.174 You need to develop procedures to verify resilience of disaster recovery for remote recovery
+using GCP. Your production environment is hosted on-premises. You need to establish a secure,
+redundant connection between your on premises network and the GCP network.
+What should you do?
+A. Verify that Dedicated Interconnect can replicate files to GCP. Verify that direct peering can
+establish a secure connection between your networks if Dedicated Interconnect fails.
+B. Verify that Dedicated Interconnect can replicate files to GCP. Verify that Cloud VPN can establish a
+secure connection between your networks if Dedicated Interconnect fails.
+C. Verify that the Transfer Appliance can replicate files to GCP. Verify that direct peering can
+establish a secure connection between your networks if the Transfer Appliance fails.
+D. Verify that the Transfer Appliance can replicate files to GCP. Verify that Cloud VPN can establish a
+secure connection between your networks if the Transfer Appliance fails.
