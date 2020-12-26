@@ -29,6 +29,7 @@ D is correct because several load-balanced Compute Engine VMs would suffice to i
 Today, TerramEarth maintenance workers receive interactive performance graphs for the last 24 hours (86,400 events) by plugging their maintenance tablets into the vehicle. 
 The support group wants support technicians to view this data remotely to help troubleshoot problems. 
 You want to minimize the latency of graph loads. How should you provide this functionality?
+
 A. Execute queries against data stored in a Cloud SQL.
 B. Execute queries against data indexed by vehicle_id.timestamp in Cloud Bigtable.
 C. Execute queries against data stored on daily partitioned BigQuery tables.
@@ -52,10 +53,10 @@ D is not correct because the objective is to minimize latency, and although BigQ
 ## Sample Study#3. TerramEarth - Q3
 ```
 Your agricultural division is experimenting with fully autonomous vehicles. You want your architecture to promote strong security during vehicle operation. Which two architecture characteristics should you consider? (choose two)
+
 A. Use multiple connectivity subsystems for redundancy.
 B. Require IPv6 for connectivity to ensure a secure address space.
 C. Enclose the vehicle’s drive electronics in a Faraday cage to isolate chips.
- 
 D. Use a functional programming language to isolate code execution cycles.
 E. Treat every microservice call between modules on the vehicle as untrusted.
 F. Use a Trusted Platform Module (TPM) and verify firmware and binaries on boot.
