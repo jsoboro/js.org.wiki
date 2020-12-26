@@ -21,6 +21,6 @@
   * [[BigData|BigData]]
   * [[E-Commerce|Commerce]]
 * [[Sample Questions|SampleQuestion]]
-
+* [[Sample Exams|SampleExam]]
 </details>
 
