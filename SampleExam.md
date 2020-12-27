@@ -269,3 +269,223 @@ A: HTTP server push, also known as HTTP streaming, is a client-server communicat
 
 ### References
 * 
+
+***
+
+## Q2
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q2
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q2
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q2
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q2
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q2
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q2
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q2
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q2
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q2
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q2
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q2
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q2
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q2
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q2
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q2
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q2
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q2
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q2
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q2
+```
+```
+
+### Feedback
+
+### References
+* 
