@@ -68,7 +68,8 @@ D. Append metadata to file body > Compress individual files > Name files with a 
 ### Feedback
 
 ### References
-* 
+* https://cloud.google.com/storage/docs/request-rate
+* https://cloud.google.com/storage/docs/best-practices#naming
 
 ***
 
