@@ -98,25 +98,51 @@ D. Connect to the GCE instance using project SSH keys. Identify previous logins 
 
 ***
 
-## Q2
+## Q5
 ```
+You want to make a copy of a production Linux virtual machine in the US-Central region. 
+You want to manage and replace the copy easily if there are changes in the production virtual machine. 
+You will deploy the copy as a new instance in a different project in the US-East region.
+What steps must you take?
+
+A. Use the Linux dd and netcat commands to copy and stream the root disk contents to a new virtual machine instance in the US-East region.
+B. Create a snapshot of the root disk and select the snapshot as the boot disk when you create a new virtual machine instance in the US-East region.
+C. Create an image file from the root disk with Linux dd command, create a new virtual machine instance in the US-East region
+D. Create a snapshot of the root disk, create an image file in Google Cloud Storage from the snapshot, and create a new virtual machine instance in the US-East region using the image file of the boot disk.
 ```
 
 ### Feedback
+* Correct one is D. 
 
 ### References
-* 
+* https://cloud.google.com/compute/docs/instances/create-start-instance#createsnapshot
+* https://cloud.google.com/compute/docs/disks/create-snapshots
+  * 'You can create snapshots from disks even while they are attached to running instances. Snapshots are global resources, so you can use them to restore data to a new disk or instance within the same project. You can also share snapshots across projects.'
+* https://cloud.google.com/compute/docs/machine-images#when-to-use
+  * Persistent disk snapshot is *not* for instance cloning and replication, but custom image is expected for this action.
+* https://cloud.google.com/compute/docs/images/managing-access-custom-images
 
 ***
 
-## Q2
+## Q6
 ```
+Your company runs several databases on a single MySQL instance. 
+They need to take backups of a specific database at regular intervals. 
+The backup activity needs to complete as quickly as possible and cannot be allowed to impact disk performance.
+How should you configure the storage?
+
+A. Configure a cron job to use the gcloud tool to take regular backups using persistent disk snapshots.
+B. Mount a Local SSD volume as the backup location. After the backup is complete, use gsutil to move the backup to Google Cloud Storage.
+C. Use gcs-fuse to mount a Google Cloud Storage bucket as a volume directly on the instance and write backups to the mounted location using mysqldump.
+D. Mount additional persistent disk volumes onto each virtual machine (VM) instance in a RAID10 array and use LVM to create snapshots to send to Cloud Storage
 ```
 
 ### Feedback
+* Correct Answer: C
 
 ### References
-* 
+* https://github.com/mvarrieur/MySQL-backup-to-Google-Cloud-Storage 
+* https://cloud.google.com/storage/docs/gcs-fuse
 
 ***
 
