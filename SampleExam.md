@@ -236,36 +236,72 @@ D. Create a new Kubernetes Engine cluster with the following command: gcloud alp
 * https://cloud.google.com/sdk/gcloud/reference/container/clusters/resize
 * https://cloud.google.com/sdk/gcloud/reference/compute/instances/add-tags
 * https://cloud.google.com/sdk/gcloud/reference/alpha/container/clusters/update
+* https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-autoscaler
 
 ***
 
-## Q2
+## Q11
 ```
+Your marketing department wants to send out a promotional email campaign. 
+The development team wants to minimize direct operation management. 
+They project a wide range of possible customer responses, from 100 to 500,000 click-through per day. 
+The link leads to a simple website that explains the promotion and collects user information and preferences.
+Which infrastructure should you recommend? Choose 2 answers.
+
+A. Use Google App Engine to serve the website and Google Cloud Datastore to store user data.
+B. Use a Google Container Engine cluster to serve the website and store data to persistent disk.
+C. Use a managed instance group to serve the website and Google Cloud Bigtable to store user data.
+D. Use a single Compute Engine virtual machine (VM) to host a web server, backend by Google Cloud SQL.
 ```
 
 ### Feedback
+* Correct: A, C
 
 ### References
-* 
+* https://cloud.google.com/storage-options/
 
 ***
 
-## Q2
+## Q12
 ```
+Your company just finished a rapid lift and shift to Google Compute Engine for your compute needs. 
+You have another 9 months to design and deploy a more cloud-native solution. 
+Specifically, you want a system that is no-ops and auto-scaling.
+Which two compute products should you choose? Choose 2 answers.
+
+A. Compute Engine with containers
+B. Google Kubernetes Engine with containers
+C. Google App Engine Standard Environment
+D. Compute Engine with custom instance types
+E. Compute Engine with managed instance groups
 ```
 
 ### Feedback
+* Correct: B, C
+* B: With Container Engine, Google will automatically deploy your cluster for you, update, patch, secure the nodes.
+Kubernetes Engine's cluster autoscaler automatically resizes clusters based on the demands of the workloads you want to run.
+* C: Solutions like Datastore, BigQuery, AppEngine, etc are truly NoOps. App Engine by default scales the number of instances running up and down to match the load, thus providing consistent performance for your app at all times while minimizing idle instances and thus reducing cost.
+* Note: At a high level, NoOps means that there is no infrastructure to build out and manage during usage of the platform. Typically, the compromise you make with. NoOps is that you lose control of the underlying infrastructure.
 
 ### References
-* 
+* https://www.quora.com/How-well-does-Google-Container-Engine-support-Google-Cloud-Platform%E2%80%99s-NoOps-claim
 
 ***
 
-## Q2
+## Q13
 ```
+One of your primary business objectives is being able to trust the data stored in your application. 
+You want to log all changes to the application data.
+How can you design your logging system to verify authenticity of your logs?
+
+A. Write the log concurrently in the cloud and on premises
+B. Use a SQL database and limit who can modify the log table
+C. Digitally sign each timestamp and log entry and store the signature
+D. Create a JSON dump of each log entry and store it in Google Cloud Storage
 ```
 
 ### Feedback
+* Correct: 
 
 ### References
 * 
