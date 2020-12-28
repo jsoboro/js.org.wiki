@@ -65,16 +65,22 @@ C. Compress individual files > Name files with serverName and EventSequence > Sa
 D. Append metadata to file body > Compress individual files > Name files with a random prefix pattern > Save files to one bucket
 ```
 
-### Feedback
-
 ### References
 * https://cloud.google.com/storage/docs/request-rate
 * https://cloud.google.com/storage/docs/best-practices#naming
 
 ***
 
-## Q2
+## Q4
 ```
+A recent audit revealed that a new network was created in your GCP project. 
+In this network, a GCE instance has an SSH port open to the world. You want to discover this network's origin.
+What should you do?
+
+A. Search for Create VM entry in the Stackdriver alerting console
+B. Navigate to the Activity page in the Home section. Set category to Data Access and search for Create VM entry
+C. In the Logging section of the console, specify GCE Network as the logging section. Search for the Create Insert entry
+D. Connect to the GCE instance using project SSH keys. Identify previous logins in system logs, and match these with the project owners list
 ```
 
 ### Feedback
