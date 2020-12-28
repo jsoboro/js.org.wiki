@@ -139,10 +139,13 @@ D. Mount additional persistent disk volumes onto each virtual machine (VM) insta
 
 ### Feedback
 * Correct Answer: C
+* Compare Answer: B
+  * "When taking regular database backups, be careful not to consume too many persistent disk IOPS. Use the local SSD to stage your backups and then push them to a Cloud Storage bucket."
 
 ### References
 * https://github.com/mvarrieur/MySQL-backup-to-Google-Cloud-Storage 
 * https://cloud.google.com/storage/docs/gcs-fuse
+* https://cloud.google.com/compute/docs/instances/sql-server/best-practices
 
 ***
 
