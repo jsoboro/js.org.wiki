@@ -145,11 +145,13 @@ D. Mount additional persistent disk volumes onto each virtual machine (VM) insta
 ### References
 * https://github.com/mvarrieur/MySQL-backup-to-Google-Cloud-Storage 
 * https://cloud.google.com/storage/docs/gcs-fuse
+  * Performance: Cloud Storage FUSE has much higher latency than a local file system. As such, throughput may be reduced when reading or writing one small file at a time. Using larger files and/or transferring multiple files at a time will help to increase throughput. Individual I/O streams run approximately as fast as gsutil.
 * https://cloud.google.com/compute/docs/instances/sql-server/best-practices
+* https://cloud.google.com/compute/docs/disks/local-ssd#create_local_ssd
 
 ***
 
-## Q2
+## Q
 ```
 ```
 
@@ -542,3 +544,115 @@ D. Mount additional persistent disk volumes onto each virtual machine (VM) insta
 
 ### References
 * 
+
+***
+
+## Q
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q
+```
+```
+
+### Feedback
+
+### References
+* 
+
+
+***
+
+## Q
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q
+```
+```
+
+### Feedback
+
+### References
+* 
+
+***
+
+## Q
+```
+```
+
+### Feedback
+
+### References
+* 
+
