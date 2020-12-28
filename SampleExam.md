@@ -84,6 +84,14 @@ D. Connect to the GCE instance using project SSH keys. Identify previous logins 
 ```
 
 ### Feedback
+* Correct Answer: C
+* Incorrect Answers:
+A: To use the Stackdriver alerting console we must first set up alerting policies.
+B: Data access logs only contain read-only operations.
+Audit logs help you determine who did what, where, and when.
+Cloud Audit Logging returns two types of logs:
+✑ Admin activity logs
+✑ Data access logs: Contains log entries for operations that perform read-only operations do not modify any data, such as get, list, and aggregated list methods.
 
 ### References
 * 
