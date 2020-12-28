@@ -166,43 +166,76 @@ F. Instrument the load-testing tool and the target services with detailed loggin
 
 ### Feedback
 * Correct: B, E, F
-* Its Google's recommended practice to create separate projects for each environment, so create load testing project. E - replay load to simulate the real workload scenario. F - measure Service Level Objectives and take proactive actions.
+  * B is Google's recommended practice to create separate projects for each environment, so create load testing project. E - replay load to simulate the real workload scenario. F - measure Service Level Objectives and take proactive actions.
+* Compare: A, B, F
 
 ### References
 * https://solutioncenter.apexsql.com/load-testing-recording-production-transactions-and-replaying-on-a-test-server/
+* https://cloud.google.com/bigtable/docs/performance
+  * bigtable can have problems of scalability due to a poor design 
 
 ***
 
-## Q2
+## Q8
 ```
+Your customer is moving their corporate applications to Google Cloud Platform. 
+The security team wants detailed visibility of all projects in the organization. 
+You provision the Google Cloud Resource Manager and set up yourself as the org admin.
+What Google Cloud Identity and Access Management (Cloud IAM) roles should you give to the security team?
+
+A. Org viewer, project owner
+B. Org viewer, project viewer
+C. Org admin, project browser
+D. Project owner, network admin
 ```
 
 ### Feedback
+* Correct: B
 
 ### References
-* 
+* https://cloud.google.com/iam/docs/using-iam-securely
+
 
 ***
 
-## Q2
+## Q9
 ```
+Your company places a high value on being responsive and meeting customer needs quickly. 
+Their primary business objectives are release speed and agility. 
+You want to reduce the chance of security errors being accidentally introduced.
+Which two actions can you take? Choose 2 answers.
+
+A. Ensure every code check-in is peer reviewed by a security SME
+B. Use source code security analyzers as part of the CI/CD pipeline
+C. Ensure you have stubs to unit test all interfaces between components
+D. Enable code signing and a trusted binary repository integrated with your CI/CD pipeline
+E. Run a vulnerability security scanner as part of your continuous-integration /continuous-delivery (CI/CD) pipeline
 ```
 
 ### Feedback
+* Correct: B, E
 
-### References
-* 
 
 ***
 
-## Q2
+## Q10
 ```
+You want to enable your running Google Kubernetes Engine cluster to scale as demand for your application changes.
+What should you do?
+
+A. Add additional nodes to your Kubernetes Engine cluster using the following command: gcloud container clusters resize CLUSTER_Name "" -size 10
+B. Add a tag to the instances in the cluster with the following command: gcloud compute instances add-tags INSTANCE - -tags enable- autoscaling max-nodes-10
+C. Update the existing Kubernetes Engine cluster with the following command: gcloud alpha container clusters update mycluster - -enable- autoscaling - -min-nodes=1 - -max-nodes=10
+D. Create a new Kubernetes Engine cluster with the following command: gcloud alpha container clusters create mycluster - -enable- autoscaling - -min-nodes=1 - -max-nodes=10 and redeploy your application
 ```
 
 ### Feedback
+* Correct: C
 
 ### References
-* 
+* https://cloud.google.com/sdk/gcloud/reference/container/clusters/resize
+* https://cloud.google.com/sdk/gcloud/reference/compute/instances/add-tags
+* https://cloud.google.com/sdk/gcloud/reference/alpha/container/clusters/update
 
 ***
 
