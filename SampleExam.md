@@ -549,14 +549,27 @@ D. Install the bq component for gcloud with the command gcloud components instal
 
 ***
 
-## Q2
+## Q24
 ```
+Your customer is moving an existing corporate application to Google Cloud Platform from an on-premises data center. 
+The business owners require minimal user disruption. 
+There are strict security team requirements for storing passwords. 
+What authentication strategy should they use?
+
+A. Use G Suite Password Sync to replicate passwords into Google
+B. Federate authentication via SAML 2.0 to the existing Identity Provider
+C. Provision users in Google using the Google Cloud Directory Sync tool
+D. Ask users to set their Google password to match their corporate password
 ```
 
 ### Feedback
+* Correct answer: B
 
 ### References
-* 
+* https://cloud.google.com/solutions/patterns-for-authenticating-corporate-users-in-a-hybrid-environment
+* https://cloud.google.com/architecture/identity/federating-gcp-with-active-directory-synchronizing-user-accounts#deciding_what_to_provision
+* https://cloud.google.com/architecture/identity/federating-gcp-with-active-directory-configuring-single-sign-on
+* https://cloud.google.com/architecture/identity/best-practices-for-federating
 
 ***
 
