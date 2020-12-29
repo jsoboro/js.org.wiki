@@ -945,10 +945,14 @@ D. Enable Google Cloud Storage (GCS) log export to audit logs into a GCS bucket 
 ```
 
 ### Feedback
-* Correct Answer: A
+* Correct Answer: B
 
 ### References
-* 
+* https://cloud.google.com/blog/products/gcp/best-practices-for-working-with-google-cloud-audit-logging
+* https://cloud.google.com/iam/docs/roles-audit-logging#scenario_external_auditors
+* https://cloud.google.com/bigquery/docs/table-access-controls-faq
+* https://cloud.google.com/solutions/exporting-stackdriver-logging-for-security-and-access-analytics.
+* https://cloud.google.com/solutions/exporting-stackdriver-logging-for-compliance-requirements
 
 ***
 
