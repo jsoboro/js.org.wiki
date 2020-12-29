@@ -372,8 +372,17 @@ F. Migrate from MySQL to a managed NoSQL database like Google Cloud Datastore or
 
 ***
 
-## Q2
+## Q17
 ```
+A news feed web service has the following code running on Google App Engine. During peak load, users report that they can see news articles they already viewed.
+What is the most likely cause of this problem?
+```
+![0006100001](https://user-images.githubusercontent.com/5706596/103255435-9fe9fc80-49cc-11eb-8fb4-0025a917e81e.png)
+```
+A. The session variable is local to just a single instance
+B. The session variable is being overwritten in Cloud Datastore
+C. The URL of the API needs to be modified to prevent caching
+D. The HTTP Expires header needs to be set to -1 stop caching
 ```
 
 ### Feedback
