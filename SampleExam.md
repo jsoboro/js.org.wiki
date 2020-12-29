@@ -975,6 +975,7 @@ D. In a config file that has restricted access through ACLs
 
 ### References
 * https://cloud.google.com/kms/
+  * https://cloud.google.com/kms/docs/secret-management
 * https://cloud.google.com/secret-manager
 * https://cloud.google.com/kubernetes-engine/docs/concepts/secret
 
@@ -982,7 +983,8 @@ D. In a config file that has restricted access through ACLs
 
 ## Q43
 ```
-A lead engineer wrote a custom tool that deploys virtual machines in the legacy data center. He wants to migrate the custom tool to the new cloud environment.
+A lead engineer wrote a custom tool that deploys virtual machines in the legacy data center. 
+He wants to migrate the custom tool to the new cloud environment.
 You want to advocate for the adoption of Google Cloud Deployment Manager.
 What are two business risks of migrating to Cloud Deployment Manager? Choose 2 answers.
 
@@ -995,9 +997,10 @@ F. Cloud Deployment Manager only supports automation of Google Cloud resources
 ```
 
 ### Feedback
+* Correct Answer: C, F
 
 ### References
-* 
+* https://cloud.google.com/deployment-manager/docs/best-practices/#automation
 
 ***
 
