@@ -664,22 +664,35 @@ E. Enable Logging export to Google BigQuery and use ACLs and views to scope the 
 
 ***
 
-## Q2
+## Q29
 ```
+You have been asked to select the storage system for the click-data of your company's large portfolio of websites. 
+This data is streamed in from a custom website analytics package at a typical rate of 6,000 clicks per minute. 
+With bursts of up to 8,500 clicks per second. 
+It must have been stored for future analysis by your data science and user experience teams.
+Which storage infrastructure should you choose?
+
+A. Google Cloud SQL
+B. Google Cloud Bigtable
+C. Google Cloud Storage
+D. Google Cloud Datastore
 ```
 
 ### Feedback
+* Correct Answer: B
 
 ### References
-* 
+* https://cloud.google.com/storage-options/
 
 ***
 
-## Q2
+## Q30
 ```
+
 ```
 
 ### Feedback
+* Correct Answer: 
 
 ### References
 * 
