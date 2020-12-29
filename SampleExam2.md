@@ -146,7 +146,7 @@ D. Use Jenkins to monitor tags in the repository. Deploy staging tags to a stagi
 ```
 
 ### Feedback
-* Correct Answer: C
+* Correct Answer: D
 
 ### References
 * https://stackify.com/continuous-delivery-git-jenkins/
