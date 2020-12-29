@@ -966,14 +966,17 @@ You want to store the credentials securely. Where should you store the credentia
 
 A. In the source code
 B. In an environment variable
-C. In a secret management system
+C. In a secret management system(OR In a key management system, KMS)
 D. In a config file that has restricted access through ACLs
 ```
 
 ### Feedback
+* Correct Answer: C
 
 ### References
-* 
+* https://cloud.google.com/kms/
+* https://cloud.google.com/secret-manager
+* https://cloud.google.com/kubernetes-engine/docs/concepts/secret
 
 ***
 
