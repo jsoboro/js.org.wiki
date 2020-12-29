@@ -1082,54 +1082,106 @@ D. Add tags to each tier and set up firewall rules to allow the desired traffic 
 
 ## Q47
 ```
+Your development team has installed a new Linux kernel module on the batch servers in Google Compute Engine (GCE)
+ virtual machines (VMs) to speed up the nightly batch process. 
+Two days after the installation, 50% of the batch servers failed the nightly batch run. 
+You want to collect details on the failure to pass back to the development team.
+Which three actions should you take? Choose 3 answers.
+
+A. Use Stackdriver Logging to search for the module log entries
+B. Read the debug GCE Activity log using the API or Cloud Console
+C. Use gcloud or Cloud Console to connect to the serial console and observe the logs
+D. Identify whether a live migration event of the failed server occurred, using in the activity log
+E. Adjust the Google Stackdriver timeline to match the failure time, and observe the batch server metrics
+F. Export a debug VM into an image, and run the image on a local server where kernel log messages will be displayed on the native screen
 ```
 
 ### Feedback
-
-### References
-* 
+* Correct Answer: A, C, E
 
 
 ***
 
-## Q
+## Q48
 ```
+Your company wants to try out the cloud with low risk. 
+They want to archive approximately 100 TB of their log data to the cloud and test the analytics features available to them there,
+ while also retaining that data as a long-term disaster recovery backup.
+Which two steps should you take? Choose 2 answers.
+
+A. Load logs into Google BigQuery
+B. Load logs into Google Cloud SQL
+C. Import logs into Google Stackdriver
+D. Insert logs into Google Cloud Bigtable
+E. Upload log files into Google Cloud Storage
 ```
 
 ### Feedback
+* Correct Answer: A, E
+* A is correct because BigQuery is a serverless warehouse for analytics and supports the volume and analytics requirement.
+* B is not correct because Cloud SQL does not support the expected 100 TB. Additionally, Cloud SQL is a relational database and not the best fit for time-series log data formats.
+* C is not correct because Cloud Logging is optimized for monitoring, error reporting, and debugging instead of analytics queries.
+* D is not correct because Cloud Bigtable is optimized for read-write latency and analytics throughput, not analytics querying and reporting.
+* E is correct because Cloud Storage provides the Coldline and Archive storage classes to support long-term storage with infrequent access, which would support the long-term disaster recovery backup requirement.
 
 ### References
-* 
+* https://cloud.google.com/storage/docs/storage-classes#coldline
+* https://cloud.google.com/bigtable/
+* https://cloud.google.com/products/operations
+* https://cloud.google.com/sql/
+* https://cloud.google.com/bigquery/
 
 ***
 
-## Q
+## Q49
 ```
+You created a pipeline that can deploy your source code changes to your infrastructure in instance groups for self-healing. 
+One of the changes negatively affects your key performance indicator. 
+You are not sure how to fix it, and investigation could take up to a week.
+What should you do?
+
+A. Log in to a server, and iterate on the fox locally
+B. Revert the source code change, and rerun the deployment pipeline
+C. Log into the servers with the bad code change, and swap in the previous code
+D. Change the instance group template to the previous one, and delete all instances
 ```
 
 ### Feedback
+* Correct Answer: B
+* Compare: D
 
 ### References
-* 
+* https://cloud.google.com/compute/docs/instance-groups/rolling-out-updates-to-managed-instance-groups#rolling_back_an_update
 
 ***
 
-## Q
+## Q50
 ```
+Your organization wants to control IAM policies for different departments independently, but centrally.
+Which approach should you take?
+
+A. Multiple Organizations with multiple Folders
+B. Multiple Organizations, one for each department
+C. A single Organization with Folders for each department
+D. A single Organization with multiple projects, each with a central owner
 ```
 
 ### Feedback
+* Correct Answer: C
 
 ### References
-* 
+* Folders are nodes in the Cloud Platform Resource Hierarchy. A folder can contain projects, other folders, or a combination of both. You can use folders to group projects under an organization in a hierarchy. For example, your organization might contain multiple departments, each with its own set of GCP resources. Folders allow you to group these resources on a per-department basis. Folders are used to group resources that share common IAM policies. While a folder can contain multiple folders or resources, a given folder or resource can have exactly one parent.
+  * https://cloud.google.com/resource-manager/docs/creating-managing-folders
 
 ***
 
-## Q
+## Q51
 ```
+
 ```
 
 ### Feedback
+* Correct Answer: C
 
 ### References
 * 
