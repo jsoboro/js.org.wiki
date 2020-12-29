@@ -811,22 +811,41 @@ E. Copy the source after the package dependencies (Python and pip) are installed
 
 ***
 
-## Q2
+## Q36
 ```
+Your solution is producing performance bugs in production that you did not see in staging and test environments. 
+You want to adjust your test and deployment procedures to avoid this problem in the future.
+What should you do?
+
+A. Deploy fewer changes to production
+B. Deploy smaller changes to production
+C. Increase the load on your test and staging environments
+D. Deploy changes to a small subset of users before rolling out to production
 ```
 
 ### Feedback
+* Correct Answer: D
 
 ### References
-* 
+* https://cloud.google.com/solutions/application-deployment-and-testing-strategies#canary_test_pattern
 
 ***
 
-## Q2
+## Q37
 ```
+A small number of API requests to your microservices-based application take a very long time. 
+You know that each request to the API can traverse many services.
+You want to know which service takes the longest in those cases.
+What should you do?
+
+A. Set timeouts on your application so that you can fail requests faster
+B. Send custom metrics for each of your requests to Stackdriver Monitoring
+C. Use Stackdriver Monitoring to look for insights that show when your API latencies are high
+D. Instrument your application with Stackdriver Trace in order to break down the request latencies at each microservice
 ```
 
 ### Feedback
+* Correct Answer: 
 
 ### References
 * 
