@@ -1,5 +1,5 @@
 ## Links
-* https://www.examtopics.com/exams/google/professional-cloud-architect/view/10/
+* https://www.examtopics.com/exams/google/professional-cloud-architect/view/
   * https://www.examtopics.com/discussions/google/view/7212-exam-professional-cloud-architect-topic-1-question-55/
 
 
