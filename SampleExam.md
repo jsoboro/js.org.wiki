@@ -616,25 +616,51 @@ D. Roll back to an earlier known good release, then push the release again at a 
 
 ***
 
-## Q2
+## Q27
 ```
+A production database virtual machine on Google Compute Engine has an ext4-formatted persistent disk for data files. 
+The database is about to run out of storage space.
+How can you remediate the problem with the least amount of downtime?
+
+A. In the Cloud Platform Console, increase the size of the persistent disk and use the resize2fs command in Linux.
+B. Shut down the virtual machine, use the Cloud Platform Console to increase the persistent disk size, then restart the virtual machine
+C. In the Cloud Platform Console, increase the size of the persistent disk and verify the new space is ready to use with the fdisk command in Linux
+D. In the Cloud Platform Console, create a new persistent disk attached to the virtual machine, format and mount it, and configure the database service to move the files to the new disk
+E. In the Cloud Platform Console, create a snapshot of the persistent disk restore the snapshot to a new larger disk, unmount the old disk, mount the new disk and restart the database service
 ```
 
 ### Feedback
+* Correct Answer: A
 
 ### References
-* 
+* On Linux instances, connect to your instance and manually resize your partitions and file systems to use the additional disk space that you added.
+Extend the file system on the disk or the partition to use the added space. If you grew a partition on your disk, specify the partition. If your disk does not have a partition table, specify only the disk ID. sudo resize2fs /dev/[DISK_ID][PARTITION_NUMBER] where [DISK_ID] is the device name and [PARTITION_NUMBER] is the partition number for the device where you are resizing the file system.
+   * https://cloud.google.com/compute/docs/disks/add-persistent-disk
 
 ***
 
-## Q2
+## Q28
 ```
+Your application needs to process credit card transactions. 
+You want the smallest scope of Payment Card Industry (PCI) compliance without compromising the ability
+ to analyze transactional data and trends relating to which payment methods are used.
+How should you design your architecture? 
+
+A. Create a tokenizer service and store only tokenized data
+B. Create separate projects that only process credit card data
+C. Create separate subnetworks and isolate the components that process credit card data
+D. Streamline the audit discovery phase by labeling all of the virtual machines (VMs) that process PCI data
+E. Enable Logging export to Google BigQuery and use ACLs and views to scope the data shared with the auditor
 ```
 
 ### Feedback
+* Correct Answer: A
 
 ### References
-* 
+* https://cloud.google.com/solutions/tokenizing-sensitive-cardholder-data-for-pci-dss
+  * https://www.sans.org/reading-room/whitepapers/compliance/ways-reduce-pci-dss-audit-scope-tokenizing-cardholder-data-33194
+  * Should be Tokenization https://www.pcisecuritystandards.org/documents/Tokenization_Guidelines_Info_Supplement.pdf
+* https://cloud.google.com/solutions/pci-dss-compliance-in-gcp#streaming_logs_to_bigquery
 
 ***
 
