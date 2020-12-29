@@ -1,5 +1,5 @@
 ## Links
-* https://www.examtopics.com/exams/google/professional-cloud-architect/view/9/
+* https://www.examtopics.com/exams/google/professional-cloud-architect/view/10/
   * https://www.examtopics.com/discussions/google/view/7212-exam-professional-cloud-architect-topic-1-question-55/
 
 
@@ -1023,8 +1023,8 @@ D. Google Kubernetes Engine, Jenkins, and Cloud Load Balancing
 ```
 
 ### Feedback
-* Correct Answer: A
-* Compare: D
+* Correct Answer: D
+* Compare: A
 
 ### References
 * https://cloud.google.com/solutions/jenkins-on-kubernetes-engine
@@ -1045,24 +1045,42 @@ D. Create a shutdown script, registered as a xinetd service in Linux, and use th
 ```
 
 ### Feedback
+* Correct Answer: C
 
 ### References
-* 
+* A startup script, or a shutdown script, is specified through the metadata server, using startup script metadata keys.
+  * https://cloud.google.com/compute/docs/startupscript
 
 ***
 
-## Q
+## Q46
 ```
+Your organization has a 3-tier web application deployed in the same network on Google Cloud Platform. 
+Each tier (web, API, and database) scales independently of the others. 
+Network traffic should flow through the web to the API tier and then on to the database tier. 
+Traffic should not flow between the web and the database tier.
+How should you configure the network?
+
+A. Add each tier to a different subnetwork
+B. Set up software based firewalls on individual VMs
+C. Add tags to each tier and set up routes to allow the desired traffic flow
+D. Add tags to each tier and set up firewall rules to allow the desired traffic flow
 ```
 
 ### Feedback
+* Correct Answer: D
 
 ### References
-* 
+* Google Cloud Platform(GCP) enforces firewall rules through rules and tags. GCP rules and tags can be defined once and used across all regions.
+  * https://cloud.google.com/docs/compare/openstack/
+  * https://aws.amazon.com/it/blogs/aws/building-three-tier-architectures-with-security-groups/
+  * https://cloud.google.com/vpc/docs/using-vpc
+  * https://cloud.google.com/vpc/docs/routes
+  * https://cloud.google.com/vpc/docs/add-remove-network-tags
 
 ***
 
-## Q
+## Q47
 ```
 ```
 
