@@ -834,9 +834,9 @@ D. Deploy changes to a small subset of users before rolling out to production
 ## Q37
 ```
 A small number of API requests to your microservices-based application take a very long time. 
-You know that each request to the API can traverse many services.
-You want to know which service takes the longest in those cases.
-What should you do?
+You know that each request to the API can traverse many services. 
+You want to know which service takes the longest in those cases. 
+What should you do? 
 
 A. Set timeouts on your application so that you can fail requests faster
 B. Send custom metrics for each of your requests to Stackdriver Monitoring
@@ -845,15 +845,123 @@ D. Instrument your application with Stackdriver Trace in order to break down the
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: D
+
+### References
+* https://cloud.google.com/trace/docs/quickstart#find_a_trace
+
+***
+
+## Q38
+```
+During a high traffic portion of the day, one of your relational databases crashes, 
+but the replica is never promoted to a master. You want to avoid this in the future.
+What should you do?
+
+A. Use a different database
+B. Choose larger instances for your database
+C. Create snapshots of your database more regularly
+D. Implement routinely scheduled failovers of your databases
+```
+
+### Feedback
+* Correct Answer: D
+* Compare: B
+
+### References
+* https://cloud.google.com/sql/docs/mysql/replication.
+* https://cloud.google.com/sql/docs/mysql/replication/cross-region-replicas
+
+***
+
+## Q39
+```
+Your organization requires that metrics from all applications be retained for 5 years for future analysis in possible legal proceedings.
+Which approach should you use? 
+
+A. Grant the security team access to the logs in each Project
+B. Configure Stackdriver Monitoring for all Projects, and export to BigQuery
+C. Configure Stackdriver Monitoring for all Projects with the default retention policies
+D. Configure Stackdriver Monitoring for all Projects, and export to Google Cloud Storage
+```
+
+### Feedback
+* Correct: D
+* Compare: B
+* A and C can be quickly ruled out because none of them is solution for the requirements "retained for 5 years"
+* Between B and D, the difference is where to store, BigQuery or Cloud Storage. Since the main concern is extended storing period, D (Correct Answer) is better choice, and the "retained for 5 years for future analysis" further qualifies it, for example, using Coldline storage class.
+* With regards of BigQuery, while it is also a low-cost storage, but the main purpose is for analysis. Also, logs stored in Cloud Storage is easy to transport to BigQuery or do query directly against the files saved in Cloud Storage if and whenever needed.
+
+### References
+* Stackdriver Logging provides you with the ability to filter, search, and view logs from your cloud and open source application services. Allows you to define metrics based on log contents that are incorporated into dashboards and alerts. Enables you to export logs to BigQuery, Google Cloud Storage, and Pub/Sub.
+  * https://cloud.google.com/stackdriver/
+  * https://cloud.google.com/solutions/exporting-stackdriver-logging-for-compliance-requirements
+* Overview of storage classes, price, and use cases https://cloud.google.com/storage/docs/storage-classes
+* Why export logs? https://cloud.google.com/logging/docs/export/
+* StackDriver Quotas and Limits for Monitoring https://cloud.google.com/monitoring/quotas
+* The BigQuery pricing. https://cloud.google.com/bigquery/pricing
+
+***
+
+## Q40
+```
+Your company has decided to build a backup replica of their on-premises user authentication PostgreSQL database on Google Cloud Platform. 
+The database is 4 TB, and large updates are frequent. 
+Replication requires private address space communication.
+Which networking approach should you use?
+
+A. Google Cloud Dedicated Interconnect
+B. Google Cloud VPN connected to the data center network
+C. A NAT and TLS translation gateway installed on-premises
+D. A Google Compute Engine instance with a VPN server installed connected to the data center network
+```
+
+### Feedback
+* Correct Answer: A
+
+### References
+* Google Cloud Dedicated Interconnect provides direct physical connections and RFC 1918 communication between your on-premises network and Google's network. Dedicated Interconnect enables you to transfer large amounts of data between networks, which can be more cost effective than purchasing additional bandwidth over the public Internet or using VPN tunnels.
+  * https://cloud.google.com/interconnect/docs/details/dedicated
+* Benefits:
+✑ Traffic between your on-premises network and your VPC network doesn't traverse the public Internet. Traffic traverses a dedicated connection with fewer hops, meaning there are less points of failure where traffic might get dropped or disrupted.
+✑ Your VPC network's internal (RFC 1918) IP addresses are directly accessible from your on-premises network. You don't need to use a NAT device or VPN tunnel to reach internal IP addresses. Currently, you can only reach internal IP addresses over a dedicated connection. To reach Google external IP addresses, you must use a separate connection.
+✑ You can scale your connection to Google based on your needs. Connection capacity is delivered over one or more 10 Gbps Ethernet connections, with a maximum of eight connections (80 Gbps total per interconnect).
+✑ The cost of egress traffic from your VPC network to your on-premises network is reduced. A dedicated connection is generally the least expensive method if you have a high-volume of traffic to and from Google's network.
+
+
+***
+
+## Q41
+```
+Auditors visit your teams every 12 months and ask to review all the Google Cloud Identity and Access Management 
+ (Cloud IAM) policy changes in the previous 12 months. 
+You want to streamline and expedite the analysis and audit process.
+What should you do?
+
+A. Create custom Google Stackdriver alerts and send them to the auditor
+B. Enable Logging export to Google BigQuery and use ACLs and views to scope the data shared with the auditor
+C. Use cloud functions to transfer log entries to Google Cloud SQL and use ACLs and views to limit an auditor's view
+D. Enable Google Cloud Storage (GCS) log export to audit logs into a GCS bucket and delegate access to the bucket
+```
+
+### Feedback
+* Correct Answer: A
 
 ### References
 * 
 
 ***
 
-## Q2
+## Q42
 ```
+You are designing a large distributed application with 30 microservices. 
+Each of your distributed microservices needs to connect to a database back-end. 
+You want to store the credentials securely. Where should you store the credentials?
+
+A. In the source code
+B. In an environment variable
+C. In a secret management system
+D. In a config file that has restricted access through ACLs
 ```
 
 ### Feedback
@@ -863,30 +971,18 @@ D. Instrument your application with Stackdriver Trace in order to break down the
 
 ***
 
-## Q2
+## Q43
 ```
-```
+A lead engineer wrote a custom tool that deploys virtual machines in the legacy data center. He wants to migrate the custom tool to the new cloud environment.
+You want to advocate for the adoption of Google Cloud Deployment Manager.
+What are two business risks of migrating to Cloud Deployment Manager? Choose 2 answers.
 
-### Feedback
-
-### References
-* 
-
-***
-
-## Q2
-```
-```
-
-### Feedback
-
-### References
-* 
-
-***
-
-## Q2
-```
+A. Cloud Deployment Manager uses Python
+B. Cloud Deployment Manager APIs could be deprecated in the future
+C. Cloud Deployment Manager is unfamiliar to the company's engineers
+D. Cloud Deployment Manager requires a Google APIs service account to run
+E. Cloud Deployment Manager can be used to permanently delete cloud resources
+F. Cloud Deployment Manager only supports automation of Google Cloud resources
 ```
 
 ### Feedback
@@ -896,30 +992,21 @@ D. Instrument your application with Stackdriver Trace in order to break down the
 
 ***
 
-## Q2
+## Q44
 ```
-```
+A development manager is building a new application. He asks you to review his requirements and identify what cloud technologies he can use to meet them. The application must:
+1. Be based on open-source technology for cloud portability
+2. Dynamically scale compute capacity based on demand
+3. Support continuous software delivery
+4. Run multiple segregated copies of the same application stack
+5. Deploy application bundles using dynamic templates
+6. Route network traffic to specific services based on URL
+Which combination of technologies will meet all of his requirements?
 
-### Feedback
-
-### References
-* 
-
-***
-
-## Q
-```
-```
-
-### Feedback
-
-### References
-* 
-
-***
-
-## Q
-```
+A. Google Kubernetes Engine, Jenkins, and Helm
+B. Google Kubernetes Engine and Cloud Load Balancing
+C. Google Kubernetes Engine and Cloud Deployment Manager
+D. Google Kubernetes Engine, Jenkins, and Cloud Load Balancing
 ```
 
 ### Feedback
@@ -929,8 +1016,16 @@ D. Instrument your application with Stackdriver Trace in order to break down the
 
 ***
 
-## Q
+## Q45
 ```
+You have created several pre-emptible Linux virtual machine instances using Google Compute Engine. 
+You want to properly shut down your application before the virtual machines are preempted.
+What should you do?
+
+A. Create a shutdown script named k99.shutdown in the /etc/rc.6.d/ directory
+B. Create a shutdown script registered as a xinetd service in Linux and configure a Stackdriver endpoint check to call the service
+C. Create a shutdown script and use it as the value for a new metadata entry with the key shutdown-script in the Cloud Platform Console when you create the new virtual machine instance
+D. Create a shutdown script, registered as a xinetd service in Linux, and use the gcloud compute instances add-metadata command to specify the service URL as the value for a new metadata entry with the key shutdown-script-url
 ```
 
 ### Feedback
