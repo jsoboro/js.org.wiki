@@ -573,25 +573,46 @@ D. Ask users to set their Google password to match their corporate password
 
 ***
 
-## Q2
+## Q25
 ```
+Your company has successfully migrated to the cloud and wants to analyze their data stream to optimize operations. 
+They do not have any existing code for this analysis, so they are exploring all their options. 
+These options include a mix of batch and stream processing, as they are running some hourly jobs and live- processing some data as it comes in.
+Which technology should they use for this?
+
+A. Google Cloud Dataproc
+B. Google Cloud Dataflow
+C. Google Container Engine with Bigtable
+D. Google Compute Engine with Google BigQuery
 ```
 
 ### Feedback
+* Correct Answer: B
 
 ### References
-* 
+* Cloud Dataflow is a fully-managed service for transforming and enriching data in stream (real time) and batch (historical) modes with equal reliability and expressiveness -- no more complex workarounds or compromises needed.
+  * https://cloud.google.com/dataflow/
 
 ***
 
-## Q2
+## Q26
 ```
+Your customer is receiving reports that their recently updated Google App Engine application is taking approximately 30 seconds to load for some of their users.
+This behavior was not reported before the update.
+What strategy should you take?
+
+A. Work with your ISP to diagnose the problem
+B. Open a support ticket to ask for network capture and flow data to diagnose the problem, then roll back your application
+C. Roll back to an earlier known good release initially, then use Stackdriver Trace and Logging to diagnose the problem in a development/test/staging environment
+D. Roll back to an earlier known good release, then push the release again at a quieter period to investigate. Then use Stackdriver Trace and Logging to diagnose the problem
 ```
 
 ### Feedback
+* Correct Answer: C
 
 ### References
-* 
+* Stackdriver Logging allows you to store, search, analyze, monitor, and alert on log data and events from Google Cloud Platform and Amazon Web Services(AWS). Our API also allows ingestion of any custom log data from any source. Stackdriver Logging is a fully managed service that performs at scale and can ingest application and system log data from thousands of VMs. Even better, you can analyze all that log data in real time.
+  * https://cloud.google.com/logging/
 
 ***
 
