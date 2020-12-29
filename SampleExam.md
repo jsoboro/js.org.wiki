@@ -463,7 +463,7 @@ E. Store all state in a Local SSD, snapshot the persistent disks, and terminate 
 
 ***
 
-## Q2
+## Q21
 ```
 ```
 
@@ -807,9 +807,362 @@ E. Store all state in a Local SSD, snapshot the persistent disks, and terminate 
 
 ## Q
 ```
+
 ```
 
 ### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
 
 ### References
 * 
