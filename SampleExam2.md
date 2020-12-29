@@ -137,7 +137,7 @@ D. Utilize free tier and committed use discounts. Provide training to the team a
 ## Q58
 ```
 You are building a continuous deployment pipeline for a project stored in a Git source repository
- and want to ensure that code changes can be verified deploying to production. What should you do?
+ and want to ensure that code changes can be verified before deploying to production. What should you do?
 
 A. Use Spinnaker to deploy builds to production using the red/black deployment strategy so that changes can easily be rolled back.
 B. Use Spinnaker to deploy builds to production and run tests on production deployments.
@@ -155,29 +155,46 @@ D. Use Jenkins to monitor tags in the repository. Deploy staging tags to a stagi
 
 ***
 
-## Q
+## Q59
 ```
+You have an outage in your Compute Engine managed instance group: all instance keep restarting after 5 seconds. 
+You have a health check configured, but autoscaling is disabled. 
+Your colleague, who is a Linux expert, offered to look into the issue. 
+You need to make sure that he can access the VMs. What should you do?
 
+A. Grant your colleague the IAM role of project Viewer
+B. Perform a rolling restart on the instance group
+C. Disable the health check for the instance group. Add his SSH key to the project-wide SSH keys
+D. Disable autoscaling for the instance group. Add his SSH key to the project-wide SSH Keys
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: C
 
 ### References
-* 
+* https://cloud.google.com/compute/docs/access#granting_users_ssh_access_to_vm_instances
+* https://cloud.google.com/compute/docs/access#accesscontrolusers
+* https://cloud.google.com/compute/docs/instance-groups/autohealing-instances-in-migs
 
 ***
 
-## Q
+## Q60
 ```
+Your company is migrating its on-premises data center into the cloud. 
+As part of the migration, you want to integrate Kubernetes Engine for workload orchestration. 
+Parts of your architecture must also be PCI DSS-compliant. Which of the following is most accurate?
 
+A. App Engine is the only compute platform on GCP that is certified for PCI DSS hosting.
+B. Kubernetes Engine cannot be used under PCI DSS because it is considered shared hosting.
+C. Kubernetes Engine and GCP provide the tools you need to build a PCI DSS-compliant environment.
+D. All Google Cloud services are usable because Google Cloud Platform is certified PCI-compliant.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: C
 
 ### References
-* 
+* https://cloud.google.com/solutions/pci-dss-and-gke-guide
 
 ***
 
