@@ -1,5 +1,5 @@
 ## Links
-* https://www.examtopics.com/exams/google/professional-cloud-architect/view/11/
+* https://www.examtopics.com/exams/google/professional-cloud-architect/view/12/
 
 ***
 
@@ -134,16 +134,23 @@ D. Utilize free tier and committed use discounts. Provide training to the team a
 
 ***
 
-## Q
+## Q58
 ```
+You are building a continuous deployment pipeline for a project stored in a Git source repository
+ and want to ensure that code changes can be verified deploying to production. What should you do?
 
+A. Use Spinnaker to deploy builds to production using the red/black deployment strategy so that changes can easily be rolled back.
+B. Use Spinnaker to deploy builds to production and run tests on production deployments.
+C. Use Jenkins to build the staging branches and the master branch. Build and deploy changes to production for 10% of users before doing a complete rollout.
+D. Use Jenkins to monitor tags in the repository. Deploy staging tags to a staging environment for testing. After testing, tag the repository for production and deploy that to the production environment.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: C
 
 ### References
-* 
+* https://github.com/GoogleCloudPlatform/continuous-deployment-on-kubernetes/blob/master/README.md
+* https://cloud.google.com/solutions/continuous-delivery-spinnaker-kubernetes-engine
 
 ***
 
