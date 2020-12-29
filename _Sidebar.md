@@ -11,6 +11,7 @@
 </details>
 <details open><summary>GCP</summary>
 
+* [[Principles|Principles]]
 * [[Solutions|Solutions]]
 * [[Case Studies|CaseStudy]]
   * [[Gaming|Gaming]]
