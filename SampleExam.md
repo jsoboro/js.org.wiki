@@ -386,42 +386,80 @@ D. The HTTP Expires header needs to be set to -1 stop caching
 ```
 
 ### Feedback
-
-### References
-* 
+* Correct Answer: A
 
 ***
 
-## Q2
+## Q18
 ```
+An application development team believes their current logging tool will not meet their needs for their new cloud-based product. 
+They want a better tool to capture errors and help them analyze their historical log data. 
+You want to help them find a solution that meets their needs.
+What should you do?
+
+A. Direct them to download and install the Google StackDriver logging agent
+B. Send them a list of online resources about logging best practices
+C. Help them define their requirements and assess viable logging tools
+D. Help them upgrade their current tool to take advantage of any new features
 ```
 
 ### Feedback
+* Correct Answer: C
 
 ### References
-* 
+* https://cloud.google.com/logging/docs/agent/installation
+* https://medium.com/google-cloud/hidden-super-powers-of-stackdriver-logging-ca110dae7e74
 
 ***
 
-## Q2
+## Q19
 ```
+You need to reduce the number of unplanned rollbacks of erroneous production deployments in your company's web hosting platform. 
+Improvement to the QA/Test processes accomplished an 80% reduction.
+Which additional two approaches can you take to further reduce the rollbacks? Choose 2 answers.
+
+A. Introduce a green-blue deployment model
+B. Replace the QA environment with canary releases
+C. Fragment the monolithic platform into microservices
+D. Reduce the platform's dependency on relational database systems
+E. Replace the platform's relational database systems with a NoSQL database
 ```
 
 ### Feedback
+* Correct Answer: A, C
 
-### References
-* 
 
 ***
 
-## Q2
+## Q20
 ```
+To reduce costs, the Director of Engineering has required all developers
+ to move their development infrastructure resources from on-premises virtual machines(VMs) to Google Cloud Platform. 
+These resources go through multiple start/stop events during the day and require state to persist. 
+You have been asked to design the process of running a development environment in Google Cloud while providing cost visibility to the finance department. 
+Which two steps should you take? Choose 2 answers.
+
+A. Use the - -no-auto-delete flag on all persistent disks and stop the VM
+B. Use the - -auto-delete flag on all persistent disks and terminate the VM
+C. Apply VM CPU utilization label and include it in the BigQuery billing export
+D. Use Google BigQuery billing export and labels to associate cost to groups
+E. Store all state into local SSD, snapshot the persistent disks, and terminate the VM
+F. Store all state in Google Cloud Storage, snapshot the persistent disks, and terminate the VM
 ```
 
 ### Feedback
+* A, D
 
 ### References
-* 
+* official Mock Test
+```
+A. Use persistent disks to store the state. Start and stop the VM as needed.
+B. Use the --auto-delete flag on all persistent disks before stopping the VM.
+C. Apply VM CPU utilization label and include it in the BigQuery billing export.
+D. Use BigQuery billing export and labels to relate cost to groups.
+E. Store all state in a Local SSD, snapshot the persistent disks, and terminate the VM.
+```
+  * Correct answer: A, D
 
 ***
 
