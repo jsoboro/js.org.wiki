@@ -149,6 +149,7 @@ D. Use Jenkins to monitor tags in the repository. Deploy staging tags to a stagi
 * Correct Answer: C
 
 ### References
+* https://stackify.com/continuous-delivery-git-jenkins/
 * https://github.com/GoogleCloudPlatform/continuous-deployment-on-kubernetes/blob/master/README.md
 * https://cloud.google.com/solutions/continuous-delivery-spinnaker-kubernetes-engine
 
