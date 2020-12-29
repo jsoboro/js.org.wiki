@@ -367,7 +367,8 @@ F. Migrate from MySQL to a managed NoSQL database like Google Cloud Datastore or
 * Correct: A, D, E
 
 ### References
-* 
+* https://cloud.google.com/appengine/docs/standard/java/tools/uploadinganapp 
+* https://cloud.google.com/appengine/docs/standard/java/building-app/cloud-sql
 
 ***
 
