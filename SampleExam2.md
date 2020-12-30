@@ -347,9 +347,62 @@ D. Upload the required installation files to Cloud Source Repositories and use f
 
 ***
 
-## Q
+## Q68
+```
+Your company is moving 75 TB of data into Google Cloud. 
+You want to use Cloud Storage and follow Google-recommended practices. 
+What should you do?
+
+A. Move your data onto a Transfer Appliance. Use a Transfer Appliance Rehydrator to decrypt the data into Cloud Storage.
+B. Move your data onto a Transfer Appliance. Use Cloud Dataprep to decrypt the data into Cloud Storage.
+C. Install gsutil on each server that contains data. Use resumable transfers to upload the data into Cloud Storage.
+D. Install gsutil on each server containing data. Use streaming transfers to upload the data into Cloud Storage.
 ```
 
+### Feedback
+* Correct Answer: A
+
+### References
+* https://cloud.google.com/solutions/transferring-big-data-sets-to-gcp
+* https://cloud.google.com/transfer-appliance/docs/2.0/overview
+  * https://cloud.google.com/transfer-appliance/docs/2.0/data-rehydration
+* https://cloud.google.com/storage-transfer/docs/overview
+* https://cloud.google.com/solutions/migration-to-google-cloud-transferring-your-large-datasets
+  * The expected turnaround time for a network appliance to be shipped, loaded with your data, shipped back, and rehydrated on Google Cloud is 50 days. If your online transfer timeframe is calculated to be substantially more than this timeframe, consider Transfer Appliance.
+* https://cloud.google.com/solutions/images/big-data-transfer-how-to-get-started-transfer-size-and-speed.png
+* Transfer Appliance is a good fit for your data transfer needs if:
+  * You are an existing Google Cloud Platform (GCP) customer.
+  * Your data size is greater than or equal to 10TB.
+  * Your data resides in locations that Transfer Appliance is available.
+  * It would take more than one week to upload your data.
+
+***
+
+## Q69
+```
+You have an application deployed on Kubernetes Engine using a Deployment named echo-deployment. The deployment is exposed using a Service called echo- service. You need to perform an update to the application with minimal downtime to the application. What should you do?
+A. Use kubectl set image deployment/echo-deployment <new-image>
+B. Use the rolling update functionality of the Instance Group behind the Kubernetes cluster
+C. Update the deployment yaml file with the new container image. Use kubectl delete deployment/echo-deployment and kubectl create ""f <yaml-file>
+D. Update the service yaml file which the new container image. Use kubectl delete service/echo-service and kubectl create ""f <yaml-file>
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q70
+```
+Your company is using BigQuery as its enterprise data warehouse. Data is distributed over several Google Cloud projects. All queries on BigQuery need to be billed on a single project. You want to make sure that no query costs are incurred on the projects that contain the data. Users should be able to query the datasets, but not edit them.
+How should you configure users' access roles?
+A. Add all users to a group. Grant the group the role of BigQuery user on the billing project and BigQuery dataViewer on the projects that contain the data.
+B. Add all users to a group. Grant the group the roles of BigQuery dataViewer on the billing project and BigQuery user on the projects that contain the data.
+C. Add all users to a group. Grant the group the roles of BigQuery jobUser on the billing project and BigQuery dataViewer on the projects that contain the data.
+D. Add all users to a group. Grant the group the roles of BigQuery dataViewer on the billing project and BigQuery jobUser on the projects that contain the data.
 ```
 
 ### Feedback
@@ -475,214 +528,6 @@ D. Upload the required installation files to Cloud Source Repositories and use f
 ### References
 * 
 
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
 
 ***
 
@@ -853,3 +698,652 @@ D. Upload the required installation files to Cloud Source Repositories and use f
 ### References
 * 
 
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q
+```
+
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
