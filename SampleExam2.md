@@ -1,5 +1,5 @@
 ## Links
-* https://www.examtopics.com/exams/google/professional-cloud-architect/view/15/
+* https://www.examtopics.com/exams/google/professional-cloud-architect/view/17/
 
 ***
 
@@ -587,9 +587,9 @@ Such batch calls are faster than making separate calls for each individual entit
 You need to upload files from your on-premises environment to Cloud Storage. 
 You want the files to be encrypted on Cloud Storage using customer-supplied encryption keys. What should you do?
 
-A. Supply the encryption key in a .boto configuration file. Use gsutil to upload the files.
-B. Supply the encryption key using gcloud config. Use gsutil to upload the files to that bucket.
-C. Use gsutil to upload the files, and use the flag --encryption-key to supply the encryption key.
+A. Supply the encryption key in a .boto configuration file. Use gsutil to upload the files. 
+B. Supply the encryption key using gcloud config. Use gsutil to upload the files to that bucket. 
+C. Use gsutil to upload the files, and use the flag --encryption-key to supply the encryption key. 
 D. Use gsutil to create a bucket, and use the flag --encryption-key to supply the encryption key. Use gsutil to upload the files to that bucket.
 ```
 
@@ -608,34 +608,55 @@ cp /some/local/file gs://my-bucket/
 
 ***
 
-## Q
+## Q79
 ```
+Your customer wants to capture multiple GBs of aggregate real-time key performance indicators (KPIs)
+ from their game servers running on Google Cloud Platform and monitor the KPIs with low latency. 
+How should they capture the KPIs?
 
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-
-***
-
-## Q
-```
-
+A. Store time-series data from the game servers in Google Bigtable, and view it using Google Data Studio.
+B. Output custom metrics to Stackdriver from the game servers, and create a Dashboard in Stackdriver Monitoring Console to view them.
+C. Schedule BigQuery load jobs to ingest analytics files uploaded to Cloud Storage every ten minutes, and visualize the results in Google Data Studio.
+D. Insert the KPIs into Cloud Datastore entities, and run ad hoc analysis and visualizations of them in Cloud Datalab.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: B
 
 ### References
-* 
+* https://cloud.google.com/solutions/data-lifecycle-cloud-platform
+* https://cloud.google.com/monitoring/api/v3/metrics-details#metric-kinds
+* https://cloud.google.com/monitoring/api/v3/latency-n-retention#latency
+* https://cloud.google.com/monitoring/custom-metrics
+* https://cloud.google.com/monitoring/dashboards
+* https://datastudio.google.com/data
 
 ***
 
-## Q
+## Q80
+```
+You have a Python web application with many dependencies that requires 0.1 CPU cores and 128 MB of memory to operate in production. 
+You want to monitor and maximize machine utilization. 
+You also want to reliably deploy new versions of the application. Which set of steps should you take?
+
+A. Perform the following: 1. Create a managed instance group with f1-micro type machines. 2. Use a startup script to clone the repository, check out the production branch, install the dependencies, and start the Python app. 3. Restart the instances to automatically deploy new production releases.
+B. Perform the following: 1. Create a managed instance group with n1-standard-1 type machines. 2. Build a Compute Engine image from the production branch that contains all of the dependencies and automatically starts the Python app. 3. Rebuild the Compute Engine image, and update the instance template to deploy new production releases.
+C. Perform the following: 1. Create a Kubernetes Engine cluster with n1-standard-1 type machines. 2. Build a Docker image from the production branch with all of the dependencies, and tag it with the version number. 3. Create a Kubernetes Deployment with the imagePullPolicy set to "IfNotPresent" in the staging namespace, and then promote it to the production namespace after testing.
+D. Perform the following: 1. Create a GKE cluster with n1-standard-4 type machines. 2. Build a Docker image from the master branch with all of the dependencies, and tag it with "latest". 3. Create a Kubernetes Deployment in the default namespace with the imagePullPolicy set to "Always". Restart the pods to automatically deploy new production releases.
+```
+
+### Feedback
+* Correct Answer: C
+
+### References
+* https://cloud.google.com/compute/docs/machine-types
+* https://cloud.google.com/compute/docs/containers/deploying-containers
+  * Running each microservice on a separate virtual machine (VM) on Compute Engine could make the operating system overhead a significant part of your cost. Google Kubernetes Engine lets you deploy multiple containers and groups of containers for each VM instance, which can allocate host VM resources more efficiently to microservices with a smaller footprint.
+* https://cloud.google.com/compute/docs/instance-templates
+
+***
+
+## Q81
 ```
 
 ```
