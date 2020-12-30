@@ -211,88 +211,139 @@ D. Connect Cloud Dataprep to your on-premises systems. Use Cloud Dataprep to exp
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: B
 
-### References
-* 
 
 ***
 
-## Q
+## Q62
 ```
+Google Cloud Platform resources are managed hierarchically using organization, folders, and projects. 
+When Cloud Identity and Access Management (IAM) policies exist at these different levels,
+ what is the effective policy at a particular node of the hierarchy?
 
+A. The effective policy is determined only by the policy set at the node
+B. The effective policy is the policy set at the node and restricted by the policies of its ancestors
+C. The effective policy is the union of the policy set at the node and policies inherited from its ancestors
+D. The effective policy is the intersection of the policy set at the node and policies inherited from its ancestors
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: C
 
 ### References
-* 
+* https://cloud.google.com/resource-manager/docs/cloud-platform-resource-hierarchy
 
 ***
 
-## Q
+## Q63
 ```
+You are migrating your on-premises solution to Google Cloud in several phases. 
+You will use Cloud VPN to maintain a connection between your on-premises systems and Google Cloud until the migration is completed. 
+You want to make sure all your on-premise systems remain reachable during this period. 
+How should you organize your networking in Google Cloud?
 
+A. Use the same IP range on Google Cloud as you use on-premises
+B. Use the same IP range on Google Cloud as you use on-premises for your primary IP range and use a secondary range that does not overlap with the range you use on-premises
+C. Use an IP range on Google Cloud that does not overlap with the range you use on-premises
+D. Use an IP range on Google Cloud that does not overlap with the range you use on-premises for your primary IP range and use a secondary range with the same IP range as you use on-premises
 ```
 
 ### Feedback
-* Correct Answer: 
-
+* Correct Answer: C
+* Compare: D
+  * Primary and secondary ranges for subnets cannot overlap with any allocated range, any primary or secondary range of another subnet in the same network, or any IP ranges of subnets in peered networks. Once we create a VPN, they all are part of the same network.
+  * Primary and secondary ranges can't conflict with on-premises IP ranges if you have connected your VPC network to another network with Cloud VPN, Dedicated Interconnect, or Partner Interconnect.
 ### References
-* 
+* https://cloud.google.com/vpc/docs/using-vpc
+* https://cloud.google.com/vpc/docs/alias-ip#key_benefits_of_alias_ip_ranges
 
 ***
 
-## Q
+## Q64
 ```
+You have found an error in your App Engine application caused by missing Cloud Datastore indexes. 
+You have created a YAML file with the required indexes and want to deploy these new indexes to Cloud Datastore. 
+What should you do? 
 
+A. Point gcloud datastore create-indexes to your configuration file
+B. Upload the configuration file the App Engine's default Cloud Storage bucket, and have App Engine detect the new indexes
+C. In the GCP Console, use Datastore Admin to delete the current indexes and upload the new configuration file
+D. Create an HTTP request to the built-in python module to send the index configuration file to your application
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
 
 ### References
-* 
+* https://cloud.google.com/appengine/docs/standard/python/config/indexconfig#updating_indexes
 
 ***
 
-## Q
+## Q65
 ```
+You have an application that will run on Compute Engine. 
+You need to design an architecture that takes into account a disaster recovery plan
+ that requires your application to fail over to another region in case of a regional outage. 
+What should you do?
 
+A. Deploy the application on two Compute Engine instances in the same project but in a different region. Use the first instance to serve traffic, and use the HTTP load balancing service to fail over to the standby instance in case of a disaster.
+B. Deploy the application on a Compute Engine instance. Use the instance to serve traffic, and use the HTTP load balancing service to fail over to an instance on your premises in case of a disaster.
+C. Deploy the application on two Compute Engine instance groups, each in the same project but in a different region. Use the first instance group to serve traffic, and use the HTTP load balancing service to fail over to the standby instance group in case of a disaster.
+D. Deploy the application on two Compute Engine instance groups, each in separate project and a different region. Use the first instance group to serve traffic, and use the HTTP load balancing service to fail over to the standby instance in case of a disaster.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: C
 
-### References
-* 
 
 ***
 
-## Q
+## Q66
 ```
+You are deploying an application on App Engine that needs to integrate with an on-premises database. 
+For security purposes, your on-premises database must not be accessible through the public Internet. 
+What should you do?
 
+A. Deploy your application on App Engine standard environment and use App Engine firewall rules to limit access to the open on-premises database.
+B. Deploy your application on App Engine standard environment and use Cloud VPN to limit access to the on-premises database.
+C. Deploy your application on App Engine flexible environment and use App Engine firewall rules to limit access to the on-premises database.
+D. Deploy your application on App Engine flexible environment and use Cloud VPN to limit access to the on-premises database.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: D
 
 ### References
-* 
+* https://cloud.google.com/appengine/docs/flexible/python/using-third-party-databases#on_premises
+* https://cloud.google.com/appengine/docs/the-appengine-environments
+* https://cloud.google.com/appengine/docs/flexible/go/flexible-for-standard-users
+* https://cloud.google.com/appengine/docs/flexible/python/using-third-party-databases
+  * On premises: If you have existing on-premises databases that you want to make accessible to your App Engine app, you can either configure your internal network and firewall to give the database a public IP address or connect using a VPN.
+  * Setting up Cloud VPN allows your App Engine app to access your on-premises network without directly exposing the database server to the public internet. Because App Engine and Compute Engine use the same networking infrastructure, you can use the VPN connection to establish a connection between the App Engine app and your on-premises database using the database server's internal IP address.
 
 ***
 
-## Q
+## Q67
 ```
+You are working in a highly secured environment where public Internet access from the Compute Engine VMs is not allowed. 
+You do not yet have a VPN connection to access an on-premises file server. 
+You need to install specific software on a Compute Engine instance. 
+How should you install the software?
 
+A. Upload the required installation files to Cloud Storage. Configure the VM on a subnet with a Private Google Access subnet. Assign only an internal IP address to the VM. Download the installation files to the VM using gsutil.
+B. Upload the required installation files to Cloud Storage and use firewall rules to block all traffic except the IP address range for Cloud Storage. Download the files to the VM using gsutil.
+C. Upload the required installation files to Cloud Source Repositories. Configure the VM on a subnet with a Private Google Access subnet. Assign only an internal IP address to the VM. Download the installation files to the VM using gcloud.
+D. Upload the required installation files to Cloud Source Repositories and use firewall rules to block all traffic except the IP address range for Cloud Source Repositories. Download the files to the VM using gsutil.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
 
 ### References
-* 
+* https://cloud.google.com/vpc/docs/private-access-options#pga-supported
+* https://cloud.google.com/vpc/docs/configure-private-google-access
+  * You can allow these VMs to connect to the set of external IP addresses used by Google APIs and services by enabling Private Google Access on the subnet used by the VM's network interface.
 
 ***
 
