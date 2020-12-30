@@ -499,68 +499,112 @@ D. Set up SQL Server Always On Availability Groups using Windows Failover Cluste
 
 ***
 
-## Q
+## Q74
 ```
+The development team has provided you with a Kubernetes Deployment file. 
+You have no infrastructure yet and need to deploy the application. What should you do?
 
+A. Use gcloud to create a Kubernetes cluster. Use Deployment Manager to create the deployment.
+B. Use gcloud to create a Kubernetes cluster. Use kubectl to create the deployment.
+C. Use kubectl to create a Kubernetes cluster. Use Deployment Manager to create the deployment.
+D. Use kubectl to create a Kubernetes cluster. Use kubectl to create the deployment.
 ```
 
 ### Feedback
-* Correct Answer: 
-
-### References
-* 
+* Correct Answer: B
 
 ***
 
-## Q
+## Q75
 ```
+You need to evaluate your team readiness for a new GCP project. 
+You must perform the evaluation and create a skills gap plan incorporates the business goal of cost optimization. 
+Your team has deployed two GCP projects successfully to date. What should you do? 
 
+A. Allocate budget for team training. Set a deadline for the new GCP project. 
+B. Allocate budget for team training. Create a roadmap for your team to achieve Google Cloud certification based on job role. 
+C. Allocate budget to hire skilled external consultants. Set a deadline for the new GCP project. 
+D. Allocate budget to hire skilled external consultants. Create a roadmap for your team to achieve Google Cloud certification based on job role. 
 ```
 
 ### Feedback
-* Correct Answer: 
-
-### References
-* 
+* Correct Answer: A
 
 ***
 
-## Q
+## Q76
 ```
+You are designing an application for use only during business hours. 
+For the minimum viable product release, you'd like to use a managed product that automatically "scales to zero"
+ so you don't incur costs when there is no activity. 
+Which primary compute resource should you choose?
 
+A. Cloud Functions
+B. Compute Engine
+C. Kubernetes Engine
+D. AppEngine flexible environment
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
+  * A) Cloud Function - Event driven and can scale down to zero.
+  * B) Compute Engine - Will cost you something to keep it up and running, even preemptible VMs will cost.
+  * C) Kubernetes - It can scale down to zero but will not be free and it take time to spin-up.
+  * D) App Engine Flexible - Minimum 1 instance is needed as compared to App Engine Standard (Zero to planet) hence there will be some cost all the time.
 
 ### References
-* 
+* https://cloud.google.com/serverless-options
+  * App Engine standard environment, Cloud Functions & Cloud Run can scale to zero
 
 ***
 
-## Q
+## Q77
 ```
+You are creating an App Engine application that uses Cloud Datastore as its persistence layer. 
+You need to retrieve several root entities for which you have the identifiers. 
+You want to minimize the overhead in operations performed by Cloud Datastore. What should you do?
 
+A. Create the Key object for each Entity and run a batch get operation
+B. Create the Key object for each Entity and run multiple get operations, one operation for each entity
+C. Use the identifiers to create a query filter and run a batch query operation
+D. Use the identifiers to create a query filter and run multiple query operations, one operation for each entity
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
 
 ### References
-* 
+* https://cloud.google.com/datastore/docs/concepts/entities#batch_operations
+* https://cloud.google.com/datastore/docs/best-practices
+  * Use batch operations for your reads, writes, and deletes instead of single operations. Batch operations are more efficient because they perform multiple operations with the same overhead as a single operation.
+  * Firestore in Datastore mode supports batch versions of the operations which allow it to operate on multiple objects in a single Datastore mode call.
+Such batch calls are faster than making separate calls for each individual entity because they incur the overhead for only one service call. If multiple entity groups are involved, the work for all the groups is performed in parallel on the server side.
 
 ***
 
-## Q
+## Q78
 ```
+You need to upload files from your on-premises environment to Cloud Storage. 
+You want the files to be encrypted on Cloud Storage using customer-supplied encryption keys. What should you do?
 
+A. Supply the encryption key in a .boto configuration file. Use gsutil to upload the files.
+B. Supply the encryption key using gcloud config. Use gsutil to upload the files to that bucket.
+C. Use gsutil to upload the files, and use the flag --encryption-key to supply the encryption key.
+D. Use gsutil to create a bucket, and use the flag --encryption-key to supply the encryption key. Use gsutil to upload the files to that bucket.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
+* D is wrong because gsutil kms --encryption-key is for CMEK (customer managed encryption key) using cloud kms, not for CSEK (customer supplied encryption key).
+  * Note that if you'd like to specify CMEKs on a per-command basis without needing to edit your boto file, you may specify the key name as top-level boto option: gsutil -o 'GSUtil:encryption_key=projects/PROJECT_ID/locations/LOCATION/keyRings/KEYRING/cryptoKeys/KEYNAME' \
+cp /some/local/file gs://my-bucket/
 
 ### References
-* 
+* https://cloud.google.com/storage/docs/encryption/customer-supplied-keys#gsutil
+* https://cloud.google.com/storage/docs/gsutil/addlhelp/UsingEncryptionKeys#generating-customer-supplied-encryption-keys
+* https://cloud.google.com/storage/docs/encryption
+  * https://cloud.google.com/storage/docs/encryption/customer-supplied-keys
+  * https://cloud.google.com/storage/docs/encryption/customer-managed-keys
 
 ***
 
