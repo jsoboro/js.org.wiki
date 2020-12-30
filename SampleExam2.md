@@ -479,6 +479,7 @@ D. Set up SQL Server Always On Availability Groups using Windows Failover Cluste
 
 ### Feedback
 * Correct Answer: D
+* Compare: C
 
 ### References
 * https://cloud.google.com/solutions/sql-server-always-on-compute-engine
@@ -488,6 +489,8 @@ D. Set up SQL Server Always On Availability Groups using Windows Failover Cluste
 * https://cloud.google.com/sql/docs/sqlserver/high-availability
   * In the event of an instance or zone failure, this configuration reduces downtime, and your data continues to be available to client applications
 * https://cloud.google.com/sql/docs/sqlserver/configure-ha
+* https://cloud.google.com/compute/docs/instances/sql-server/configure-availability
+  * If you run multiple SQL Server Enterprise instances on Compute Engine, you can configure those instances to use Windows Server Failover Clustering and SQL Server AlwaysOn Availability Groups to support high availability and disaster recovery.
 * Different zones vs. different subnets
   * Different zones + different subnets + multiple subnets:
     * https://cloud.google.com/solutions/deploy-multi-subnet-sql-server
