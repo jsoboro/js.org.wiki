@@ -1,5 +1,5 @@
 ## Links
-* https://www.examtopics.com/exams/google/professional-cloud-architect/view/13/
+* https://www.examtopics.com/exams/google/professional-cloud-architect/view/15/
 
 ***
 
@@ -425,16 +425,24 @@ D. Add all users to a group. Grant the group the roles of BigQuery dataViewer on
 
 ***
 
-## Q
+## Q71
 ```
+You have developed an application using Cloud ML Engine that recognizes famous paintings from uploaded images. 
+You want to test the application and allow specific people to upload images for the next 24 hours. 
+Not all users have a Google Account. How should you have users upload images?
 
+A. Have users upload the images to Cloud Storage. Protect the bucket with a password that expires after 24 hours.
+B. Have users upload the images to Cloud Storage using a signed URL that expires after 24 hours.
+C. Create an App Engine web application where users can upload images. Configure App Engine to disable the application after 24 hours. Authenticate users via Cloud Identity.
+D. Create an App Engine web application where users can upload images for the next 24 hours. Authenticate users via Cloud Identity.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: B
 
 ### References
-* 
+* https://cloud.google.com/blog/products/storage-data-transfer/uploading-images-directly-to-cloud-storage-by-using-signed-url
+  * Use signed URLs to give time-limited read or write access to an object through a URL you generate. Anyone with whom you share the URL can access the object for the duration of time you specify, regardless of whether or not they have a Google account.
 
 ***
 
