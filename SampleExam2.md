@@ -1,5 +1,5 @@
 ## Links
-* https://www.examtopics.com/exams/google/professional-cloud-architect/view/12/
+* https://www.examtopics.com/exams/google/professional-cloud-architect/view/13/
 
 ***
 
@@ -198,9 +198,16 @@ D. All Google Cloud services are usable because Google Cloud Platform is certifi
 
 ***
 
-## Q
+## Q61
 ```
+Your company has multiple on-premises systems that serve as sources for reporting. 
+The data has not been maintained well and has become degraded over time.
+You want to use Google-recommended practices to detect anomalies in your company data. What should you do?
 
+A. Upload your files into Cloud Storage. Use Cloud Datalab to explore and clean your data.
+B. Upload your files into Cloud Storage. Use Cloud Dataprep to explore and clean your data.
+C. Connect Cloud Datalab to your on-premises systems. Use Cloud Datalab to explore and clean your data.
+D. Connect Cloud Dataprep to your on-premises systems. Use Cloud Dataprep to explore and clean your data.
 ```
 
 ### Feedback
