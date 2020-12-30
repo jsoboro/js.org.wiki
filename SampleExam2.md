@@ -458,23 +458,41 @@ D. Define a design for the security of data in your web application that meets G
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: D
 
 ### References
-* 
+* https://www.mobiloud.com/blog/gdpr-compliant-mobile-app/
 
 ***
 
-## Q
+## Q73
 ```
+You need to set up Microsoft SQL Server on GCP. 
+Management requires that there's no downtime in case of a data center outage in any of the zones within a GCP region. 
+What should you do?
 
+A. Configure a Cloud SQL instance with high availability enabled.
+B. Configure a Cloud Spanner instance with a regional instance configuration.
+C. Set up SQL Server on Compute Engine, using Always On Availability Groups using Windows Failover Clustering. Place nodes in different subnets.
+D. Set up SQL Server Always On Availability Groups using Windows Failover Clustering. Place nodes in different zones.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: D
 
 ### References
-* 
+* https://cloud.google.com/solutions/sql-server-always-on-compute-engine
+* https://cloud.google.com/solutions/disaster-recovery-for-microsoft-sql-server
+  * Failover cluster nodes can be set up in different Google Cloud zones. This architecture not only provides high availability on node failure, but also for zone failures. An example deployment of this strategy is discussed in the DR deployment alternatives section.
+* https://cloud.google.com/compute/docs/instances/sql-server/configure-failover-cluster-instance
+* https://cloud.google.com/sql/docs/sqlserver/high-availability
+  * In the event of an instance or zone failure, this configuration reduces downtime, and your data continues to be available to client applications
+* https://cloud.google.com/sql/docs/sqlserver/configure-ha
+* Different zones vs. different subnets
+  * Different zones + different subnets + multiple subnets:
+    * https://cloud.google.com/solutions/deploy-multi-subnet-sql-server
+  * Same zones + different subnets + multiple subnets:
+    * https://cloud.google.com/compute/docs/instances/sql-server/configure-availability
 
 ***
 
