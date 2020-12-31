@@ -1005,7 +1005,7 @@ D. Use Cloud Audit Logging to view Cloud Audit Logs, and create a filter on the 
 * https://cloud.google.com/bigquery/docs/access-control
 * https://cloud.google.com/logging/docs/audit
 * https://cloud.google.com/bigquery/docs/reference/auditlogs#ids
-* https://cloud.google.com/bigquery/docs/reference/auditlogs#auditdata_examples
+* https://cloud.google.com/bigquery/docs/reference/auditlogs#auditlog_examples
 * https://cloud.google.com/bigquery/docs/reference/auditlogs#example_most_popular_datasets
 * https://cloud.google.com/bigquery/docs/managing-jobs
 * https://cloud.google.com/bigquery/docs/information-schema-jobs
