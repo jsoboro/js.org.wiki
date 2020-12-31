@@ -1035,10 +1035,11 @@ D. Use Deployment Manager to create the managed instance group and Ansible to in
 
 ## Q98
 ```
-Your company captures all web traffic data in Google Analytics 360 and stores it in BigQuery. Each country has its own dataset. Each dataset has multiple tables.
-You want analysts from each country
-to be able to see and query only the data for their respective countries.
+Your company captures all web traffic data in Google Analytics 360 and stores it in BigQuery. 
+Each country has its own dataset. Each dataset has multiple tables.
+You want analysts from each country to be able to see and query only the data for their respective countries.
 How should you configure the access rights?
+
 A. Create a group per country. Add analysts to their respective country-groups. Create a single group "˜all_analysts', and add all country-groups as members. Grant the "˜all-analysts' group the IAM role of BigQuery jobUser. Share the appropriate dataset with view access with each respective analyst country-group.
 B. Create a group per country. Add analysts to their respective country-groups. Create a single group "˜all_analysts', and add all country-groups as members. Grant the "˜all-analysts' group the IAM role of BigQuery jobUser. Share the appropriate tables with view access with each respective analyst country-group.
 C. Create a group per country. Add analysts to their respective country-groups. Create a single group "˜all_analysts', and add all country-groups as members. Grant the "˜all-analysts' group the IAM role of BigQuery dataViewer. Share the appropriate dataset with view access with each respective analyst country-group.
@@ -1046,35 +1047,63 @@ D. Create a group per country. Add analysts to their respective country-groups. 
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
+* jobUser role provides permissions to run jobs, including queries. However to run queries, one also needs read access to data.
+  * sharing dataset with dataViewer permission (includes bigquery.tables.getData) to respective country group will allow only that group to read data
+Therefore giving jobUser permission across all datasets but dataViewer permissions at country-specific dataset level satisfies the requirements of this question.
+* JobUser Role-This is applied at the project level and give permission to run queries on projects
+  * DataViewer Role- if it applied on the dataset and list the datasets, tables. If applied on the Project level then list all datasets at project level.
 
 ### References
-* 
+* https://cloud.google.com/bigquery/docs/access-control
+* https://cloud.google.com/bigquery/docs/access-control-examples
+* https://cloud.google.com/bigquery/docs/jobs-overview
 
 ***
 
 ## Q99
 ```
+You have been engaged by your client to lead the migration of their application infrastructure to GCP. 
+One of their current problems is that the on-premises high performance SAN is requiring
+ frequent and expensive upgrades to keep up with the variety of workloads that are identified as follows:
+ 20TB of log archives retained for legal reasons;
+ 500 GB of VM boot/data volumes and templates;
+ 500 GB of image thumbnails;
+ 200 GB of customer session state data that allows customers to restart sessions even if off-line for several days.
+Which of the following best reflects your recommendations for a cost-effective storage allocation?
 
+A. Local SSD for customer session state data. Lifecycle-managed Cloud Storage for log archives, thumbnails, and VM boot/data volumes.
+B. Memcache backed by Cloud Datastore for the customer session state data. Lifecycle- managed Cloud Storage for log archives, thumbnails, and VM boot/data volumes.
+C. Memcache backed by Cloud SQL for customer session state data. Assorted local SSD-backed instances for VM boot/data volumes. Cloud Storage for log archives and thumbnails.
+D. Memcache backed by Persistent Disk SSD storage for customer session state data. Assorted local SSD-backed instances for VM boot/data volumes. Cloud Storage for log archives and thumbnails.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: B
+* we can eliminate A because the keyword is high performance memcache is require and we can also eliminate c and d bacause local-SSD disks are ephemeral. You don't really want to run your data disk on them 
 
 ### References
-* 
+* https://cloud.google.com/compute/docs/disks/local-ssd#data_persistence
+* https://cloud.google.com/local-ssd
 
 ***
 
 ## Q100
 ```
+Your web application uses Google Kubernetes Engine to manage several workloads. 
+One workload requires a consistent set of hostnames even after pod scaling and relaunches.
+Which feature of Kubernetes should you use to accomplish this?
 
+A. StatefulSets
+B. Role-based access control
+C. Container environment variables
+D. Persistent Volumes
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
 
 ### References
-* 
+* https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/
 
 
