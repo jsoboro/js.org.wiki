@@ -1073,7 +1073,7 @@ One of their current problems is that the on-premises high performance SAN is re
 Which of the following best reflects your recommendations for a cost-effective storage allocation?
 
 A. Local SSD for customer session state data. Lifecycle-managed Cloud Storage for log archives, thumbnails, and VM boot/data volumes.
-B. Memcache backed by Cloud Datastore for the customer session state data. Lifecycle- managed Cloud Storage for log archives, thumbnails, and VM boot/data volumes.
+B. Memcache backed by Cloud Datastore for the customer session state data. Lifecycle-managed Cloud Storage for log archives, thumbnails, and VM boot/data volumes.
 C. Memcache backed by Cloud SQL for customer session state data. Assorted local SSD-backed instances for VM boot/data volumes. Cloud Storage for log archives and thumbnails.
 D. Memcache backed by Persistent Disk SSD storage for customer session state data. Assorted local SSD-backed instances for VM boot/data volumes. Cloud Storage for log archives and thumbnails.
 ```
@@ -1085,6 +1085,8 @@ D. Memcache backed by Persistent Disk SSD storage for customer session state dat
 ### References
 * https://cloud.google.com/compute/docs/disks/local-ssd#data_persistence
 * https://cloud.google.com/local-ssd
+* https://cloud.google.com/compute/docs/disks
+  * Local SSDs cannot be used as boot devices
 
 ***
 
