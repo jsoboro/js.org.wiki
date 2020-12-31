@@ -1,5 +1,5 @@
 ## Links
-* https://www.examtopics.com/exams/google/professional-cloud-architect/view/19/
+* https://www.examtopics.com/exams/google/professional-cloud-architect/view/20/
 
 ***
 
@@ -885,75 +885,130 @@ D. Create a script that uses the BigQuery command line tool (bq) to remove recor
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
 
 ### References
-* 
+* https://cloud.google.com/bigquery/docs/managing-tables
+* https://cloud.google.com/bigquery/docs/best-practices-storage
+  * Best practice: Configure the default table expiration for your datasets, configure the expiration time for your tables, and configure the partition expiration for partitioned tables.
+* https://cloud.google.com/bigquery/docs/managing-partitioned-tables
+
 
 ***
 
-## Q
+## Q92
+```
+You want your Google Kubernetes Engine cluster to automatically add or remove nodes based on CPUload.
+What should you do?
+
+A. Configure a HorizontalPodAutoscaler with a target CPU usage. Enable the Cluster Autoscaler from the GCP Console.
+B. Configure a HorizontalPodAutoscaler with a target CPU usage. Enable autoscaling on the managed instance group for the cluster using the gcloud command.
+C. Create a deployment and set the maxUnavailable and maxSurge properties. Enable the Cluster Autoscaler using the gcloud command.
+D. Create a deployment and set the maxUnavailable and maxSurge properties. Enable autoscaling on the cluster managed instance group from the GCP Console.
 ```
 
+### Feedback
+* Correct Answer: A
+
+***
+
+## Q93
+```
+You need to develop procedures to verify resilience of disaster recovery for remote recovery using GCP. 
+Your production environment is hosted on-premises. 
+You need to establish a secure, redundant connection between your on-premises network and the GCP network. 
+What should you do? 
+
+A. Verify that Dedicated Interconnect can replicate files to GCP. Verify that direct peering can establish a secure connection between your networks if Dedicated Interconnect fails.
+B. Verify that Dedicated Interconnect can replicate files to GCP. Verify that Cloud VPN can establish a secure connection between your networks if Dedicated Interconnect fails.
+C. Verify that the Transfer Appliance can replicate files to GCP. Verify that direct peering can establish a secure connection between your networks if the Transfer Appliance fails.
+D. Verify that the Transfer Appliance can replicate files to GCP. Verify that Cloud VPN can establish a secure connection between your networks if the Transfer Appliance fails.
+```
+
+### Feedback
+* Correct Answer: B
+* Keywords, Resilience=VPN, Remote=Interconnect
+
+### References
+* https://cloud.google.com/network-connectivity/docs/how-to/choose-product#dp-compare
+* https://cloud.google.com/interconnect/docs/how-to/direct-peering
+* https://cloud.google.com/network-connectivity/docs/direct-peering
+* https://cloud.google.com/transfer-appliance/docs/4.0/overview
+
+***
+
+## Q94
+```
+Your company operates nationally and plans to use GCP for multiple batch workloads, including some that are not time-critical. 
+You also need to use GCP services that are HIPAA-certified and manage service costs.
+How should you design to meet Google best practices?
+
+A. Provisioning preemptible VMs to reduce cost. Discontinue use of all GCP services and APIs that are not HIPAA-compliant.
+B. Provisioning preemptible VMs to reduce cost. Disable and then discontinue use of all GCP and APIs that are not HIPAA-compliant.
+C. Provision standard VMs in the same region to reduce cost. Discontinue use of all GCP services and APIs that are not HIPAA-compliant.
+D. Provision standard VMs to the same region to reduce cost. Disable and then discontinue use of all GCP services and APIs that are not HIPAA-compliant.
 ```
 
 ### Feedback
 * Correct Answer: 
 
 ### References
-* 
+* https://cloud.google.com/security/compliance/hipaa/
+* https://cloud.google.com/preemptible-vms
 
 ***
 
-## Q
+## Q95
 ```
+Your customer wants to do resilience testing of their authentication layer. 
+This consists of a regional managed instance group serving a public REST API that reads from and writes to a Cloud SQL instance.
+What should you do?
 
+A. Engage with a security company to run web scrapers that look your users' authentication data on malicious websites and notify you if any if found.
+B. Deploy intrusion detection software to your virtual machines to detect and log unauthorized access.
+C. Schedule a disaster simulation exercise during which you can shut off all VMs in a zone to see how your application behaves.
+D. Configure a read replica for your Cloud SQL instance in a different zone than the master, and then manually trigger a failover while monitoring KPIs for our REST API.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: C
+* A & B are security assessment and D is changing architecture (you are testing another configuration, not your production configuration)
 
 ### References
-* 
+* https://cloud.google.com/solutions/scalable-and-resilient-apps
+  * A well-designed application should scale seamlessly as demand increases and decreases, and be resilient enough to withstand the loss of one or more compute resources.
+ * Resilience: designed to withstand the unexpected
+  * A highly-available, or resilient, application is one that continues to function despite expected or unexpected failures of components in the system. If a single instance fails or an entire zone experiences a problem, a resilient application remains fault tolerant—continuing to function and repairing itself automatically if necessary. Because stateful information isn’t stored on any single instance, the loss of an instance—or even an entire zone—should not impact the application’s performance.
+* https://cloud.google.com/sql/docs/mysql/replication/create-replica
 
 ***
 
-## Q
+## Q96
 ```
+Your BigQuery project has several users. 
+For audit purposes, you need to see how many queries each user ran in the last month. 
+What should you do?
 
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
+A. Connect Google Data Studio to BigQuery. Create a dimension for the users and a metric for the amount of queries per user.
+B. In the BigQuery interface, execute a query on the JOBS table to get the required information.
+C. Use "˜bq show' to list all jobs. Per job, use "˜bq Is' to list job information and get the required information.
+D. Use Cloud Audit Logging to view Cloud Audit Logs, and create a filter on the query operation to get the required information.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: B
+* Compare: D
+* 1.-Cloud Audit Logs maintains audit logs for admin activity, data access and system events. BIGQUERY is automatically send to cloud audit log functionality.
+* 2.- In the filter you can filter relevant BigQuery Audit messages, you can express filters as part of the export
 
 ### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
+* https://cloud.google.com/bigquery/docs/access-control
+* https://cloud.google.com/logging/docs/audit
+* https://cloud.google.com/bigquery/docs/reference/auditlogs#ids
+* https://cloud.google.com/bigquery/docs/reference/auditlogs#auditdata_examples
+* https://cloud.google.com/bigquery/docs/reference/auditlogs#example_most_popular_datasets
+* https://cloud.google.com/bigquery/docs/managing-jobs
+* https://cloud.google.com/bigquery/docs/information-schema-jobs
 
 ***
 
