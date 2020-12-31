@@ -80,10 +80,11 @@ D. Create an egress rule with priority 100 to allow the Active Directory traffic
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
+* by defining firewall rules with higher priority. Firewall rules have a priority specified by an integer from 0 to 65535, with 0 being the highest priority and 65535 being the lowest."
 
 ### References
-* 
+* https://cloud.google.com/vpc/docs/firewalls#default_firewall_rules
 
 ***
 
