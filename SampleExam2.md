@@ -1,5 +1,5 @@
 ## Links
-* https://www.examtopics.com/exams/google/professional-cloud-architect/view/18/
+* https://www.examtopics.com/exams/google/professional-cloud-architect/view/19/
 
 ***
 
@@ -777,68 +777,111 @@ D. 1. Create a Stackdriver alert when storage exceeds 75%, and increase the avai
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
 
 ### References
-* 
+* https://cloud.google.com/sql/docs/mysql/high-availability#replication-lag
 
 ***
 
-## Q
+## Q87
 ```
+You are tasked with building an online analytical processing (OLAP) marketing analytics and reporting tool. 
+This requires a relational database that can operate on hundreds of terabytes of data. 
+What is the Google-recommended tool for such applications?
 
+A. Cloud Spanner, because it is globally distributed
+B. Cloud SQL, because it is a fully managed relational database
+C. Cloud Firestore, because it offers real-time synchronization across devices
+D. BigQuery, because it is designed for large-scale processing of tabular data
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: D
 
 ### References
-* 
+* https://cloud.google.com/files/BigQueryTechnicalWP.pdf
 
 ***
 
-## Q
+## Q88
 ```
+You have deployed an application to Kubernetes Engine,
+ and are using the Cloud SQL proxy container to make the Cloud SQL database available to the services running on Kubernetes. 
+You are notified that the application is reporting database connection issues. 
+Your company policies require a post-mortem. What should you do? 
 
+A. Use gcloud sql instances restart.
+B. Validate that the Service Account used by the Cloud SQL proxy container still has the **Cloud SQL Editor** role.
+C. In the GCP Console, navigate to Stackdriver Logging. Consult logs for Kubernetes Engine and Cloud SQL.
+D. In the GCP Console, navigate to Cloud SQL. Restore the latest backup. Use kubectl to restart all pods.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: B
+* Compare: C
 
 ### References
-* 
+* https://cloud.google.com/sql/docs/mysql/connect-kubernetes-engine#providing_the_service_account_to_the_proxy
+* https://cloud.google.com/sql/docs/mysql/sql-proxy#troubleshooting
+  * https://cloud.google.com/sql/docs/mysql/sql-proxy#authentication-options
 
 ***
 
-## Q
+## Q89
 ```
-
+Your company pushes batches of sensitive transaction data from its application server VMs to Cloud Pub/Sub for processing and storage. 
+What is the Google-recommended way for your application to authenticate to the required Google Cloud services?
+ 
+A. Ensure that VM service accounts are granted the appropriate Cloud Pub/Sub IAM roles. 
+B. Ensure that VM service accounts do not have access to Cloud Pub/Sub, and use VM access scopes to grant the appropriate Cloud Pub/Sub IAM roles.
+C. Generate an OAuth2 access token for accessing Cloud Pub/Sub, encrypt it, and store it in Cloud Storage for access from each VM.
+D. Create a gateway to Cloud Pub/Sub using a Cloud Function, and grant the Cloud Function service account the appropriate Cloud Pub/Sub IAM roles.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
 
 ### References
-* 
+* https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances
+  * The service account can only execute API methods that are allowed by both the access scope and the service account's specific IAM roles.
 
 ***
 
-## Q
+## Q90
 ```
-
+You want to establish a Compute Engine application in a single VPC across two regions. 
+The application must communicate over VPN to an on-premises network.
+How should you deploy the VPN?
+ 
+A. Use VPC Network Peering between the VPC and the on-premises network.
+B. Expose the VPC to the on-premises network using IAM and VPC Sharing.
+C. Create a global Cloud VPN Gateway with VPN tunnels from each region to the on-premises peer gateway.
+D. Deploy Cloud VPN Gateway in each region. Ensure that each region has at least one VPN tunnel to the on-premises peer gateway.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: D
 
 ### References
-* 
+* https://cloud.google.com/vpn/docs/how-to/creating-static-vpns
+* https://cloud.google.com/vpc/docs/vpc-peering
+* https://cloud.google.com/vpn/docs/how-to/creating-vpn-dynamic-routes
+  * "Region — Cloud VPN gateways and tunnels are regional objects. Choose a Google Cloud region where the gateway will be located. Instances and other resources in different regions can use the tunnel for egress traffic subject to the order of routes. For best performance, locate the gateway and tunnel in the same region as relevant Google Cloud resources."
+* https://cloud.google.com/network-connectivity/docs/vpn/how-to/creating-static-vpns#creating_a_gateway_and_tunnel
 
 ***
 
-## Q
+## Q91
 ```
+Your applications will be writing their logs to BigQuery for analysis. 
+Each application should have its own table. Any logs older than 45 days should be removed.
+You want to optimize storage and follow Google-recommended practices. What should you do?
 
+A. Configure the expiration time for your tables at 45 days
+B. Make the tables time-partitioned, and configure the partition expiration at 45 days
+C. Rely on BigQuery's default behavior to prune application logs older than 45 days
+D. Create a script that uses the BigQuery command line tool (bq) to remove records older than 45 days
 ```
 
 ### Feedback
