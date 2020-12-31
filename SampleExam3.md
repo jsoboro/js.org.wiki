@@ -44,9 +44,39 @@ D. Install the Stackdriver Logging agent on a single compute instance and let it
 
 ***
 
-## Q
+## Q103
+```
+You have an App Engine application that needs to be updated. 
+You want to test the update with production traffic before replacing the current application version. 
+What should you do? 
+
+A. Deploy the update using the Instance Group Updater to create a partial rollout, which allows for canary testing.
+B. Deploy the update as a new version in the App Engine application, and split traffic between the new and current versions.
+C. Deploy the update in a new VPC, and use Google's global HTTP load balancing to split traffic between the update and current applications.
+D. Deploy the update as a new App Engine application, and use Google's global HTTP load balancing to split traffic between the new and current applications.
 ```
 
+### Feedback
+* Correct Answer: B
+
+### References
+* https://cloud.google.com/appengine/docs/admin-api/deploying-apps
+  * https://cloud.google.com/appengine/docs/admin-api/migrating-splitting-traffic
+
+
+***
+
+## Q104
+```
+All compute Engine instances in your VPC should be able to connect to an Active Directory server on specific ports. 
+Any other traffic emerging from your instances is not allowed. 
+You want to enforce this using VPC firewall rules.
+How should you configure the firewall rules?
+
+A. Create an egress rule with priority 1000 to deny all traffic for all instances. Create another egress rule with priority 100 to allow the Active Directory traffic for all instances.
+B. Create an egress rule with priority 100 to deny all traffic for all instances. Create another egress rule with priority 1000 to allow the Active Directory traffic for all instances.
+C. Create an egress rule with priority 1000 to allow the Active Directory traffic. Rely on the implied deny egress rule with priority 100 to block all traffic for all instances.
+D. Create an egress rule with priority 100 to allow the Active Directory traffic. Rely on the implied deny egress rule with priority 1000 to block all traffic for all instances.
 ```
 
 ### Feedback
@@ -57,20 +87,7 @@ D. Install the Stackdriver Logging agent on a single compute instance and let it
 
 ***
 
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
+## Q105
 ```
 
 ```
