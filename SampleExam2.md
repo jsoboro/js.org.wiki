@@ -996,8 +996,8 @@ D. Use Cloud Audit Logging to view Cloud Audit Logs, and create a filter on the 
 ```
 
 ### Feedback
-* Correct Answer: B
-* Compare: D
+* Correct Answer: D
+* Compare: B
 * 1.-Cloud Audit Logs maintains audit logs for admin activity, data access and system events. BIGQUERY is automatically send to cloud audit log functionality.
 * 2.- In the filter you can filter relevant BigQuery Audit messages, you can express filters as part of the export
 
@@ -1012,7 +1012,48 @@ D. Use Cloud Audit Logging to view Cloud Audit Logs, and create a filter on the 
 
 ***
 
-## Q
+## Q97
+```
+You want to automate the creation of a managed instance group. 
+The VMs have many OS package dependencies. You want to minimize the startup time for VMs in the instance group.
+What should you do?
+
+A. Use Terraform to create the managed instance group and a startup script to install the OS package dependencies.
+B. Create a custom VM image with all OS package dependencies. Use Deployment Manager to create the managed instance group with the VM image.
+C. Use Puppet to create the managed instance group and install the OS package dependencies.
+D. Use Deployment Manager to create the managed instance group and Ansible to install the OS package dependencies.
+```
+
+### Feedback
+* Correct Answer: B
+
+### References
+* https://cloud.google.com/compute/docs/instance-templates/create-instance-templates#using_custom_or_public_images_in_your_instance_templates
+  * "Custom images are more deterministic and start more quickly than instances with startup scripts. However, startup scripts are more flexible and let you update the apps and settings in your instances more easily."
+
+***
+
+## Q98
+```
+Your company captures all web traffic data in Google Analytics 360 and stores it in BigQuery. Each country has its own dataset. Each dataset has multiple tables.
+You want analysts from each country
+to be able to see and query only the data for their respective countries.
+How should you configure the access rights?
+A. Create a group per country. Add analysts to their respective country-groups. Create a single group "˜all_analysts', and add all country-groups as members. Grant the "˜all-analysts' group the IAM role of BigQuery jobUser. Share the appropriate dataset with view access with each respective analyst country-group.
+B. Create a group per country. Add analysts to their respective country-groups. Create a single group "˜all_analysts', and add all country-groups as members. Grant the "˜all-analysts' group the IAM role of BigQuery jobUser. Share the appropriate tables with view access with each respective analyst country-group.
+C. Create a group per country. Add analysts to their respective country-groups. Create a single group "˜all_analysts', and add all country-groups as members. Grant the "˜all-analysts' group the IAM role of BigQuery dataViewer. Share the appropriate dataset with view access with each respective analyst country-group.
+D. Create a group per country. Add analysts to their respective country-groups. Create a single group "˜all_analysts', and add all country-groups as members. Grant the "˜all-analysts' group the IAM role of BigQuery dataViewer. Share the appropriate table with view access with each respective analyst country-group.
+```
+
+### Feedback
+* Correct Answer: 
+
+### References
+* 
+
+***
+
+## Q99
 ```
 
 ```
@@ -1025,227 +1066,7 @@ D. Use Cloud Audit Logging to view Cloud Audit Logs, and create a filter on the 
 
 ***
 
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
+## Q100
 ```
 
 ```
@@ -1257,353 +1078,3 @@ D. Use Cloud Audit Logging to view Cloud Audit Logs, and create a filter on the 
 * 
 
 
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
