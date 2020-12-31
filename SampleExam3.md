@@ -1,5 +1,5 @@
 ## Links
-* https://www.examtopics.com/exams/google/professional-cloud-architect/view/21/
+* https://www.examtopics.com/exams/google/professional-cloud-architect/view/22/
 
 ***
 
@@ -90,30 +90,47 @@ D. Create an egress rule with priority 100 to allow the Active Directory traffic
 
 ## Q105
 ```
+Your customer runs a web service used by e-commerce sites to offer product recommendations to users. 
+The company has begun experimenting with a machine learning model on Google Cloud Platform to improve the quality of results.
+What should the customer do to improve their model's results over time?
 
+A. Export Cloud Machine Learning Engine performance metrics from Stackdriver to BigQuery, to be used to analyze the efficiency of the model.
+B. Build a roadmap to move the machine learning model training from Cloud GPUs to Cloud TPUs, which offer better results.
+C. Monitor Compute Engine announcements for availability of newer CPU architectures, and deploy the model to them as soon as they are available for additional performance.
+D. Save a history of recommendations and results of the recommendations in BigQuery, to be used as training data.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: D
 
 ### References
-* 
+* https://cloud.google.com/solutions/building-a-serverless-ml-model
 
 ***
 
-## Q
+## Q106
 ```
+A development team at your company has created a dockerized HTTPS web application. 
+You need to deploy the application on Google Kubernetes Engine (GKE) and make sure that the application scales automatically.
+How should you deploy to GKE?
 
+A. Use the Horizontal Pod Autoscaler and enable cluster autoscaling. Use an Ingress resource to load-balance the HTTPS traffic.
+B. Use the Horizontal Pod Autoscaler and enable cluster autoscaling on the Kubernetes cluster. Use a Service resource of type LoadBalancer to load-balance the HTTPS traffic.
+C. Enable autoscaling on the Compute Engine instance group. Use an Ingress resource to load balance the HTTPS traffic.
+D. Enable autoscaling on the Compute Engine instance group. Use a Service resource of type LoadBalancer to load-balance the HTTPS traffic.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
 
 ### References
-* 
+* https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-autoscaler
+* https://cloud.google.com/kubernetes-engine/docs/tutorials/http-balancer
+* https://cloud.google.com/kubernetes-engine/docs/concepts/ingress
+
 ***
 
-## Q
+## Q107
 ```
 
 ```
