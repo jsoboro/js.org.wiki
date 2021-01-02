@@ -1,5 +1,5 @@
 ## Links
-* https://www.examtopics.com/exams/google/professional-cloud-architect/view/22/
+* https://www.examtopics.com/exams/google/professional-cloud-architect/view/23/
 
 ***
 
@@ -132,59 +132,102 @@ D. Enable autoscaling on the Compute Engine instance group. Use a Service resour
 
 ## Q107
 ```
+You need to design a solution for global load balancing based on the URL path being requested. 
+You need to ensure operations reliability and end-to-end in-transit encryption based on Google best practices.
+What should you do?
 
+A. Create a cross-region load balancer with URL Maps.
+B. Create an HTTPS load balancer with URL maps.
+C. Create appropriate instance groups and instances. Configure SSL proxy load balancing.
+D. Create a global forwarding rule. Configure SSL proxy balancing.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: B
 
 ### References
-* 
+* https://cloud.google.com/load-balancing/docs/https/url-map
 
 ***
 
-## Q
+## Q108
 ```
+You have an application that makes HTTP requests to Cloud Storage. 
+Occasionally the requests fail with HTTP status codes of 5xx and 429.
+How should you handle these types of errors?
 
+A. Use gRPC instead of HTTP for better performance.
+B. Implement retry logic using a truncated exponential backoff strategy. 
+C. Make sure the Cloud Storage bucket is multi-regional for geo-redundancy. 
+D. Monitor https://status.cloud.google.com/feed.atom and only make requests if Cloud Storage is not reporting an incident.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: B
 
 ### References
-* 
+* https://cloud.google.com/storage/docs/json_api/v1/status-codes
+* https://cloud.google.com/iot/docs/how-tos/exponential-backoff
+  * Truncated exponential backoff is a standard error-handling strategy for network applications. In this approach, a client periodically retries a failed request with increasing delays between requests. Clients should use truncated exponential backoff for all requests to Cloud IoT Core that return HTTP 5xx and 429 response codes, a well as for disconnections from the MQTT server.
+
 
 ***
 
-## Q
+## Q109
 ```
+You need to develop procedures to test a disaster plan for a mission-critical application. 
+You want to use Google-recommended practices and native capabilities within GCP.
+What should you do?
 
+A. Use Deployment Manager to automate service provisioning. Use Activity Logs to monitor and debug your tests.
+B. Use Deployment Manager to automate service provisioning. Use Stackdriver to monitor and debug your tests.
+C. Use gcloud scripts to automate service provisioning. Use Activity Logs monitor and debug your tests.
+D. Use gcloud scripts to automate service provisioning. Use Stackdriver to monitor and debug your tests.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: B
 
 ### References
-* 
+* https://cloud.google.com/solutions/dr-scenarios-planning-guide
 
 ***
 
-## Q
+## Q110
 ```
+Your company creates rendering software which users can download from the company website. 
+Your company has customers all over the world. You want to minimize latency for all your customers. 
+You want to follow Google-recommended practices.
+How should you store the files?
 
+A. Save the files in a Multi-Regional Cloud Storage bucket.
+B. Save the files in a Regional Cloud Storage bucket, one bucket per zone of the region.
+C. Save the files in multiple Regional Cloud Storage buckets, one bucket per zone per region.
+D. Save the files in multiple Multi-Regional Cloud Storage buckets, one bucket per multi-region.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: D
+* Store your data in a region closest to your application's users. For instance, for EU data you might choose an EU bucket, and for US data you might choose a US bucket. For more information, see Bucket Locations.
 
 ### References
-* 
+* https://cloud.google.com/storage/docs/locations
+  * A good location balances latency, availability, and bandwidth costs for data consumers. Use a multi-region when you want to serve content to data consumers that are outside of the Google network and distributed across large geographic areas, or when you want the higher availability that comes with being geo-redundant. which is exactly the case.
+
 
 ***
 
-## Q
+## Q111
 ```
+Your company acquired a healthcare startup and must retain its customers' medical information for up to 4 more years,
+ depending on when it was created. 
+Your corporate policy is to securely retain this data, and then delete it as soon as regulations allow.
+Which approach should you take?
 
+A. Store the data in Google Drive and manually delete records as they expire.
+B. Anonymize the data using the Cloud Data Loss Prevention API and store it indefinitely.
+C. Store the data in Cloud Storage and use lifecycle management to delete files when they expire.
+D. Store the data in Cloud Storage and run a nightly batch script that deletes all expired data.
 ```
 
 ### Feedback
