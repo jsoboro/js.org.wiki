@@ -1,156 +1,171 @@
-# Topic 2
+# Topic 2 - Case Studies
 
 ## Links
-* https://www.examtopics.com/exams/google/professional-cloud-architect/view/24/
+* https://www.examtopics.com/exams/google/professional-cloud-architect/view/26/
 
 ***
 
-## Q
-```
+# Mountkirk Games
 
+## Q1
+```
+Mountkirk Games wants you to design their new testing strategy. 
+How should the test coverage differ from their existing backends on the other platforms?
+
+A. Tests should scale well beyond the prior approaches
+B. Unit tests are no longer required, only end-to-end tests
+C. Tests should be applied after the release is in the production environment
+D. Tests should include directly testing the Google Cloud Platform (GCP) infrastructure
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
+* A few of their games were more popular than expected, and they had problems scaling their application servers, MySQL databases, and analytics tools.
+Requirements for Game Analytics Platform include: Dynamically scale up or down based on game activity
 
 ### References
 * 
 
 ***
 
-## Q
+## Q2
+```
+Mountkirk Games has deployed their new backend on Google Cloud Platform (GCP). 
+You want to create a through testing process for new versions of the backend before they are released to the public. 
+You want the testing environment to scale in an economical way. 
+How should you design the process?
+
+A. Create a scalable environment in GCP for simulating production load
+B. Use the existing infrastructure to test the GCP-based backend at scale
+C. Build stress tests into each component of your application using resources internal to GCP to simulate load
+D. Create a set of static environments in GCP to test different levels of load - for example, high, medium, and low
 ```
 
+### Feedback
+* Correct Answer: A
+* A: is correct because simulating production load in GCP can scale in an economical way.
+* B: is not correct because one of the pain points about the existing infrastructure was precisely that the environment did not scale well.
+* C: is not correct because it is a best practice to have a clear separation between test and production environments. Generating test load should not be done from a production environment. 
+* D: is not correct because Mountkirk Games wants the testing environment to scale as needed. Defining several static environments for specific levels of load goes against this requirement.
+
+
+***
+
+## Q3
+```
+Mountkirk Games wants to set up a continuous delivery pipeline. 
+Their architecture includes many small services that they want to be able to update and roll back quickly. 
+Mountkirk Games has the following requirements:
+✑ Services are deployed redundantly across multiple regions in the US and Europe
+✑ Only frontend services are exposed on the public internet
+✑ They can provide a single frontend IP for their fleet of services
+✑ Deployment artifacts are immutable
+Which set of products should they use?
+
+A. Google Cloud Storage, Google Cloud Dataflow, Google Compute Engine
+B. Google Cloud Storage, Google App Engine, Google Network Load Balancer
+C. Google Container Registry, Google Kubernetes Engine, Google Cloud Load Balancing
+D. Google Cloud Functions, Google Cloud Pub/Sub, Google Cloud Deployment Manager
 ```
 
 ### Feedback
 * Correct Answer: 
-
-### References
-* 
+* A: is not correct because Mountkirk Games wants to set up a continuous delivery pipeline, not a data processing pipeline. Cloud Dataflow is a fully managed service for creating data processing pipelines.
+* B: is not correct because a Cloud Load Balancer distributes traffic to Compute Engine instances. App Engine and Cloud Load Balancer are parts of different solutions.
+* C: is correct because:
+-Google Kubernetes Engine is ideal for deploying small services that can be updated and rolled back quickly. It is a best practice to manage services using immutable containers.
+-Cloud Load Balancing supports globally distributed services across multiple regions. It provides a single global IP address that can be used in DNS records. Using URL Maps, the requests can be routed to only the services that Mountkirk wants to expose.
+-Container Registry is a single place for a team to manage Docker images for the services.
+* D: is not correct because you cannot reserve a single frontend IP for cloud functions. When deployed, an HTTP-triggered cloud function creates an endpoint with an automatically assigned IP.
 
 ***
 
-## Q
+## Q4
 ```
+Mountkirk Games' gaming servers are not automatically scaling properly. 
+Last month, they rolled out a new feature, which suddenly became very popular. 
+A record number of users are trying to use the service, but many of them are getting 503 errors and very slow response times. 
+What should they investigate first?
 
+A. Verify that the database is online
+B. Verify that the project quota hasn't been exceeded
+C. Verify that the new feature code did not introduce any performance bugs
+D. Verify that the load-testing team is not running their tool against production
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: B
 
 ### References
-* 
+* https://cloud.google.com/kubernetes-engine/quotas (Quotas for GKE)
+* https://cloud.google.com/compute/quotas (Quotas for GCE)
 
 ***
 
-## Q
+## Q5
 ```
+Mountkirk Games needs to create a repeatable and configurable mechanism for deploying isolated application environments. 
+Developers and testers can access each other's environments and resources, but they cannot access staging or production resources. 
+The staging environment needs access to some services from production. 
+What should you do to isolate development environments from staging and production?
 
+A. Create a project for development and test and another for staging and production
+B. Create a network for development and test and another for staging and production
+C. Create one subnetwork for development and another for staging and production
+D. Create one project for development, a second for staging and a third for production
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
 
 ### References
-* 
+* https://cloud.google.com/appengine/docs/standard/go/creating-separate-dev-environments
+* https://cloud.google.com/docs/enterprise/best-practices-for-enterprise-organizations#project-structure
 
 ***
 
-## Q
+## Q6
 ```
+Mountkirk Games wants to set up a real-time analytics platform for their new game. 
+The new platform must meet their technical requirements.
+Which combination of Google technologies will meet all of their requirements?
 
+A. Kubernetes Engine, Cloud Pub/Sub, and Cloud SQL
+B. Cloud Dataflow, Cloud Storage, Cloud Pub/Sub, and BigQuery
+C. Cloud SQL, Cloud Storage, Cloud Pub/Sub, and Cloud Dataflow
+D. Cloud Dataproc, Cloud Pub/Sub, Cloud SQL, and Cloud Dataflow
+E. Cloud Pub/Sub, Compute Engine, Cloud Storage, and Cloud Dataproc
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: B
+* Ingest millions of streaming events per second from anywhere in the world with Cloud Pub/Sub, powered by Google's unique, high-speed private network. Process the streams with Cloud Dataflow to ensure reliable, exactly-once, low-latency data transformation. Stream the transformed data into BigQuery, the cloud-native data warehousing service, for immediate analysis via SQL or popular visualization tools.
+* From scenario: They plan to deploy the game's backend on Google Compute Engine so they can capture streaming metrics, run intensive analytics.
+Requirements for Game Analytics Platform
+  1. Dynamically scale up or down based on game activity
+  2. Process incoming data on the fly directly from the game servers
+  3. Process data that arrives late because of slow mobile networks
+  4. Allow SQL queries to access at least 10 TB of historical data
+  5. Process files that are regularly uploaded by users' mobile devices
+  6. Use only fully managed services
 
 ### References
-* 
+* https://cloud.google.com/solutions/big-data/stream-analytics/
 
 ***
 
-## Q
+## Q7
 ```
+For this question, refer to the Mountkirk Games case study. 
+Mountkirk Games wants to migrate from their current analytics and statistics reporting model
+ to one that meets their technical requirements on Google Cloud Platform.
+Which two steps should be part of their migration plan? (Choose two.)
 
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
+A. Evaluate the impact of migrating their current batch ETL code to Cloud Dataflow.
+B. Write a schema migration plan to denormalize data for better performance in BigQuery.
+C. Draw an architecture diagram that shows how to move from a single MySQL database to a MySQL cluster.
+D. Load 10 TB of analytics data from a previous game into a Cloud SQL instance, and run test queries against the full dataset to confirm that they complete successfully.
+E. Integrate Cloud Armor to defend against possible SQL injection attacks in analytics files uploaded to Cloud Storage.
 ```
 
 ### Feedback
