@@ -1,7 +1,7 @@
 # Topic 2 - Case Studies
 
 ## Links
-* https://www.examtopics.com/exams/google/professional-cloud-architect/view/27/
+* https://www.examtopics.com/exams/google/professional-cloud-architect/view/28/
 
 ***
 
@@ -322,14 +322,14 @@ D.
 ![0002400001](https://user-images.githubusercontent.com/5706596/103482059-db982280-4e21-11eb-984f-d3ab4214bc3f.png)
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: B
 
 ### References
-* 
+* https://stackoverflow.com/questions/54143800/how-to-do-ftp-server-ingest-load-balancing-in-gcp
 
 ***
 
-## Q
+## Q2
 ```
 
 ```
