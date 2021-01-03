@@ -225,62 +225,89 @@ For this question, refer to the Mountkirk Games case study.
 Mountkirk Games wants you to design a way to test the analytics platform's resilience to changes in mobile network latency. 
 What should you do?
 
-A. Deploy failure injection software to the game analytics platform that can inject additional latency to mobile client analytics traffic.
-B. Build a test client that can be run from a mobile phone emulator on a Compute Engine virtual machine, and run multiple copies in Google Cloud Platform regions all over the world to generate realistic traffic.
-C. Add the ability to introduce a random amount of delay before beginning to process analytics files uploaded from mobile devices.
-D. Create an opt-in beta of the game that runs on players' mobile devices and collects response times from analytics endpoints running in Google Cloud Platform regions all over the world.
+A. Deploy failure injection software to the game analytics platform that can inject additional latency to mobile client analytics traffic. 
+B. Build a test client that can be run from a mobile phone emulator on a Compute Engine virtual machine, and run multiple copies in Google Cloud Platform regions all over the world to generate realistic traffic. 
+C. Add the ability to introduce a random amount of delay before beginning to process analytics files uploaded from mobile devices. 
+D. Create an opt-in beta of the game that runs on players' mobile devices and collects response times from analytics endpoints running in Google Cloud Platform regions all over the world. 
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
+  * A-> We want to test the resilience of analytics due to latency in mobile network.
+  * B-> We are not conducting a stress test.
+  * C-> Introducing the delay after files are uploaded from mobile network, won't help in objective.
+  * D-> Obviously NO.
+
+### References
+* https://cloud.google.com/solutions/scalable-and-resilient-apps#test_your_resilience
+
+***
+
+## Q11
+```
+For this question, refer to the Mountkirk Games case study. 
+You need to analyze and define the technical architecture for the database workloads for your company, Mountkirk Games. 
+Considering the business and technical requirements, what should you do?
+
+A. Use Cloud SQL for time series data, and use Cloud Bigtable for historical data queries.
+B. Use Cloud SQL to replace MySQL, and use Cloud Spanner for historical data queries.
+C. Use Cloud Bigtable to replace MySQL, and use BigQuery for historical data queries.
+D. Use Cloud Bigtable for time series data, use Cloud Spanner for transactional data, and use BigQuery for historical data queries.
+```
+
+### Feedback
+* Correct Answer: D
+
+
+***
+
+## Q12
+```
+For this question, refer to the Mountkirk Games case study. 
+Which managed storage option meets Mountkirk's technical requirement for storing game activity in a time series database service?
+
+A. Cloud Bigtable
+B. Cloud Spanner
+C. BigQuery
+D. Cloud Datastore
+```
+
+### Feedback
+* Correct Answer: A
 
 ### References
 * 
 
 ***
 
-## Q
+## Q13
 ```
+For this question, refer to the Mountkirk Games case study. 
+You are in charge of the new Game Backend Platform architecture. 
+The game communicates with the backend over a REST API.
+You want to follow Google-recommended practices. How should you design the backend?
 
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
+A. Create an instance template for the backend. For every region, deploy it on a multi-zone managed instance group. Use an L4 load balancer.
+B. Create an instance template for the backend. For every region, deploy it on a single-zone managed instance group. Use an L4 load balancer.
+C. Create an instance template for the backend. For every region, deploy it on a multi-zone managed instance group. Use an L7 load balancer.
+D. Create an instance template for the backend. For every region, deploy it on a single-zone managed instance group. Use an L7 load balancer.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: C
 
 ### References
-* 
+* https://cloud.google.com/solutions/gaming/cloud-game-infrastructure#dedicated_game_server
 
 ***
 
-## Q
+# TerramEarth
+
+## Q1
 ```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
+TerramEarth's CTO wants to use the raw data from connected vehicles to help identify approximately when a vehicle in the field will have a catastrophic failure.
+You want to allow analysts to centrally query the vehicle data.
+Which architecture should you recommend?
 ```
 
 ### Feedback
