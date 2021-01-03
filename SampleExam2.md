@@ -1,7 +1,7 @@
 # Topic 2 - Case Studies
 
 ## Links
-* https://www.examtopics.com/exams/google/professional-cloud-architect/view/26/
+* https://www.examtopics.com/exams/google/professional-cloud-architect/view/27/
 
 ***
 
@@ -158,7 +158,7 @@ Requirements for Game Analytics Platform
 ```
 For this question, refer to the Mountkirk Games case study. 
 Mountkirk Games wants to migrate from their current analytics and statistics reporting model
- to one that meets their technical requirements on Google Cloud Platform.
+ to one that meets their technical requirements on Google Cloud Platform. 
 Which two steps should be part of their migration plan? (Choose two.)
 
 A. Evaluate the impact of migrating their current batch ETL code to Cloud Dataflow.
@@ -169,42 +169,66 @@ E. Integrate Cloud Armor to defend against possible SQL injection attacks in ana
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: AB
 
 ### References
-* 
+* https://cloud.google.com/bigquery/docs/loading-data#loading_denormalized_nested_and_repeated_data
 
 ***
 
-## Q
+## Q8
 ```
+For this question, refer to the Mountkirk Games case study. 
+You need to analyze and define the technical architecture for the compute workloads for your company, Mountkirk Games. 
+Considering the Mountkirk Games business and technical requirements, what should you do?
 
+A. Create network load balancers. Use preemptible Compute Engine instances.
+B. Create network load balancers. Use non-preemptible Compute Engine instances.
+C. Create a global load balancer with managed instance groups and autoscaling policies. Use preemptible Compute Engine instances.
+D. Create a global load balancer with managed instance groups and autoscaling policies. Use non-preemptible Compute Engine instances.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: D
 
 ### References
-* 
+* https://cloud.google.com/compute/docs/instances/preemptible#limitations
 
 ***
 
-## Q
+## Q9
 ```
+For this question, refer to the Mountkirk Games case study. 
+Mountkirk Games wants to design their solution for the future
+ in order to take advantage of cloud and technology improvements as they become available. 
+Which two steps should they take? (Choose two.)
 
+A. Store as much analytics and game activity data as financially feasible today so it can be used to train machine learning models to predict user behavior in the future. 
+B. Begin packaging their game backend artifacts in container images and running them on Kubernetes Engine to improve the availability to scale up or down based on game activity. 
+C. Set up a CI/CD pipeline using Jenkins and Spinnaker to automate canary deployments and improve development velocity. 
+D. Adopt a schema versioning tool to reduce downtime when adding new game features that require storing additional player data in the database. 
+E. Implement a weekly rolling maintenance process for the Linux virtual machines so they can apply critical kernel patches and package updates and reduce the risk of 0-day vulnerabilities. 
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: AB
+* Compare: BC
 
 ### References
 * 
 
 ***
 
-## Q
+## Q10
 ```
+For this question, refer to the Mountkirk Games case study. 
+Mountkirk Games wants you to design a way to test the analytics platform's resilience to changes in mobile network latency. 
+What should you do?
 
+A. Deploy failure injection software to the game analytics platform that can inject additional latency to mobile client analytics traffic.
+B. Build a test client that can be run from a mobile phone emulator on a Compute Engine virtual machine, and run multiple copies in Google Cloud Platform regions all over the world to generate realistic traffic.
+C. Add the ability to introduce a random amount of delay before beginning to process analytics files uploaded from mobile devices.
+D. Create an opt-in beta of the game that runs on players' mobile devices and collects response times from analytics endpoints running in Google Cloud Platform regions all over the world.
 ```
 
 ### Feedback
