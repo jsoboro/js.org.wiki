@@ -311,10 +311,13 @@ Which architecture should you recommend?
 ```
 A.
 ![0002100001](https://user-images.githubusercontent.com/5706596/103482024-c15e4480-4e21-11eb-9b53-ec29556a84d1.png)
+
 B.
 ![0002200001](https://user-images.githubusercontent.com/5706596/103482057-da66f580-4e21-11eb-96e2-fe769c6eb466.png)
+
 C.
 ![0002300001](https://user-images.githubusercontent.com/5706596/103482058-db982280-4e21-11eb-8563-afadc0ac89d4.png)
+
 D.
 ![0002400001](https://user-images.githubusercontent.com/5706596/103482059-db982280-4e21-11eb-984f-d3ab4214bc3f.png)
 
