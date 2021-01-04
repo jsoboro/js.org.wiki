@@ -305,9 +305,10 @@ D. Create an instance template for the backend. For every region, deploy it on a
 
 ## Q1
 ```
-TerramEarth's CTO wants to use the raw data from connected vehicles to help identify approximately when a vehicle in the field will have a catastrophic failure.
-You want to allow analysts to centrally query the vehicle data.
-Which architecture should you recommend?
+TerramEarth's CTO wants to use the raw data from connected vehicles
+ to help identify approximately when a vehicle in the field will have a catastrophic failure. 
+You want to allow analysts to centrally query the vehicle data. 
+Which architecture should you recommend? 
 ```
 A.
 ![0002100001](https://user-images.githubusercontent.com/5706596/103482024-c15e4480-4e21-11eb-9b53-ec29556a84d1.png)
@@ -331,33 +332,55 @@ D.
 
 ## Q2
 ```
+The TerramEarth development team wants to create an API to meet the company's business requirements. 
+You want the development team to focus their development effort on business value versus creating a custom framework. 
+Which method should they use? 
 
+A. Use Google App Engine with Google Cloud Endpoints. Focus on an API for dealers and partners
+B. Use Google App Engine with a JAX-RS Jersey Java-based framework. Focus on an API for the public
+C. Use Google App Engine with the Swagger (Open API Specification) framework. Focus on an API for the public
+D. Use Google Container Engine with a Django Python container. Focus on an API for the public
+E. Use Google Container Engine with a Tomcat container with the Swagger (Open API Specification) framework. Focus on an API for dealers and partners
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
 
-### References
-* 
 
 ***
 
-## Q
+## Q3
 ```
+Your development team has created a structured API to retrieve vehicle data. 
+They want to allow third parties to develop tools for dealerships that use this vehicle event data. 
+You want to support delegated authorization against this data. 
+What should you do? 
 
+A. Build or leverage an OAuth-compatible access control system
+B. Build SAML 2.0 SSO compatibility into your authentication system
+C. Restrict data access based on the source IP address of the partner systems
+D. Create secondary credentials for each dealer that can be given to the trusted third party
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
 
 ### References
-* 
+* https://cloud.google.com/docs/enterprise/best-practices-for-enterprise-organizations#delegate_application_authorization_with_oauth2
+* https://cloud.google.com/appengine/docs/flexible/go/authorizing-apps
 
 ***
 
-## Q
+## Q4
 ```
+TerramEarth plans to connect all 20 million vehicles in the field to the cloud. 
+This increases the volume to 20 million 600 byte records a second for 40 TB an hour. 
+How should you design the data ingestion? 
 
+A. Vehicles write data directly to GCS
+B. Vehicles write data directly to Google Cloud Pub/Sub
+C. Vehicles stream data directly to Google BigQuery
+D. Vehicles continue to write data using the existing system (FTP)
 ```
 
 ### Feedback
