@@ -607,33 +607,53 @@ D. Create a Cloud Storage lifecycle rule with Age: "30", Storage Class: "Standar
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
 
 ### References
 * 
 
 ***
 
-## Q
+## Q14
 ```
+For this question, refer to the TerramEarth case study. 
+You need to implement a reliable, scalable GCP solution for the data warehouse for your company, TerramEarth.
+Considering the TerramEarth business and technical requirements, what should you do?
 
+A. Replace the existing data warehouse with BigQuery. Use table partitioning.
+B. Replace the existing data warehouse with a Compute Engine instance with 96 CPUs. 
+C. Replace the existing data warehouse with BigQuery. Use federated data sources. 
+D. Replace the existing data warehouse with a Compute Engine instance with 96 CPUs. Add an additional Compute Engine preemptible instance with 32 CPUs.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
 
 ### References
-* 
+* BigQuery is serverless, highly scalable, and cost-effective multi-cloud data warehouse designed for this type of workload and is the right choice for our requirement. Enabling table partitioning ensures that data is stored in relevant partitions and gives you the ability to delete unwanted partitions rather than deleting individual records. A perfect example is time-based partitioning that lets you delete say data older than 1 year which is no longer required.
+* https://cloud.google.com/solutions/bigquery-data-warehouse
+* https://cloud.google.com/solutions/bigquery-data-warehouse#partitioning_tables
+* https://cloud.google.com/solutions/bigquery-data-warehouse#external_sources
+* https://cloud.google.com/bigquery/external-data-sources
+* https://cloud.google.com/blog/products/gcp/accessing-external-federated-data-sources-with-bigquerys-data-access-layer
 
 ***
 
-## Q
+## Q15
 ```
+For this question, refer to the TerramEarth case study. 
+A new architecture that writes all incoming data to BigQuery has been introduced. 
+You notice that the data is dirty, and want to ensure data quality on an automated daily basis while managing cost.
+What should you do?
 
+A. Set up a streaming Cloud Dataflow job, receiving data by the ingestion process. Clean the data in a Cloud Dataflow pipeline.
+B. Create a Cloud Function that reads data from BigQuery and cleans it. Trigger it. Trigger the Cloud Function from a Compute Engine instance.
+C. Create a SQL statement on the data in BigQuery, and save it as a view. Run the view daily, and save the result to a new table.
+D. Use Cloud Dataprep and configure the BigQuery tables as the source. Schedule a daily job to clean the data.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: D
 
 ### References
 * 
