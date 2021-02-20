@@ -1,7 +1,7 @@
 # Topic 2 - Case Studies
 
 ## Links
-* https://www.examtopics.com/exams/google/professional-cloud-architect/view/29/
+* https://www.examtopics.com/exams/google/professional-cloud-architect/view/30/
 
 ***
 
@@ -569,7 +569,16 @@ D. Capture all operating data, train machine learning models that identify ideal
 
 ## Q12
 ```
+For this question, refer to the TerramEarth case study. 
+To be compliant with European GDPR regulation, TerramEarth is required to delete data generated from its
+European customers after a period of 36 months when it contains personal data. 
+In the new architecture, this data will be stored in both Cloud Storage and BigQuery. 
+What should you do?
 
+A. Create a BigQuery table for the European data, and set the table retention period to 36 months. For Cloud Storage, use gsutil to enable lifecycle management using a DELETE action with an Age condition of 36 months.
+B. Create a BigQuery table for the European data, and set the table retention period to 36 months. For Cloud Storage, use gsutil to create a SetStorageClass to NONE action when with an Age condition of 36 months.
+C. Create a BigQuery time-partitioned table for the European data, and set the partition expiration period to 36 months. For Cloud Storage, use gsutil to enable lifecycle management using a DELETE action with an Age condition of 36 months.
+D. Create a BigQuery time-partitioned table for the European data, and set the partition period to 36 months. For Cloud Storage, use gsutil to create a SetStorageClass to NONE action with an Age condition of 36 months.
 ```
 
 ### Feedback
@@ -580,9 +589,17 @@ D. Capture all operating data, train machine learning models that identify ideal
 
 ***
 
-## Q
+## Q13
 ```
+For this question, refer to the TerramEarth case study. 
+TerramEarth has decided to store data files in Cloud Storage. 
+You need to configure Cloud Storage lifecycle rule to store 1 year of data and minimize file storage cost.
+Which two actions should you take?
 
+A. Create a Cloud Storage lifecycle rule with Age: "30", Storage Class: "Standard", and Action: "Set to Coldline", and create a second GCS life-cycle rule with Age: "365", Storage Class: "Coldline", and Action: "Delete".
+B. Create a Cloud Storage lifecycle rule with Age: "30", Storage Class: "Coldline", and Action: "Set to Nearline", and create a second GCS life-cycle rule with Age: "91", Storage Class: "Coldline", and Action: "Set to Nearline".
+C. Create a Cloud Storage lifecycle rule with Age: "90", Storage Class: "Standard", and Action: "Set to Nearline", and create a second GCS life-cycle rule with Age: "91", Storage Class: "Nearline", and Action: "Set to Coldline".
+D. Create a Cloud Storage lifecycle rule with Age: "30", Storage Class: "Standard", and Action: "Set to Coldline", and create a second GCS life-cycle rule with Age: "365", Storage Class: "Nearline", and Action: "Delete".
 ```
 
 ### Feedback
