@@ -729,10 +729,22 @@ D. Have the development team build an API service that allows the operations tea
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
 
 ### References
-* 
+* A - The operations team doesn't actually need SSH access to manage VMs. All it
+needs is Cloud Shell with the Cloud SDK and gcloud tools.
+Cloud Shell provides all the tools for managing Compute Engine instances. In this
+case the assumption that SSH access is needed is incorrect.
+Business requirement:
+"Improve security by defining and adhering to a set of security and Identity and
+Access Management (IAM) best practices for cloud."
+* B - A VPN is a way to connect from remote to the internal IP of an instance. If SSH is
+blocked everywhere, this work-around won't help.
+* C - Developing an application that would use the Cloud API would be redundant with
+the gcloud command line tool.
+* D - An application the provides temporary access to SSH is basically just violating the
+security practices.
 
 ***
 
