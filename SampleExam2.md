@@ -515,7 +515,7 @@ Disaster recovery - In the event of a disaster recovery event, recovery time is 
 Your agricultural division is experimenting with fully autonomous vehicles. 
 You want your architecture to promote strong security during vehicle operation.
 Which two architectures should you consider? (Choose two.)
-
+ 
 A. Treat every micro service call between modules on the vehicle as untrusted.
 B. Require IPv6 for connectivity to ensure a secure address space.
 C. Use a trusted platform module (TPM) and verify firmware and binaries on boot.
@@ -525,16 +525,37 @@ F. Enclose the vehicle's drive electronics in a Faraday cage to isolate chips.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: AC
 
 ### References
-* 
+* The answer from Google (with different order)
+```
+A is correct because this improves system security by making it more resistant to hacking, especially through man-in-the-middle attacks between modules.
+
+B is not correct because IPv6 doesn't have any impact on the security during vehicle operation, although it improves system scalability and simplicity.
+
+C is correct because this improves system security by making it more resistant to hacking, especially rootkits or other kinds of corruption by malicious actors.
+
+D is not correct because merely using a functional programming language doesn't guarantee a more secure level of execution isolation. Any impact on security from this decision would be incidental at best.
+
+E is not correct because this improves system durability, but it doesn't have any impact on the security during vehicle operation.
+
+F is not correct because it doesn't have any impact on the security during vehicle operation, although it improves system durability.
+```
 
 ***
 
-## Q
+## Q11
 ```
+Operational parameters such as oil pressure are adjustable on each of TerramEarth's vehicles
+ to increase their efficiency, depending on their environmental conditions. 
+Your primary goal is to increase the operating efficiency of all 20 million cellular and unconnected vehicles in the field.
+How can you accomplish this goal?
 
+A. Have you engineers inspect the data for patterns, and then create an algorithm with rules that make operational adjustments automatically
+B. Capture all operating data, train machine learning models that identify ideal operations, and run locally to make operational adjustments automatically
+C. Implement a Google Cloud Dataflow streaming job with a sliding window, and use Google Cloud Messaging (GCM) to make operational adjustments automatically
+D. Capture all operating data, train machine learning models that identify ideal operations, and host in Google Cloud Machine Learning (ML) Platform to make operational adjustments automatically
 ```
 
 ### Feedback
