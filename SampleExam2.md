@@ -582,10 +582,14 @@ D. Create a BigQuery time-partitioned table for the European data, and set the p
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: C
 
 ### References
-* 
+* https://cloud.google.com/bigquery/docs/managing-partitioned-tables#partition-expiration
+* https://cloud.google.com/storage/docs/changing-storage-classes 
+* https://cloud.google.com/storage/docs/storage-classes
+* https://cloud.google.com/storage/docs/lifecycle
+* https://cloud.google.com/bigquery/docs/best-practices-storage#use_the_expiration_settings_to_remove_unneeded_tables_and_partitions
 
 ***
 
