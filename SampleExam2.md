@@ -653,61 +653,66 @@ D. Use Cloud Dataprep and configure the BigQuery tables as the source. Schedule 
 ```
 
 ### Feedback
-* Correct Answer: D
+* Correct Answer: A
+* Compare: D
 
 ### References
-* 
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
+* https://cloud.google.com/dataprep
+* A is the correct answer e.g. When gathering information from the real world, the data will often contain errors, omissions, or inconsistencies that should be corrected before you can analyze it effectively. Instead of doing it by hand, or performing a separate cleansing step, Google Cloud Dataflow allows you to define simple functions that can cleanse your data in a pipeline, which you can plug into your data ingestion pipeline for automatic cleansing.
+  * https://cloud.google.com/community/tutorials/data-science-preprocessing
+https://cloud.google.com/blog/products/gcp/guide-to-common-cloud-dataflow-use-case-patterns-part-1
+Pattern: Dealing with bad data
+Description:
+You should always defensively plan for bad or unexpectedly shaped data. A production system not only needs to guard against invalid input in a try-catch block but also to preserve that data for future re-processing.
+* https://cloud.google.com/community/tutorials/data-science-preprocessing
 
 ***
 
-## Q
+## Q16
 ```
+For this question, refer to the TerramEarth case study. 
+Considering the technical requirements, how should you reduce the unplanned vehicle downtime in GCP?
 
+A. Use BigQuery as the data warehouse. Connect all vehicles to the network and stream data into BigQuery using Cloud Pub/Sub and Cloud Dataflow. Use Google Data Studio for analysis and reporting.
+B. Use BigQuery as the data warehouse. Connect all vehicles to the network and upload gzip files to a Multi-Regional Cloud Storage bucket using gcloud. Use Google Data Studio for analysis and reporting.
+C. Use Cloud Dataproc Hive as the data warehouse. Upload gzip files to a MultiRegional Cloud Storage bucket. Upload this data into BigQuery using gcloud. Use Google data Studio for analysis and reporting.
+D. Use Cloud Dataproc Hive as the data warehouse. Directly stream data into prtitioned Hive tables. Use Pig scripts to analyze data.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
 
 ### References
-* 
+* https://cloud.google.com/solutions/designing-connected-vehicle-platform
 
 ***
 
-## Q
+## Q17
 ```
+For this question, refer to the TerramEarth case study. 
+You are asked to design a new architecture for the ingestion of the data of the 200,000 vehicles
+ that are connected to a cellular network. 
+You want to follow Google-recommended practices.
+Considering the technical requirements, which components should you use for the ingestion of the data?
 
+A. Google Kubernetes Engine with an SSL Ingress
+B. Cloud IoT Core with public/private key pairs
+C. Compute Engine with project-wide SSH keys
+D. Compute Engine with specific SSH keys
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: B
 
 ### References
-* 
+* https://cloud.google.com/iot/docs/how-tos/credentials/keys
+* https://cloud.google.com/community/tutorials/cloud-iot-prometheus-monitoring
+* https://cloud.google.com/iot/docs/concepts/device-security
+* https://cloud.google.com/solutions/designing-connected-vehicle-platform
 
 ***
 
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
+# Dress4Win
 
 ***
 
