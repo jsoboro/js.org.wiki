@@ -458,33 +458,70 @@ D. Directly transfer the files to a different Google Cloud Regional Storage buck
 
 ## Q8
 ```
+TerramEarth's 20 million vehicles are scattered around the world. Based on the vehicle's location, 
+its telemetry data is stored in a Google Cloud Storage (GCS) regional bucket (US, Europe, or Asia). 
+The CTO has asked you to run a report on the raw telemetry data to determine why vehicles are breaking down after 100 K miles. 
+You want to run this job on all the data. What is the most cost-effective way to run this job?
+ 
+A. Move all the data into 1 zone, then launch a Cloud Dataproc cluster to run the job
+B. Move all the data into 1 region, then launch a Google Cloud Dataproc cluster to run the job
+C. Launch a cluster in each region to preprocess and compress the raw data, then move the data into a multi-region bucket and use a Dataproc cluster to finish the job
+D. Launch a cluster in each region to preprocess and compress the raw data, then move the data into a region bucket and use a Cloud Dataproc cluster to finish the job
+```
+
+### Feedback
+* Correct Answer: D
+
+### References
+* Storageguarantees 2 replicates which are geo diverse (100 miles apart) which can get better remote latency and availability.
+More importantly, is that multiregional heavily leverages Edge caching and CDNs to provide the content to the end users.
+All this redundancy and caching means that Multiregional comes with overhead to sync and ensure consistency between geo-diverse areas. As such, it's much better for write-once-read-many scenarios. This means frequently accessed (e.g. "hot" objects) around the world, such as website content, streaming videos, gaming or mobile applications.
+  * https://medium.com/google-cloud/google-cloud-storage-what-bucket-class-for-the-best-performance-5c847ac8f9f2
+
+***
+
+## Q9
+```
+TerramEarth has equipped all connected trucks with servers and sensors to collect telemetry data. 
+Next year they want to use the data to train machine learning models. 
+They want to store this data in the cloud while reducing costs.
+What should they do?
+
+A. Have the vehicle's computer compress the data in hourly snapshots, and store it in a Google Cloud Storage (GCS) Nearline bucket
+B. Push the telemetry data in real-time to a streaming dataflow job that compresses the data, and store it in Google BigQuery
+C. Push the telemetry data in real-time to a streaming dataflow job that compresses the data, and store it in Cloud Bigtable
+D. Have the vehicle's computer compress the data in hourly snapshots, and store it in a GCS Coldline bucket
 
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: D
 
 ### References
-* 
+* https://cloud.google.com/storage/pricing
+* Storage is the best choice for data that you plan to access at most once a year, due to its slightly lower availability, 90-day minimum storage duration, costs for data access, and higher per-operation costs. For example:
+Cold Data Storage - Infrequently accessed data, such as data stored for legal or regulatory reasons, can be stored at low cost as Coldline Storage, and be available when you need it.
+Disaster recovery - In the event of a disaster recovery event, recovery time is key. Cloud Storage provides low latency access to data stored as Coldline Storage.
+  * https://cloud.google.com/storage/docs/storage-classes
+* They collect 9TB per day from connected devices, that means 9 TB x 365 days = 3,285.00 TB per year. If they will use all stored data for ML training "data retrieval size" will be equal to "total amount of storage" . Nearline and Coldline have same Class A operations pricing (storage.*.insert) but Nearline is cheaper than Coldline for Class B operations (storage.*.get) 
+  * https://cloud.google.com/storage/pricing
+  * Also please use pricing calculator https://cloud.google.com/products/calculator.
+* On the other hand, if you compress data in hourly snapshots , 22 hours x 200,000 vehicle you will see 4,400,000 files in one bucket per day. Last but not least :) You have to deal many compressed files when you want to train your ML.
 
 ***
 
-## Q
+## Q10
 ```
+Your agricultural division is experimenting with fully autonomous vehicles. 
+You want your architecture to promote strong security during vehicle operation.
+Which two architectures should you consider? (Choose two.)
 
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
+A. Treat every micro service call between modules on the vehicle as untrusted.
+B. Require IPv6 for connectivity to ensure a secure address space.
+C. Use a trusted platform module (TPM) and verify firmware and binaries on boot.
+D. Use a functional programming language to isolate code execution cycles.
+E. Use multiple connectivity subsystems for redundancy.
+F. Enclose the vehicle's drive electronics in a Faraday cage to isolate chips.
 ```
 
 ### Feedback
