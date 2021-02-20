@@ -559,14 +559,15 @@ D. Capture all operating data, train machine learning models that identify ideal
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: D
 
 ### References
-* 
+* https://cloud.google.com/customers/ocado/
+* D-> Capture all data, run ML on this data, identify the ideal conditions. You can push adjustments either via IOT (for connected vehicles) or via maintenance ports for unconnected vehicles.
 
 ***
 
-## Q
+## Q12
 ```
 
 ```
