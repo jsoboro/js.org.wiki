@@ -447,10 +447,12 @@ D. Directly transfer the files to a different Google Cloud Regional Storage buck
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: C
+* Compare: D
 
 ### References
-* 
+* https://cloud.google.com/storage/docs/storage-classes#multi-regional
+* https://cloud.google.com/storage/docs/locations
 
 ***
 
