@@ -732,36 +732,36 @@ D. Have the development team build an API service that allows the operations tea
 * Correct Answer: A
 
 ### References
-* A - The operations team doesn't actually need SSH access to manage VMs. All it
-needs is Cloud Shell with the Cloud SDK and gcloud tools.
-Cloud Shell provides all the tools for managing Compute Engine instances. In this
-case the assumption that SSH access is needed is incorrect.
-Business requirement:
-"Improve security by defining and adhering to a set of security and Identity and
-Access Management (IAM) best practices for cloud."
-* B - A VPN is a way to connect from remote to the internal IP of an instance. If SSH is
-blocked everywhere, this work-around won't help.
-* C - Developing an application that would use the Cloud API would be redundant with
-the gcloud command line tool.
-* D - An application the provides temporary access to SSH is basically just violating the
-security practices.
+* A - The operations team doesn't actually need SSH access to manage VMs. All it needs is Cloud Shell with the Cloud SDK and gcloud tools. Cloud Shell provides all the tools for managing Compute Engine instances. In this case the assumption that SSH access is needed is incorrect.
+  * Business requirement: "Improve security by defining and adhering to a set of security and Identity and Access Management (IAM) best practices for cloud."
+* B - A VPN is a way to connect from remote to the internal IP of an instance. If SSH is blocked everywhere, this work-around won't help.
+* C - Developing an application that would use the Cloud API would be redundant with the gcloud command line tool.
+* D - An application the provides temporary access to SSH is basically just violating the security practices.
 
 ***
 
-## Q
+## Q2
 ```
+At Dress4Win, an operations engineer wants to create a low-cost solution to remotely archive copies of database backup files.
+The database files are compressed tar files stored in their current data center.
+How should he proceed?
 
+A. Create a cron script using gsutil to copy the files to a Coldline Storage bucket.
+B. Create a cron script using gsutil to copy the files to a Regional Storage bucket.
+C. Create a Cloud Storage Transfer Service Job to copy the files to a Coldline Storage bucket.
+D. Create a Cloud Storage Transfer Service job to copy the files to a Regional Storage bucket.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
 
 ### References
-* 
+* https://cloud.google.com/storage-transfer/docs/overview
+* https://cloud.google.com/storage-transfer/docs/overview#gsutil
 
 ***
 
-## Q
+## Q3
 ```
 
 ```
