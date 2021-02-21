@@ -1,7 +1,7 @@
 # Topic 2 - Case Studies
 
 ## Links
-* https://www.examtopics.com/exams/google/professional-cloud-architect/view/31/
+* https://www.examtopics.com/exams/google/professional-cloud-architect/view/34/
 
 ***
 
@@ -997,49 +997,77 @@ D. Migrate Nginx and Tomcat to App Engine. Deploy a MySQL server using Cloud Lau
 ```
 
 ### Feedback
+* Correct Answer: A
+
+### References
+* 
+
+***
+
+## Q14
+```
+For this question, refer to the Dress4Win case study. 
+Which of the compute services should be migrated as is and would still be an optimized architecture for performance in the cloud?
+
+A. Web applications deployed using App Engine standard environment
+B. RabbitMQ deployed using an unmanaged instance group
+C. Hadoop/Spark deployed using Cloud Dataproc Regional in High Availability mode
+D. Jenkins, monitoring, bastion hosts, security scanners services deployed on custom machine types
+```
+
+### Feedback
+* Correct Answer: C
+
+### References
+* https://cloud.google.com/dataproc/docs/concepts/configuring-clusters/high-availability
+
+
+***
+
+## Q15
+```
+For this question, refer to the Dress4Win case study. 
+To be legally compliant during an audit, Dress4Win must be able to give insights in all administrative actions
+ that modify the configuration or metadata of resources on Google Cloud.
+What should you do?
+
+A. Use Stackdriver Trace to create a trace list analysis.
+B. Use Stackdriver Monitoring to create a dashboard on the project's activity.
+C. Enable Cloud Identity-Aware Proxy in all projects, and add the group of Administrators as a member.
+D. Use the Activity page in the GCP Console and Stackdriver Logging to provide the required insight.
+```
+
+### Feedback
 * Correct Answer: D
 
 ### References
-* 
+* https://cloud.google.com/logging/docs/audit/
+* Admin Activity audit logs contain log entries for API calls or other administrative actions that modify the configuration or metadata of resources. For example, these logs record when users create VM instances or change Identity and Access Management permissions.
+
+To view these logs, you must have the IAM role Logging/Logs Viewer or Project/Viewer.
 
 ***
 
-## Q
+## Q16
 ```
+For this question, refer to the Dress4Win case study. 
+You are responsible for the security of data stored in Cloud Storage for your company, Dress4Win. 
+You have already created a set of Google Groups and assigned the appropriate users to those groups. 
+You should use Google best practices and implement the simplest design to meet the requirements.
+Considering Dress4Win's business and technical requirements, what should you do?
 
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
+A. Assign custom IAM roles to the Google Groups you created in order to enforce security requirements. Encrypt data with a customer-supplied encryption key when storing files in Cloud Storage.
+B. Assign custom IAM roles to the Google Groups you created in order to enforce security requirements. Enable default storage encryption before storing files in Cloud Storage.
+C. Assign predefined IAM roles to the Google Groups you created in order to enforce security requirements. Utilize Google's default encryption at rest when storing files in Cloud Storage.
+D. Assign predefined IAM roles to the Google Groups you created in order to enforce security requirements. Ensure that the default Cloud KMS key is set before storing files in Cloud Storage.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: C
+* Compare: A
 
 ### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
+* https://cloud.google.com/iam/docs/using-iam-securely
 
 ***
 
