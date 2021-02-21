@@ -905,8 +905,8 @@ D. Use a distributed file system to store customers' images. As storage needs in
 ```
 Dress4Win has end-to-end tests covering 100% of their endpoints.
 They want to ensure that the move to the cloud does not introduce any new bugs.
-
 Which additional testing methods should the developers employ to prevent an outage?
+
 A. They should enable Google Stackdriver Debugger on the application code to show errors in the code.
 B. They should add additional unit tests and production scale load tests on their cloud staging environment.
 C. They should run the end-to-end tests in the cloud staging environment to determine if the code is working as intended.
@@ -914,59 +914,90 @@ D. They should add canary tests so developers can measure how much of an impact 
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: C
+* Compare : B
 
 ### References
 * 
 
 ***
 
-## Q
+## Q10
 ```
+You want to ensure Dress4Win's sales and tax records remain available for infrequent viewing by auditors for at least 10 years.
+Cost optimization is your top priority. 
+Which cloud services should you choose? 
 
+A. Google Cloud Storage Coldline to store the data, and gsutil to access the data.
+B. Google Cloud Storage Nearline to store the data, and gsutil to access the data.
+C. Google Bigtabte with US or EU as location to store the data, and gcloud to access the data.
+D. BigQuery to store the data, and a web server cluster in a managed instance group to access the data. Google Cloud SQL mirrored across two distinct regions to store the data, and a Redis cluster in a managed instance group to access the data.
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: A
+
+### References
+* https://cloud.google.com/storage/docs/storage-classes
+
+***
+
+## Q11
+```
+The current Dress4win system architecture has high latency to some customers because it is located in one data center.
+As of a future evaluation and optimizing for performance in the cloud,
+ Dress4win wants to distribute its system architecture to multiple locations with Google cloud platform.
+Which approach should they use?
+
+A. Use regional managed instance groups and a global load balancer to increase performance because the regional managed instance group can grow instances in each region separately based on traffic.
+B. Use a global load balancer with a set of virtual machines that forward the requests to a closer group of virtual machines managed by your operations team.
+C. Use regional managed instance groups and a global load balancer to increase reliability by providing automatic failover between zones in different regions.
+D. Use a global load balancer with a set of virtual machines that forward the requests to a closer group of virtual machines as part of a separate managed instance groups.
+```
+
+### Feedback
+* Correct Answer: A
+
+### References
+* https://cloud.google.com/compute/docs/instance-groups/distributing-instances-with-regional-instance-groups
+
+***
+
+## Q12
+```
+For this question, refer to the Dress4Win case study. 
+Dress4Win is expected to grow to 10 times its size in 1 year with a corresponding growth in data and traffic
+ that mirrors the existing patterns of usage. 
+The CIO has set the target of migrating production infrastructure to the cloud within the next 6 months. 
+How will you configure the solution to scale for this growth without making major application changes and still maximize the ROI?
+
+A. Migrate the web application layer to App Engine, and MySQL to Cloud Datastore, and NAS to Cloud Storage. Deploy RabbitMQ, and deploy Hadoop servers using Deployment Manager.
+B. Migrate RabbitMQ to Cloud Pub/Sub, Hadoop to BigQuery, and NAS to Compute Engine with Persistent Disk storage. Deploy Tomcat, and deploy Nginx using Deployment Manager.
+C. Implement managed instance groups for Tomcat and Nginx. Migrate MySQL to Cloud SQL, RabbitMQ to Cloud Pub/Sub, Hadoop to Cloud Dataproc, and NAS to Compute Engine with Persistent Disk storage.
+D. Implement managed instance groups for the Tomcat and Nginx. Migrate MySQL to Cloud SQL, RabbitMQ to Cloud Pub/Sub, Hadoop to Cloud Dataproc, and NAS to Cloud Storage.
+```
+
+### Feedback
+* Correct Answer: D
 
 ### References
 * 
 
 ***
 
-## Q
+## Q13
 ```
+For this question, refer to the Dress4Win case study. 
+Considering the given business requirements, how would you automate the deployment of web and transactional data layers?
 
-```
-
-### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
+A. Deploy Nginx and Tomcat using Cloud Deployment Manager to Compute Engine. Deploy a Cloud SQL server to replace MySQL. Deploy Jenkins using Cloud Deployment Manager.
+B. Deploy Nginx and Tomcat using Cloud Launcher. Deploy a MySQL server using Cloud Launcher. Deploy Jenkins to Compute Engine using Cloud Deployment Manager scripts.
+C. Migrate Nginx and Tomcat to App Engine. Deploy a Cloud Datastore server to replace the MySQL server in a high-availability configuration. Deploy Jenkins to Compute Engine using Cloud Launcher.
+D. Migrate Nginx and Tomcat to App Engine. Deploy a MySQL server using Cloud Launcher. Deploy Jenkins to Compute Engine using Cloud Launcher.
 ```
 
 ### Feedback
-* Correct Answer: 
-
-### References
-* 
-
-***
-
-## Q
-```
-
-```
-
-### Feedback
-* Correct Answer: 
+* Correct Answer: D
 
 ### References
 * 
