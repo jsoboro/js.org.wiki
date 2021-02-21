@@ -1,7 +1,7 @@
 # Topic 9
 
 ## Links
-* https://www.examtopics.com/exams/google/professional-cloud-architect/view/42/
+* https://www.examtopics.com/exams/google/professional-cloud-architect/view/46/
 
 ***
 
