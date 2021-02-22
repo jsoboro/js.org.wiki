@@ -436,10 +436,10 @@ D. Escalate the decision to the business manager responsible for the SLA
 ```
 
 ### Feedback
-* Correct Answer: A
+* Correct Answer: C
 
 ### References
-* 
+* The data corruption is your primary concern, as your Recovery Point Objective allows only 10 minutes of data loss and you may already have lost 5. (The data corruption means that you may well need to roll back the data to before that started happening.) It might seem crazy, but you should as quickly as possible stop the system so that you do not lose any more data. It would almost certainly take more time than you have left in your RPO to properly investigate and address the issue, but you should then do that _next_, during the disaster response clock set by your Recovery Time Objective. Escalating the issue to a business manager doesn't make any sense. And neither does it make sense to knee-jerk revert the system to an earlier state unless you have some good indication that doing so will address the issue. Plus, we'd better assume that "revert the system" refers only to the deployment and not the data, because rolling the data back that far would definitely violate the RPO.
 
 ***
 
@@ -482,10 +482,10 @@ D. The DynamoDB table is scanned by an EC2 instance and written to an S3 bucket.
 ```
 
 ### Feedback
-* Correct Answer: B
+* Correct Answer: D
 
 ### References
-* 
+* The same data processing will have to happen for both the initial (batch) data load and the incremental (streamed) data changes that follow it.  So if the solution built to handle the initial batch doesn't also work for the stream that follows it, then the processing code would have to be written twice.  A Professional Cloud Architect should recognize this project-level issue and not over-focus on the (batch) portion called out in this particular question. This is why you don’t want to choose Cloud Dataproc.  Instead, Cloud Dataflow will handle both the initial batch load and also the subsequent streamed data. The fact that someone on your team has previous Hadoop experience is not a good enough reason to choose Cloud Dataproc; that’s a red herring.  The DynamoDB streams option would be great for the db synchronization that follows, but it can’t handle the initial data load because DynamoDB Streams only fire for data changes. The option purporting to connect Cloud Pub/Sub directly to the DynamoDB table won’t work because there is no such functionality
 
 ***
 
@@ -558,7 +558,7 @@ F. You will have to pay your client(s).
 ```
 
 ### Feedback
-* Correct Answer: D
+* Correct Answer: B
 
 ### References
 * 
@@ -788,7 +788,7 @@ E. Cron server running on an n1-standard-2 instance
 * Correct Answer: B
 
 ### References
-* 
+* Black Friday is a yearly event that results in huge sales volumes for US retailers.  Customers frequently overwhelm systems that were not built to handle so much load. Jenkins is used for CI/CD systems, and development activity does not scale on Black Friday.  (Actually, it’s generally a bad idea to be adding risk so close to such an event, so development will often impose a freeze before Black Friday.) Cron servers are also not generally impacted by customer load levels, as they are often overpowered for the mostly-constant housekeeping tasks they do.  (This could still be an opportunity to offload this to Cloud Tasks, though.) Nginx would be used to handle the incoming connections from users, so this would definitely see the increased load, but the GKE cluster is likely set up to scale to handle it. The application servers would also see increased load, but they would likely also be scaling out (horizontally) to handle the load--but since each server would have its own persistent disk attached, the load on each persistent disk is likely to remain normal.  Cloud SQL is a managed service that can definitely offload a lot of work from system builders/maintainers to Google, but Cloud SQL instances do not scale horizontally nor automatically. 
 
 ***
 
@@ -861,7 +861,7 @@ F. Lift and shift one server at a time
 ```
 
 ### Feedback
-* Correct Answer: E
+* Correct Answer: D
 
 ### References
 * 
@@ -1012,7 +1012,7 @@ E. Source and destination
 ```
 
 ### Feedback
-* Correct Answer: D
+* Correct Answer: B
 
 ### References
 * 
@@ -1113,10 +1113,10 @@ E. Run the code in your cardinal environment
 ```
 
 ### Feedback
-* Correct Answer: AB
+* Correct Answer: BE
 
 ### References
-* 
+* Testing your understanding of development and operations in DevOps. In particular, you need to know that a canary deploy is a real thing and it can be very useful to identify problems with a new change you're making before it is fully rolled out to and therefore impacts everyone. You should also understand that "obfuscating" code is a real part of a release process that seeks to protect an organization's source code from theft (by making it unreadable by humans) and usually happens in combination with "minification" (which improves the speed of downloading and interpreting/running the code). On the other hand, "raven-testing" isn't a thing, and neither is a "cardinal environment". Those bird references are just homages to canary deployments.
 
 ***
 
@@ -1212,7 +1212,7 @@ E. Extreme programming
 ```
 
 ### Feedback
-* Correct Answer: CD
+* Correct Answer: CE
 
 ### References
 * 
