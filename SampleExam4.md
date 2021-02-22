@@ -630,7 +630,7 @@ D. Cloud Dataflow
 ```
 
 ### Feedback
-* Correct Answer: B
+* Correct Answer: C
 
 ### References
 * 
@@ -683,7 +683,7 @@ D. GKE cluster
 ```
 
 ### Feedback
-* Correct Answer: C
+* Correct Answer: B
 
 ### References
 * 
@@ -809,10 +809,10 @@ E. Custom Images, Cloud Storage
 ```
 
 ### Feedback
-* Correct Answer: E
+* Correct Answer: A
 
 ### References
-* 
+* Cloud Storage and Container Registry are not places where you can store runnable GCE images, so those options are wrong.  Rather, GCE images are managed within Compute Engine, itself. The only option left is to have Dress4Win start out with custom GCE images--which might well be the case if they have specially-built images.  The second half of the correct answer proposes that they will later use public VM images instead of private ones. This doesn’t mean that they would make their custom images public, but rather implies that they would migrate from using custom-configured machines to standardly-available ones that configure themselves when they launch.  There are pros and cons (especially in scaling speed), but using standard OS images would represent rather less customization that Dress4Win would have to manage.
 
 ***
 
@@ -939,10 +939,10 @@ F. Global HTTPS Load Balancer
 ```
 
 ### Feedback
-* Correct Answer: F
+* Correct Answer: D
 
 ### References
-* 
+* Because of Mountkirk’s requirements for a “global footprint” to “reduce latency”, we should go with a global option.  (And besides, Pub/Sub doesn’t come in a “regional” variant.) And because of their requirement that “As the system scales, ensure that data is not lost due to processing backlogs”, we would choose Pub/Sub--which buffers data when there is a processing backlog--over plain load balancing.  And since there’s no need to add the complexity of separating Pub/Sub usage into regions, we prefer the option to use one global topic.
 
 ***
 
@@ -962,7 +962,7 @@ E. Delete the GCE managed instance groups and recreate them after the break.
 ```
 
 ### Feedback
-* Correct Answer: B
+* Correct Answer: A
 
 ### References
 * 
@@ -1136,7 +1136,7 @@ E. Cloud Pub/Sub, Cloud Dataflow, BigQuery
 ```
 
 ### Feedback
-* Correct Answer: B
+* Correct Answer: C
 
 ### References
 * 
@@ -1240,7 +1240,7 @@ G. Use global BigTable storage.
 ```
 
 ### Feedback
-* Correct Answer: B
+* Correct Answer: C
 
 ### References
 * 
