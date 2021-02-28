@@ -1038,7 +1038,8 @@ F. Cloud Deployment Manager only supports automation of Google Cloud resources
 ## Q44
 ```
 A development manager is building a new application. 
-He asks you to review his requirements and identify what cloud technologies he can use to meet them. The application must:
+He asks you to review his requirements and identify what cloud technologies he can use to meet them. 
+The application must:
 1. Be based on open-source technology for cloud portability
 2. Dynamically scale compute capacity based on demand
 3. Support continuous software delivery
