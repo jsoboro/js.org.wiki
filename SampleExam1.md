@@ -20,7 +20,7 @@ D. Google App Engine with Google StackDriver for logging
 ```
 
 ### Feedback
-
+* Correct Answer: B
 * Google Compute Engine enables users to launch virtual machines (VMs) on demand. 
   * VMs can be launched from the standard images or custom images created by users.
   * Managed instance groups offer autoscaling capabilities that allow you to automatically add or remove instances from a managed instance group based on increases or decreases in load. 
@@ -40,7 +40,9 @@ Google App Engine (often referred to as GAE or simply App Engine) is a web frame
 
 ## Q2
 ```
-A lead software engineer tells you that his new application design uses websockets and HTTP sessions that are not distributed across the web servers. You want to help him ensure his application will run properly on Google Cloud Platform.
+A lead software engineer tells you that his new application design uses websockets and HTTP sessions
+ that are not distributed across the web servers. 
+You want to help him ensure his application will run properly on Google Cloud Platform.
 What should you do?
 
 A. Help the engineer to convert his websocket code to use HTTP streaming
@@ -50,11 +52,13 @@ D. Help the engineer redesign the application to use a distributed user session 
 ```
 
 ### Feedback
-Correct Answer: C
-Google Cloud Platform (GCP) HTTP(S) load balancing provides global load balancing for HTTP(S) requests destined for your instances.
+* Correct Answer: C
+* Google Cloud Platform (GCP) HTTP(S) load balancing provides global load balancing for HTTP(S) requests destined for your instances.
 The HTTP(S) load balancer has native support for the WebSocket protocol.
-Incorrect Answers:
+* Incorrect Answers:
+```
 A: HTTP server push, also known as HTTP streaming, is a client-server communication pattern that sends information from an HTTP server to a client asynchronously, without a client request. A server push architecture is especially effective for highly interactive web or mobile applications, where one or more clients need to receive continuous information from the server.
+```
 
 ### References
 * https://cloud.google.com/compute/docs/load-balancing/http/
@@ -73,6 +77,11 @@ B. Batch every 10,000 events with a single manifest file for metadata > Compress
 C. Compress individual files > Name files with serverName and EventSequence > Save files to one bucket > Set custom metadata headers for each object after saving
 D. Append metadata to file body > Compress individual files > Name files with a random prefix pattern > Save files to one bucket
 ```
+
+### Feedback
+* Correct Answer: D
+* Compare: B
+* Avoid using sequential filenames such as timestamp-based filenames if you are uploading many files in parallel. Files with sequential names are stored consecutively, so they are likely to hit the same backend server. When this happens, throughput is constrained. In order to achieve optimal throughput, add the hash of the sequence number as part of the filename to make it non-sequential. For more information, see Request Rate and Access Distribution Guidelines. Even though Performance is not mentioned -- unlikely the best solution contradicts best practices. So I'd bet on D
 
 ### References
 * https://cloud.google.com/storage/docs/request-rate
@@ -115,18 +124,20 @@ You will deploy the copy as a new instance in a different project in the US-East
 What steps must you take?
 
 A. Use the Linux dd and netcat commands to copy and stream the root disk contents to a new virtual machine instance in the US-East region.
-B. Create a snapshot of the root disk and select the snapshot as the boot disk when you create a new virtual machine instance in the US-East region.
+B. Create a snapshot of the root disk and select the snapshot as the root disk when you create a new virtual machine instance in the US-East region.
 C. Create an image file from the root disk with Linux dd command, create a new virtual machine instance in the US-East region
 D. Create a snapshot of the root disk, create an image file in Google Cloud Storage from the snapshot, and create a new virtual machine instance in the US-East region using the image file of the boot disk.
 ```
 
 ### Feedback
-* Correct one is D. 
+* Correct answer: B
+* Compare: D
 
 ### References
 * https://cloud.google.com/compute/docs/instances/create-start-instance#createsnapshot
 * https://cloud.google.com/compute/docs/disks/create-snapshots
   * 'You can create snapshots from disks even while they are attached to running instances. Snapshots are global resources, so you can use them to restore data to a new disk or instance within the same project. You can also share snapshots across projects.'
+* Answer cannot be B (because even though snapshots can be exposed across different projects, the wording says, select snapshot as the root disk (rather than the boot disk). Answer is D.
 * https://cloud.google.com/compute/docs/machine-images#when-to-use
   * Persistent disk snapshot is *not* for instance cloning and replication, but custom image is expected for this action.
 * https://cloud.google.com/compute/docs/images/managing-access-custom-images
