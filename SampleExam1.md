@@ -1079,11 +1079,17 @@ D. Create a shutdown script, registered as a xinetd service in Linux, and use th
 ```
 
 ### Feedback
-* Correct Answer: C
+* Correct Answer: D
+* Compare: C
 
 ### References
 * A startup script, or a shutdown script, is specified through the metadata server, using startup script metadata keys.
   * https://cloud.google.com/compute/docs/startupscript
+* Apply a shutdown script to running instances
+  * To add a shutdown script to a running instance, follow the instructions in the Applying a startup script to running instances documentation but replace the metadata keys with one of the following keys:
+  * shutdown-script: Supply the shutdown script contents directly with this key. Using the gcloud command-line tool, you can provide the path to a shutdown script file, using the --metadata-from-file flag and the shutdown-script metadata key.
+  * shutdown-script-url: Supply a Cloud Storage URL to the shutdown script file with this key.
+* https://cloud.google.com/compute/docs/shutdownscript
 
 ***
 
