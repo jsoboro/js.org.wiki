@@ -745,6 +745,8 @@ E. Modify all of their batch jobs to use bulk inserts into the database
 ### Feedback
 * Correct Answer: C
 
+### Reference
+* https://cloud.google.com/compute/docs/disks/performance#performance_by_disk_size
 
 ***
 
