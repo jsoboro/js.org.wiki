@@ -800,7 +800,8 @@ D. Capture existing users input, and replay captured user load until resource ut
 
 ## Q35
 ```
-One of the developers on your team deployed their application in Google Container Engine with the Dockerfile below. They report that their application deployments are taking too long.
+One of the developers on your team deployed their application in Google Container Engine with the Dockerfile below. 
+They report that their application deployments are taking too long.
 ```
 ![0007300001](https://user-images.githubusercontent.com/5706596/103262994-ec900080-49e9-11eb-9172-ff1bf30326f5.png)
 ```
