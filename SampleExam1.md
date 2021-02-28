@@ -810,7 +810,8 @@ D. Capture existing users input, and replay captured user load until resource ut
 ```
 
 ### Feedback
-* Correct Answer: B
+* Correct Answer: D
+* Compare: B
 
 ### References
 * https://cloud.google.com/solutions/scalable-and-resilient-apps#test_your_resilience
