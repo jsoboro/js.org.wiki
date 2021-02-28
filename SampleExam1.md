@@ -130,8 +130,8 @@ D. Create a snapshot of the root disk, create an image file in Google Cloud Stor
 ```
 
 ### Feedback
-* Correct answer: B
-* Compare: D
+* Correct answer: D
+* Compare: B
 
 ### References
 * https://cloud.google.com/compute/docs/instances/create-start-instance#createsnapshot
