@@ -1055,12 +1055,14 @@ D. Google Kubernetes Engine, Jenkins, and Cloud Load Balancing
 ```
 
 ### Feedback
-* Correct Answer: D
-* Compare: A
+* Correct Answer: A
+* Compare: D
 
 ### References
 * https://cloud.google.com/solutions/jenkins-on-kubernetes-engine
 * https://cloud.google.com/kubernetes-engine/docs/tutorials/http-balancer
+* You can use GKE ingress object to create a HTTP(s) (Layer 7) or NetworkLoadBalancer (TCP layer 4). It is mentioned in the link below that you can use nginx-ingress object for your API(s) hosted in GKE for spreading incoming traffic to Nodes and can specify url based routing .
+  * https://cloud.google.com/kubernetes-engine/docs/concepts/network-overview#ext-lb
 
 ***
 
