@@ -1495,6 +1495,10 @@ D. Create an HTTP request to the built-in python module to send the index config
 
 ### References
 * https://cloud.google.com/appengine/docs/standard/python/config/indexconfig#updating_indexes
+* https://cloud.google.com/datastore/docs/tools/indexconfig
+```
+gcloud datastore indexes create index.yaml
+```
 
 ***
 
