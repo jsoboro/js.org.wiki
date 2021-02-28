@@ -4,6 +4,7 @@
 ## Links
 * https://www.examtopics.com/exams/google/professional-cloud-architect/view/
   * https://www.examtopics.com/discussions/google/view/7212-exam-professional-cloud-architect-topic-1-question-55/
+* https://www.siheom.kr/professional-cloud-architect-siheom.html
 
 
 ## Q1
