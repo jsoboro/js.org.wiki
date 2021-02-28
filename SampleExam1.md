@@ -158,9 +158,9 @@ D. Mount additional persistent disk volumes onto each virtual machine (VM) insta
 ```
 
 ### Feedback
-* Correct Answer: C
-* Compare Answer: B
+* Correct Answer: B
   * "When taking regular database backups, be careful not to consume too many persistent disk IOPS. Use the local SSD to stage your backups and then push them to a Cloud Storage bucket."
+* Compare Answer: C
 
 ### References
 * https://github.com/mvarrieur/MySQL-backup-to-Google-Cloud-Storage 
@@ -173,7 +173,8 @@ D. Mount additional persistent disk volumes onto each virtual machine (VM) insta
 
 ## Q7
 ```
-You are helping the QA team to roll out a new load-testing tool to test the scalability of your primary cloud services that run on Google Compute Engine with Cloud Bigtable.
+You are helping the QA team to roll out a new load-testing tool
+ to test the scalability of your primary cloud services that run on Google Compute Engine with Cloud Bigtable.
 Which three requirements should they include? Choose 3 answers.
 
 A. Ensure that the load tests validate the performance of Cloud Bigtable
@@ -185,9 +186,9 @@ F. Instrument the load-testing tool and the target services with detailed loggin
 ```
 
 ### Feedback
-* Correct: B, E, F
+* Correct: A, B, F
+* Compare: B, E, F
   * B is Google's recommended practice to create separate projects for each environment, so create load testing project. E - replay load to simulate the real workload scenario. F - measure Service Level Objectives and take proactive actions.
-* Compare: A, B, F
 
 ### References
 * https://solutioncenter.apexsql.com/load-testing-recording-production-transactions-and-replaying-on-a-test-server/
@@ -560,8 +561,8 @@ D. Install the bq component for gcloud with the command gcloud components instal
 ```
 
 ### Feedback
-* Correct: A
-* Compare: C
+* Correct: C
+* Compare: A
 
 ### References
 * https://cloud.google.com/compute/docs/access/service-accounts 
