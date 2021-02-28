@@ -747,6 +747,13 @@ E. Modify all of their batch jobs to use bulk inserts into the database
 
 ### Reference
 * https://cloud.google.com/compute/docs/disks/performance#performance_by_disk_size
+```
+A is not reasonable because we are given no information that memory is an issue.
+B is not reasonable because it requires an architectural change in the database.
+C makes sense because disk throughput is tied to the size of the disk.
+D is not reasonable because exporting metrics by itself accomplishes nothing in terms of performance dains.
+E may be reasonable but it would require code changes.
+```
 
 ***
 
