@@ -1080,8 +1080,8 @@ D. Create a shutdown script, registered as a xinetd service in Linux, and use th
 ```
 
 ### Feedback
-* Correct Answer: D
-* Compare: C
+* Correct Answer: C
+* Compare: D
 
 ### References
 * A startup script, or a shutdown script, is specified through the metadata server, using startup script metadata keys.
