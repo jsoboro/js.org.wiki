@@ -1190,7 +1190,6 @@ D. Change the instance group template to the previous one, and delete all instan
 
 ### Feedback
 * Correct Answer: B
-* Compare: D
 
 ### References
 * https://cloud.google.com/compute/docs/instance-groups/rolling-out-updates-to-managed-instance-groups#rolling_back_an_update
