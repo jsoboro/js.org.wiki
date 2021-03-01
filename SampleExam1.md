@@ -2464,6 +2464,7 @@ D. Enable autoscaling on the Compute Engine instance group. Use a Service resour
 
 ### Feedback
 * Correct Answer: A
+* Compare: B
 
 ### References
 * https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-autoscaler
