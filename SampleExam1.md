@@ -2184,9 +2184,10 @@ D. Provision standard VMs to the same region to reduce cost. Disable and then di
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: B
 
 ### References
+* Key word: not time-critical
 * https://cloud.google.com/security/compliance/hipaa/
 * https://cloud.google.com/preemptible-vms
 
