@@ -2119,7 +2119,8 @@ D. Create a script that uses the BigQuery command line tool (bq) to remove recor
 ```
 
 ### Feedback
-* Correct Answer: A
+* Correct Answer: B
+* Compare: A
 
 ### References
 * https://cloud.google.com/bigquery/docs/managing-tables
