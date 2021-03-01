@@ -4,7 +4,7 @@
 ## Links
 * https://www.examtopics.com/exams/google/professional-cloud-architect/view/
   * https://www.examtopics.com/discussions/google/view/7212-exam-professional-cloud-architect-topic-1-question-55/
-* https://www.siheom.kr/professional-cloud-architect-siheom.html
+* https://www.memocard.ch/EN/Lernkarten/LernkartenInfo/Info/gcp-professional-cloud-architect-exam/39447952-37aa-4e93-bb43-a1f8b502493d
 
 
 ## Q1
