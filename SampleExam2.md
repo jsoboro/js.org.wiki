@@ -69,7 +69,7 @@ D. Google Cloud Functions, Google Cloud Pub/Sub, Google Cloud Deployment Manager
 ```
 
 ### Feedback
-* Correct Answer: 
+* Correct Answer: C
 * A: is not correct because Mountkirk Games wants to set up a continuous delivery pipeline, not a data processing pipeline. Cloud Dataflow is a fully managed service for creating data processing pipelines.
 * B: is not correct because a Cloud Load Balancer distributes traffic to Compute Engine instances. App Engine and Cloud Load Balancer are parts of different solutions.
 * C: is correct because:
