@@ -915,7 +915,8 @@ D. Projects and networks
 
 ## Q46
 ```
-Suppose you have a web server that is working properly, but you can't connect to its instance VM over SSH. Which of these troubleshooting methods can you use without disrupting production traffic? (Select 3 answers.)
+Suppose you have a web server that is working properly, but you can't connect to its instance VM over SSH. 
+Which of these troubleshooting methods can you use without disrupting production traffic? (Select 3 answers.)
 
 A. Create a snapshot of the disk and use it to create a new disk; then attach the new disk to a new instance
 B. Use netcat to try to connect to port 22
