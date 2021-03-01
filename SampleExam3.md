@@ -706,10 +706,11 @@ D. You are charged for a static external IP address when it is assigned but unus
 
 ### Feedback
 * Correct Answer: B
+* Compare: A
 
 ### References
-* Only internal and ephemeral one is not charged
 * https://cloud.google.com/compute/pricing#ipaddress
+  * Only internal IP is not charged
 ```
 A. FALSE - When it's attached to ForwardRule, NAT, CloudAPP VNET, the cost is 0
 B. FALSE - Ephemeral addresses are chargeable when they are attached to Standard/Preemptible VMs
