@@ -1801,6 +1801,18 @@ D. Use the identifiers to create a query filter and run multiple query operation
   * Use batch operations for your reads, writes, and deletes instead of single operations. Batch operations are more efficient because they perform multiple operations with the same overhead as a single operation.
   * Firestore in Datastore mode supports batch versions of the operations which allow it to operate on multiple objects in a single Datastore mode call.
 Such batch calls are faster than making separate calls for each individual entity because they incur the overhead for only one service call. If multiple entity groups are involved, the work for all the groups is performed in parallel on the server side.
+* https://cloud.google.com/datastore/docs/concepts/entities#datastore-datastore-named-key-python
+  * Each entity in a Datastore mode database has a key that uniquely identifies it. The key consists of the following components:
+```
+• The namespace of the entity, which allows for multitenancy
+• The kind of the entity, which categorizes it for the purpose of queries
+• An identifier for the individual entity, which can be either
+• a key name string
+• an integer numeric ID
+• An optional ancestor path locating the entity within the database hierarchy
+An application can fetch an individual entity from the database using the entity's key,
+ or it can retrieve one or more entities by issuing a query based on the entities' keys or property values.
+```
 
 ***
 
