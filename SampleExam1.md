@@ -1700,8 +1700,8 @@ D. Set up SQL Server Always On Availability Groups using Windows Failover Cluste
 ```
 
 ### Feedback
-* Correct Answer: C
-* Compare: D
+* Correct Answer: D
+* Compare: C
 
 ### References
 * https://cloud.google.com/solutions/sql-server-always-on-compute-engine
