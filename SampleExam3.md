@@ -1286,9 +1286,17 @@ D. Google Cloud Storage
 
 ***
 
-## Q
+## Q63
 ```
+Create an App Engine web application where users can upload images for the next 24 hours. 
+Authenticate users via Cloud Identity. (Choose 3)
 
+A. Ensure that the load tests validate the performance of Cloud Bigtable
+B. Create a separate Google Cloud project to use for the load-testing environment
+C. Schedule the load-testing tool to regularly run against the production environment
+D. Ensure all third-party systems your services use are capable of handling high load. 
+E. Instrument the production services to record every transaction for replay by the load-testing tool
+F. Instrument the load-testing tool and the target services with detailed logging and metrics collection
 ```
 
 ### Feedback
