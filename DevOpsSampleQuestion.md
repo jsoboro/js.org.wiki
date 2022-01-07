@@ -38,14 +38,43 @@ D. Assign the Availability SLI engineering project to the Software Engineering t
 
 ## Official#3. 
 ```
+Your application runs in Google Kubernetes Engine (GKE). 
+You want to use Spinnaker with the Kubernetes Provider to perform blue/green deployments
+ and control which version of the application receives traffic. What should you do?
+
+A. Use a Kubernetes Replica Set and use Spinnaker to create a new service for each new version of the application to be deployed.
+B. Use a Kubernetes Replica Set and use Spinnaker to update the Replica Set for each new version of the application to be deployed.
+C. Use a Kubernetes Deployment and use Spinnaker to update the deployment for each new version of the application to be deployed.
+D. Use a Kubernetes Deployment and use Spinnaker to create a new deployment object for each new version of the application to be deployed.
 ```
 
 ## Official#4. 
 ```
+You are deploying an application to a Kubernetes cluster
+ that requires a username and password to connect to another service. 
+When you deploy the application,
+ you want to ensure that the credentials are used securely in multiple environments with minimal code changes. 
+What should you do?
+
+A. Bundle the credentials with the code inside the container and secure the container registry.
+B. Store the credentials as a Kubernetes Secret and let the application access it via environment variables at runtime.
+C. Leverage a CI/CD pipeline to update the variables at build time and inject them into a templated Kubernetes application manifest.
+D. Store the credentials as a Kubernetes ConfigMap and let the application access it via environment variables at runtime.
 ```
 
 ## Official#5. 
 ```
+Several teams in your company want to use Cloud Build to deploy to their own Google Kubernetes Engine (GKE) clusters. 
+The clusters are in projects that are dedicated to each team. 
+The teams only have access to their own projects. 
+One team should not have access to the cluster of another team. 
+You are in charge of designing the Cloud Build setup, and want to follow Google-recommended practices. 
+What should you do?
+
+A. Limit each team member’s access so that they only have access to their team’s clusters. Ask each team member to install the gcloud CLI and to authenticate themselves by running “gcloud init”. Ask each team member to execute Cloud Build builds by using “gcloud builds submit”.
+B. Create a single project for Cloud Build that all the teams will use. List the service accounts in this project and identify the one used by Cloud Build. Grant the Kubernetes Engine Developer IAM role to that service account in each team’s project.
+C. In each team’s project, list the service accounts and identify the one used by Cloud Build for each project. In each project, grant the Kubernetes Engine Developer IAM role to the service account used by Cloud Build. Ask each team to execute Cloud Build builds in their own project.
+D. In each team’s project, create a service account, download a JSON key for that service account, and grant the Kubernetes Engine Developer IAM role to that service account in that project. Create a single project for Cloud Build that all the teams will use. In that project, encrypt all the service account keys by using Cloud KMS. Grant the Cloud KMS CryptoKey Decrypter IAM role to Cloud Build’s service account. Ask each team to include in their “cloudbuild.yaml” files a step that decrypts the key of their service account, and use that key to connect to their cluster.
 ```
 
 ## Official#6. 
