@@ -25,12 +25,13 @@ You want to:
  (2) improve organizational efficiency,
  and (3) follow the Site Reliability Engineering recommended practices. 
 What should you do?
-```
-
 A. Identify repetitive tasks that contribute to toil and onboard additional team members for support.
 B. Identify repetitive tasks that contribute to toil and automate them.
-C. Change the SLO of your Latency SLI to accommodate toil being done less often. Use this capacity to work on the Availability SLI engineering project.
+C. Change the SLO of your Latency SLI to accommodate toil being done less often.
+   Use this capacity to work on the Availability SLI engineering project.
 D. Assign the Availability SLI engineering project to the Software Engineering team.
+```
+
 
 ### Feedback
 
