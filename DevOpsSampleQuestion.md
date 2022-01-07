@@ -79,5 +79,42 @@ D. In each team’s project, create a service account, download a JSON key for t
 
 ## Official#6. 
 ```
+You have an application deployed on Google Kubernetes Engine (GKE). 
+The application logs are captured by Cloud Logging. 
+You need to remove sensitive data before it reaches the Cloud Logging API. 
+What should you do?
+
+A. Write the log information to the container file system. Execute a second process inside the container that will filter the sensitive information before writing to Standard Output.
+B. Customize the GKE clusters’ Fluentd configuration with a filter rule. Update the Fluentd Config Map and Daemon Set in the GKE cluster.
+C. Configure a filter in the Cloud Logging UI to exclude the logs with sensitive data.
+D. Configure BigQuery as a sink for the logs from Cloud Logging, and then create a Data Loss Prevention job.
 ```
 
+## Official#7. 
+```
+You have a Compute Engine instance that uses the default Debian image. 
+The application hosted on this instance recently suffered a series of crashes
+ that you weren’t able to debug in real time:
+ the application process died suddenly every time. 
+The application usually consumes 50% of the instance’s memory,
+ and normally never more than 70%,
+ but you suspect that a memory leak was responsible for the crashes. 
+You want to validate this hypothesis. What should you do?
+
+A. Go to Metrics Explorer and look for the “compute.googleapis.com/guest/system/problem_count” metric for that instance. Examine its value for when the application crashed in the past.
+B. In Cloud Monitoring, create an uptime check for your application. Create an alert policy for that uptime check to be notified when your application crashes. When you receive an alert, use your usual debugging tools to investigate the behavior of the application in real time.
+C. Install the Cloud Monitoring agent on the instance. Go to Metrics Explorer and look for the “agent.googleapis.com/memory/percent_used” metric for that instance. Examine its value for when the application crashed in the past.
+D. Install the Cloud Monitoring agent on the instance. Create an alert policy on the “agent.googleapis.com/memory/percent_used” metric for that instance to be alerted when the memory used is higher than 75%. When you receive an alert, use your usual debugging tools to investigate the behavior of the application in real time.
+```
+
+## Official#6. 
+```
+```
+
+## Official#6. 
+```
+```
+
+## Official#6. 
+```
+```
