@@ -15,7 +15,16 @@ A.
 
 ## Official#2. 
 ```
-Your Site Reliability Engineering team does toil work to archive unused data in tables within your application’s relational database. This toil is required to ensure that your application has a low Latency Service Level Indicator (SLI) to meet your Service Level Objective (SLO). Toil is preventing your team from focusing on a high-priority engineering project that will improve the Availability SLI of your application. You want to: (1) reduce repetitive tasks to avoid burnout, (2) improve organizational efficiency, and (3) follow the Site Reliability Engineering recommended practices. What should you do?
+Your Site Reliability Engineering team does toil work
+ to archive unused data in tables within your application’s relational database. 
+This toil is required to ensure that your application
+ has a low Latency Service Level Indicator (SLI) to meet your Service Level Objective (SLO). 
+Toil is preventing your team from focusing on a high-priority engineering project that will improve the Availability SLI of your application. 
+You want to:
+ (1) reduce repetitive tasks to avoid burnout,
+ (2) improve organizational efficiency,
+ and (3) follow the Site Reliability Engineering recommended practices. 
+What should you do?
 ```
 
 A. Identify repetitive tasks that contribute to toil and onboard additional team members for support.
