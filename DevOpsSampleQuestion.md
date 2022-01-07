@@ -24,6 +24,7 @@ You want to:
  (1) reduce repetitive tasks to avoid burnout,
  (2) improve organizational efficiency,
  and (3) follow the Site Reliability Engineering recommended practices. 
+
 What should you do?
 A. Identify repetitive tasks that contribute to toil and onboard additional team members for support.
 B. Identify repetitive tasks that contribute to toil and automate them.
