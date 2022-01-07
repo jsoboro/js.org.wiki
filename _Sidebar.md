@@ -9,7 +9,7 @@
 * [[Storage|Storage]]
 
 </details>
-<details open><summary>GCP</summary>
+<details open><summary>GCP Cloud Architect</summary>
 
 * [[Principles|Principles]]
 * [[Solutions|Solutions]]
