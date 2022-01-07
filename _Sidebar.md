@@ -9,6 +9,10 @@
 * [[Storage|Storage]]
 
 </details>
+<details open><summary>GCP DevOps Engineer</summary>
+* [[Sample Questions|DevOpsSampleQuestion]]
+
+</details>
 <details open><summary>GCP Cloud Architect</summary>
 
 * [[Principles|Principles]]
