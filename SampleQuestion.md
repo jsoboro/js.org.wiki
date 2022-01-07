@@ -1,9 +1,3 @@
-# Cloud DevOps Engineer
-
-
-
-# Cloud Architect
-
 ## Sample Study#1. Mountkirk Games- Q1
 ```
 Mountkirk Games wants to set up a real-time analytics platform for their new game. 
