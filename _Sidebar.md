@@ -10,6 +10,7 @@
 
 </details>
 <details open><summary>GCP DevOps Engineer</summary>
+
 * [[Sample Questions|DevOpsSampleQuestion]]
 
 </details>
