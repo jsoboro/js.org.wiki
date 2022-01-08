@@ -109,6 +109,50 @@ D. Install the Cloud Monitoring agent on the instance. Create an alert policy on
 
 ## Official#6. 
 ```
+You are running a production application on Compute Engine. You want to monitor the key metrics of CPU, Memory, and Disk I/O time. You want to ensure that the metrics are visible by the team and will be explorable if an issue occurs. What should you do? (Choose 2)
+A. Set up logs-based metrics based on your application logs to identify errors.
+B. Export key metrics to a Google Cloud Function and then analyze them for outliers.
+C. Set up alerts in Cloud Monitoring for key metrics breaching defined thresholds.
+D. Create a Dashboard with key metrics and indicators that can be viewed by the team.
+E. Export key metrics to BigQuery and then run hourly queries on the metrics to identify outliers.
+```
+
+
+## Official#6. 
+```
+You support a Python application running in production on Compute Engine. You want to debug some of the application code by inspecting the value of a specific variable. What should you do?
+A. Create a Cloud Debugger logpoint with the variable at a specific line location in your application's source code, and view the value in the Logs Viewer.
+B. Use your local development environment and code editor to set up a breakpoint in the source code, run the application locally, and then inspect the value of the variable.
+C. Modify the source code of the application to log the value of the variable, deploy to the development environment, and then run the application to capture the value in Cloud Logging.
+D. Create a Cloud Debugger snapshot at a specific line location in your application's source code, and view the value of the variable in the Google Cloud Console.
+```
+
+## Official#6. 
+```
+You work with a video rendering application that publishes small tasks as messages to a Cloud Pub/Sub topic. You need to deploy the application that will execute these tasks on multiple virtual machines (VMs). Each task takes less than 1 hour to complete. The rendering is expected to be completed within a month. You need to minimize rendering costs. What should you do?
+A. Deploy the application as a managed instance group.
+B. Deploy the application as a managed instance group. Configure a Committed Use Discount for the amount of CPU and memory required.
+C. Deploy the application as a managed instance group with Preemptible VMs.
+D. Deploy the application as a managed instance group with Preemptible VMs. Configure a Committed Use Discount for the amount of CPU and memory required.
+```
+
+## Official#6. 
+```
+You support a website with a global audience. The website has a frontend web service and a backend database service that runs on different clusters. All clusters are scaled to handle at least ⅓ of the total user traffic. You use 4 different regions in Google Cloud and Cloud Load Balancing to direct traffic to a region closer to the user. You are applying a critical security patch to the backend database. You successfully patch the database in the first 2 regions, but you make a configuration error while patching Region 3. The unsuccessful patching causes 50% of user requests to Region 3 to time out. You want to mitigate the impact of unsuccessful patching on users. What should you do?
+A. Add more capacity to the frontend of Region 3.
+B. Revert the Region 3 backend database and run it without the patch.
+C. Drain the requests to Region 3 and redirect new requests to other regions.
+D. Back up the database in the backend of Region 3 and restart the database.
+```
+
+
+## Official#6. 
+```
+You have a service running on Compute Engine virtual machine instances behind a global load balancer. You need to ensure that when an instance fails, it is recovered. What should you do?
+A. Set up health checks in the load balancer configuration.
+B. Deploy a service to the instances to notify you when they fail.
+C. Use Cloud Logging alerts to trigger a workflow to reboot the instance.
+D. Set up health checks in the managed instance group configuration.
 ```
 
 ## Official#6. 
