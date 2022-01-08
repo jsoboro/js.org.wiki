@@ -12,8 +12,11 @@ Which SLIs should you set for the application?
 
 ### Feedback
 A is not correct because Web Application Quality and Batch Job Coverage SLIs don’t help in meeting the objective.
+
 B is not correct because the latency of the web application, although important to measure, doesn’t help with meeting the objective of the latest data available in the database.
+
 C is the correct answer because these are the minimal set of SLIs to measure in order to meet the objective of using the latest data in a batch job.
+
 D is not correct because Web Application Quality and Batch Job Coverage SLIs don’t help in meeting the objective.
 
 ### Reference
@@ -39,11 +42,13 @@ C. Change the SLO of your Latency SLI to accommodate toil being done less often.
 D. Assign the Availability SLI engineering project to the Software Engineering team.
 ```
 
-
 ### Feedback
 A is incorrect because toil does not diminish on its own. It needs to be eliminated with action.
+
 B is correct because the organizational culture should allow for openly expressing concerns in the benefit of service reliability.
+
 C is incorrect because changing the SLO will not eliminate toil.
+
 D is incorrect because the SRE team will still be overwhelmed with toil that will also block future projects.
 
 ### Reference
@@ -64,9 +69,16 @@ D. Use a Kubernetes Deployment and use Spinnaker to create a new deployment obje
 
 
 ### Feedback
+A is incorrect because Spinnaker needs to update and not create a new service for deployment.
+
+B is correct because Spinnaker can update the replica set in place without conflicting with Kubernetes.
+
+C is incorrect because this would conflict with Kubernetes operations on the deployment.
+
+D is incorrect because Spinnaker does not manage deployment objects in this way.
 
 ### Reference
-- https://sre.google/workbook/table-of-contents/
+- https://spinnaker.io/docs/guides/user/kubernetes-v2/traffic-management/#route-traffic-during-a-deployment-bluegreen
 
 
 ## Official#4. 
@@ -84,9 +96,13 @@ D. Store the credentials as a Kubernetes ConfigMap and let the application acces
 ```
 
 ### Feedback
+A is incorrect because it would produce an insecure artifact, which anyone could run without going through proper RBAC channels.
+B is correct because it enables secrets usage without needing to modify the code per environment, update build pipelines, or store secrets insecurely.
+C is incorrect because it requires modification of deployment code per environment, which will produce an insecure intermediary artifact.
+D is incorrect because it will expose the parameters in an insecure fashion and would require changing deployment code for every environment.
 
 ### Reference
-- https://sre.google/workbook/table-of-contents/
+- https://kubernetes.io/docs/concepts/configuration/secret/
 
 
 ## Official#5. 
@@ -105,9 +121,13 @@ D. In each team’s project, create a service account, download a JSON key for t
 ```
 
 ### Feedback
+A is not correct because, even if you authenticated yourself with the gcloud CLI, Cloud Build runs with its own service account, and not your identity.
+B is not correct because this grants access to all the clusters, for all the teams.
+C is correct because this ensures that each team cannot execute builds that touch another team’s cluster.
+D is not correct because this grants access to all the clusters, for all the teams.
 
 ### Reference
-- https://sre.google/workbook/table-of-contents/
+- https://cloud.google.com/build/docs/securing-builds/configure-access-to-resources
 
 
 ## Official#6. 
@@ -124,9 +144,13 @@ D. Configure BigQuery as a sink for the logs from Cloud Logging, and then create
 ```
 
 ### Feedback
+A is incorrect because you cannot modify the behavior of the logging.
+B is correct because you can configure the Fluentd logging behavior.
+C is incorrect because this does not prevent the data from arriving in Cloud Logging.
+D is incorrect because this does not prevent the data from arriving in Cloud Logging.
 
 ### Reference
-- https://sre.google/workbook/table-of-contents/
+- https://cloud.google.com/architecture/customizing-stackdriver-logs-fluentd
 
 
 ## Official#7. 
@@ -147,9 +171,15 @@ D. Install the Cloud Monitoring agent on the instance. Create an alert policy on
 ```
 
 ### Feedback
+A is not correct because this metric doesn’t help you debug the issue.
+B is not correct because it doesn’t allow you to investigate the issue in real time.
+C is not correct because the agent won’t retroactively send monitoring data.
+D is correct because it allows you to investigate the issue in real time.
 
 ### Reference
-- https://sre.google/workbook/table-of-contents/
+- https://cloud.google.com/monitoring/uptime-checks/
+- https://cloud.google.com/monitoring/api/metrics_agent
+- https://cloud.google.com/monitoring/api/metrics_gcp
 
 
 ## Official#6. 
@@ -163,9 +193,16 @@ E. Export key metrics to BigQuery and then run hourly queries on the metrics to 
 ```
 
 ### Feedback
+A is incorrect because this will not identify all issues; instead, it will identify a specific issue.
+B is incorrect because this will introduce significant overhead.
+C is correct because alerts allow reaction to issues that have not been previously identified.
+D is correct because dashboards are a powerful tool to identify issues early.
+E is incorrect because this will introduce significant delay.
 
 ### Reference
-- https://sre.google/workbook/table-of-contents/
+- https://cloud.google.com/blog/products/management-tools/stackdriver-tips-and-tricks-understanding-metrics-and-building-charts
+- https://cloud.google.com/monitoring/charts/dashboards
+- https://cloud.google.com/monitoring/alerts/
 
 
 
@@ -179,9 +216,14 @@ D. Create a Cloud Debugger snapshot at a specific line location in your applicat
 ```
 
 ### Feedback
+A is not correct because, although it is a good option, it requires the additional step of viewing the logs in Logs Viewer.
+B is not correct because the state of the local application might be very different from the state of the production application.
+C is not correct because it is the option with the most effort and is prone to errors.
+D is correct. This is the recommended approach.
 
 ### Reference
-- https://sre.google/workbook/table-of-contents/
+- https://cloud.google.com/debugger/docs/using/snapshots
+- https://cloud.google.com/debugger/docs/using/logpoints
 
 
 ## Official#6. 
@@ -194,9 +236,14 @@ D. Deploy the application as a managed instance group with Preemptible VMs. Conf
 ```
 
 ### Feedback
+A is incorrect. This is not the cheapest method.
+B is incorrect because CUDs are for a 1-year minimum, so you would be overbilled for 11 months.
+C is correct because Preemptible VMs are the cheapest way of running a VM. Running them in a MIG will start new instances when some are terminated.
+D is incorrect because CUDs are for a 1-year minimum, so you would be overbilled for 11 months.
 
 ### Reference
-- https://sre.google/workbook/table-of-contents/
+- https://cloud.google.com/compute/docs/instance-groups/creating-groups-of-managed-instances#creating_groups_of_preemptible_instances
+- https://cloud.google.com/compute/sole-tenant-gpu-pricing#nodes
 
 
 ## Official#6. 
@@ -209,9 +256,15 @@ D. Back up the database in the backend of Region 3 and restart the database.
 ```
 
 ### Feedback
+A is incorrect because adding more Frontend servers will not fix the backend configuration problem.
+B is incorrect because running a backend without the critical security patch is a big risk.
+C is correct because the remaining 3 regions can handle the total traffic load, which gives you time to fix the configuration error in Region 3 and then apply the patch.
+D is incorrect because backing up the database will not help at this point, and the additional load on the server could make the problem worse.
 
 ### Reference
-- https://sre.google/workbook/table-of-contents/
+- https://cloud.google.com/load-balancing/docs/enabling-connection-draining
+- https://cloud.google.com/compute/docs/tutorials/robustsystems#distribute
+- https://landing.google.com/sre/sre-book/chapters/addressing-cascading-failures/
 
 
 
@@ -225,9 +278,13 @@ D. Set up health checks in the managed instance group configuration.
 ```
 
 ### Feedback
+A is not correct because the load balancer health check will not recover the instance. The load balancer health check will exclude the instance from receiving traffic.
+B is not correct because a service on the instance may not work when the instance fails.
+C is not correct because this is not the platform-idiomatic way of recovering failed instances.
+D is correct because the managed instance group health check will recreate the instance when it fails, and this is the platform-native way to satisfy this use case.
 
 ### Reference
-- https://sre.google/workbook/table-of-contents/
+- https://cloud.google.com/compute/docs/instance-groups/creating-groups-of-managed-instances#monitoring_groups%29
 
 
 ## Official#6. 
