@@ -11,7 +11,13 @@ Which SLIs should you set for the application?
 <img width="458" alt="1" src="https://user-images.githubusercontent.com/5706596/148495913-39c78c7e-716c-4b61-acc4-d00758dde80b.PNG">
 
 ### Feedback
-A. 
+A is not correct because Web Application Quality and Batch Job Coverage SLIs don’t help in meeting the objective.
+B is not correct because the latency of the web application, although important to measure, doesn’t help with meeting the objective of the latest data available in the database.
+C is the correct answer because these are the minimal set of SLIs to measure in order to meet the objective of using the latest data in a batch job.
+D is not correct because Web Application Quality and Batch Job Coverage SLIs don’t help in meeting the objective.
+
+### Reference
+- https://sre.google/workbook/table-of-contents/
 
 ## Official#2. 
 ```
@@ -35,6 +41,14 @@ D. Assign the Availability SLI engineering project to the Software Engineering t
 
 
 ### Feedback
+A is incorrect because toil does not diminish on its own. It needs to be eliminated with action.
+B is correct because the organizational culture should allow for openly expressing concerns in the benefit of service reliability.
+C is incorrect because changing the SLO will not eliminate toil.
+D is incorrect because the SRE team will still be overwhelmed with toil that will also block future projects.
+
+### Reference
+- https://sre.google/sre-book/eliminating-toil/
+
 
 ## Official#3. 
 ```
@@ -47,6 +61,13 @@ B. Use a Kubernetes Replica Set and use Spinnaker to update the Replica Set for 
 C. Use a Kubernetes Deployment and use Spinnaker to update the deployment for each new version of the application to be deployed.
 D. Use a Kubernetes Deployment and use Spinnaker to create a new deployment object for each new version of the application to be deployed.
 ```
+
+
+### Feedback
+
+### Reference
+- https://sre.google/workbook/table-of-contents/
+
 
 ## Official#4. 
 ```
@@ -61,6 +82,12 @@ B. Store the credentials as a Kubernetes Secret and let the application access i
 C. Leverage a CI/CD pipeline to update the variables at build time and inject them into a templated Kubernetes application manifest.
 D. Store the credentials as a Kubernetes ConfigMap and let the application access it via environment variables at runtime.
 ```
+
+### Feedback
+
+### Reference
+- https://sre.google/workbook/table-of-contents/
+
 
 ## Official#5. 
 ```
@@ -77,6 +104,12 @@ C. In each team’s project, list the service accounts and identify the one used
 D. In each team’s project, create a service account, download a JSON key for that service account, and grant the Kubernetes Engine Developer IAM role to that service account in that project. Create a single project for Cloud Build that all the teams will use. In that project, encrypt all the service account keys by using Cloud KMS. Grant the Cloud KMS CryptoKey Decrypter IAM role to Cloud Build’s service account. Ask each team to include in their “cloudbuild.yaml” files a step that decrypts the key of their service account, and use that key to connect to their cluster.
 ```
 
+### Feedback
+
+### Reference
+- https://sre.google/workbook/table-of-contents/
+
+
 ## Official#6. 
 ```
 You have an application deployed on Google Kubernetes Engine (GKE). 
@@ -89,6 +122,12 @@ B. Customize the GKE clusters’ Fluentd configuration with a filter rule. Updat
 C. Configure a filter in the Cloud Logging UI to exclude the logs with sensitive data.
 D. Configure BigQuery as a sink for the logs from Cloud Logging, and then create a Data Loss Prevention job.
 ```
+
+### Feedback
+
+### Reference
+- https://sre.google/workbook/table-of-contents/
+
 
 ## Official#7. 
 ```
@@ -107,6 +146,12 @@ C. Install the Cloud Monitoring agent on the instance. Go to Metrics Explorer an
 D. Install the Cloud Monitoring agent on the instance. Create an alert policy on the “agent.googleapis.com/memory/percent_used” metric for that instance to be alerted when the memory used is higher than 75%. When you receive an alert, use your usual debugging tools to investigate the behavior of the application in real time.
 ```
 
+### Feedback
+
+### Reference
+- https://sre.google/workbook/table-of-contents/
+
+
 ## Official#6. 
 ```
 You are running a production application on Compute Engine. You want to monitor the key metrics of CPU, Memory, and Disk I/O time. You want to ensure that the metrics are visible by the team and will be explorable if an issue occurs. What should you do? (Choose 2)
@@ -116,6 +161,12 @@ C. Set up alerts in Cloud Monitoring for key metrics breaching defined threshold
 D. Create a Dashboard with key metrics and indicators that can be viewed by the team.
 E. Export key metrics to BigQuery and then run hourly queries on the metrics to identify outliers.
 ```
+
+### Feedback
+
+### Reference
+- https://sre.google/workbook/table-of-contents/
+
 
 
 ## Official#6. 
@@ -127,6 +178,12 @@ C. Modify the source code of the application to log the value of the variable, d
 D. Create a Cloud Debugger snapshot at a specific line location in your application's source code, and view the value of the variable in the Google Cloud Console.
 ```
 
+### Feedback
+
+### Reference
+- https://sre.google/workbook/table-of-contents/
+
+
 ## Official#6. 
 ```
 You work with a video rendering application that publishes small tasks as messages to a Cloud Pub/Sub topic. You need to deploy the application that will execute these tasks on multiple virtual machines (VMs). Each task takes less than 1 hour to complete. The rendering is expected to be completed within a month. You need to minimize rendering costs. What should you do?
@@ -135,6 +192,12 @@ B. Deploy the application as a managed instance group. Configure a Committed Use
 C. Deploy the application as a managed instance group with Preemptible VMs.
 D. Deploy the application as a managed instance group with Preemptible VMs. Configure a Committed Use Discount for the amount of CPU and memory required.
 ```
+
+### Feedback
+
+### Reference
+- https://sre.google/workbook/table-of-contents/
+
 
 ## Official#6. 
 ```
@@ -145,6 +208,12 @@ C. Drain the requests to Region 3 and redirect new requests to other regions.
 D. Back up the database in the backend of Region 3 and restart the database.
 ```
 
+### Feedback
+
+### Reference
+- https://sre.google/workbook/table-of-contents/
+
+
 
 ## Official#6. 
 ```
@@ -154,6 +223,12 @@ B. Deploy a service to the instances to notify you when they fail.
 C. Use Cloud Logging alerts to trigger a workflow to reboot the instance.
 D. Set up health checks in the managed instance group configuration.
 ```
+
+### Feedback
+
+### Reference
+- https://sre.google/workbook/table-of-contents/
+
 
 ## Official#6. 
 ```
