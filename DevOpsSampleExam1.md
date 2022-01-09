@@ -25,15 +25,26 @@ The keyword is "make several requests to dependent app". So you need trace for i
 * Cloud Profiler: Continuous CPU and heap profiling to improve performance and reduce costs. 
 
 
-## Q1
+## Q2
 
 ```
+You created a Stackdriver chart for CPU utilization in a dashboard within your workspace project. 
+You want to share the chart with your Site Reliability Engineering (SRE) team only. 
+You want to ensure you follow the principle of least privilege. What should you do?
 
+A. Share the workspace Project ID with the SRE team. Assign the SRE team the Monitoring Viewer IAM role in the workspace project.
+B. Share the workspace Project ID with the SRE team. Assign the SRE team the Dashboard Viewer IAM role in the workspace project.
+C. Click <Share chart by URL> and provide the URL to the SRE team. Assign the SRE team the Monitoring Viewer IAM role in the workspace project.
+D. Click <Share chart by URL> and provide the URL to the SRE team. Assign the SRE team the Dashboard Viewer IAM role in the workspace project.
 ```
 
 ### Feedback
+This question is kind of weird because the role is: roles/monitoring.dashboardViewer "Monitoring Dashboard Configuration Viewer" but monitoring viewer its too much access so I tested in console. Dashboard Viewer Provides read-only access to get and list information about all monitoring data and configurations. 
+With Dashboard Viewer I would´nt be allowed to see the chart URL, while with monitoring works fine
 
 ### Reference
+- https://cloud.google.com/iam/docs/understanding-roles
+
 
 ## Q1
 
