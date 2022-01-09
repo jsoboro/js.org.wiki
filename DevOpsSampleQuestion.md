@@ -182,7 +182,7 @@ D is correct because it allows you to investigate the issue in real time.
 - https://cloud.google.com/monitoring/api/metrics_gcp
 
 
-## Official#6. 
+## Official#8. 
 ```
 You are running a production application on Compute Engine. You want to monitor the key metrics of CPU, Memory, and Disk I/O time. You want to ensure that the metrics are visible by the team and will be explorable if an issue occurs. What should you do? (Choose 2)
 A. Set up logs-based metrics based on your application logs to identify errors.
@@ -206,7 +206,7 @@ E is incorrect because this will introduce significant delay.
 
 
 
-## Official#6. 
+## Official#9. 
 ```
 You support a Python application running in production on Compute Engine. You want to debug some of the application code by inspecting the value of a specific variable. What should you do?
 A. Create a Cloud Debugger logpoint with the variable at a specific line location in your application's source code, and view the value in the Logs Viewer.
@@ -226,7 +226,7 @@ D is correct. This is the recommended approach.
 - https://cloud.google.com/debugger/docs/using/logpoints
 
 
-## Official#6. 
+## Official#10. 
 ```
 You work with a video rendering application that publishes small tasks as messages to a Cloud Pub/Sub topic. You need to deploy the application that will execute these tasks on multiple virtual machines (VMs). Each task takes less than 1 hour to complete. The rendering is expected to be completed within a month. You need to minimize rendering costs. What should you do?
 A. Deploy the application as a managed instance group.
@@ -246,7 +246,7 @@ D is incorrect because CUDs are for a 1-year minimum, so you would be overbilled
 - https://cloud.google.com/compute/sole-tenant-gpu-pricing#nodes
 
 
-## Official#6. 
+## Official#11. 
 ```
 You support a website with a global audience. The website has a frontend web service and a backend database service that runs on different clusters. All clusters are scaled to handle at least ⅓ of the total user traffic. You use 4 different regions in Google Cloud and Cloud Load Balancing to direct traffic to a region closer to the user. You are applying a critical security patch to the backend database. You successfully patch the database in the first 2 regions, but you make a configuration error while patching Region 3. The unsuccessful patching causes 50% of user requests to Region 3 to time out. You want to mitigate the impact of unsuccessful patching on users. What should you do?
 A. Add more capacity to the frontend of Region 3.
@@ -268,7 +268,7 @@ D is incorrect because backing up the database will not help at this point, and 
 
 
 
-## Official#6. 
+## Official#12. 
 ```
 You have a service running on Compute Engine virtual machine instances behind a global load balancer. You need to ensure that when an instance fails, it is recovered. What should you do?
 A. Set up health checks in the load balancer configuration.
