@@ -12,6 +12,7 @@
 <details open><summary>GCP DevOps Engineer</summary>
 
 * [[Sample Questions|DevOpsSampleQuestion]]
+* [[Sample Exams#1|DevOpsSampleExam1]]
 
 </details>
 <details open><summary>GCP Cloud Architect</summary>
