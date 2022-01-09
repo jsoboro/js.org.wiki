@@ -46,10 +46,17 @@ With Dashboard Viewer I would´nt be allowed to see the chart URL, while with mo
 - https://cloud.google.com/iam/docs/understanding-roles
 
 
-## Q1
+## Q3
 
 ```
+Your organization wants to implement Site Reliability Engineering (SRE) culture and principles. 
+Recently, a service that you support had a limited outage. 
+A manager on another team asks you to provide a formal explanation of what happened so they can action remediations. What should you do?
 
+A. Develop a postmortem that includes the root causes, resolution, lessons learned, and a prioritized list of action items. Share it with the manager only.
+B. Develop a postmortem that includes the root causes, resolution, lessons learned, and a prioritized list of action items. Share it on the engineering organization's document portal.
+C. Develop a postmortem that includes the root causes, resolution, lessons learned, the list of people responsible, and a list of action items for each person. Share it with the manager only.
+D. Develop a postmortem that includes the root causes, resolution, lessons learned, the list of people responsible, and a list of action items for each person. Share it on the engineering organization's document portal.
 ```
 
 ### Feedback
