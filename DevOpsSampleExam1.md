@@ -4,7 +4,10 @@
 ## Q1
 
 ```
-You support a Node.js application running on Google Kubernetes Engine (GKE) in production. The application makes several HTTP requests to dependent applications. You want to anticipate which dependent applications might cause performance issues. What should you do?
+You support a Node.js application running on Google Kubernetes Engine (GKE) in production. 
+The application makes several HTTP requests to dependent applications. 
+You want to anticipate which dependent applications might cause performance issues. What should you do?
+
 A. Instrument all applications with Stackdriver Profiler.
 B. Instrument all applications with Stackdriver Trace and review inter-service HTTP requests.
 C. Use Stackdriver Debugger to review the execution of logic within each application to instrument all applications.
@@ -12,8 +15,13 @@ D. Modify the Node.js application to log HTTP request and response times to depe
 ```
 
 ### Feedback
+Answer is B.
+The keyword is "make several requests to dependent app". So you need trace for it.
 
 ### Reference
+* Cloud Trace: Find performance bottlenecks in production. 
+* Cloud Profiler: Continuous CPU and heap profiling to improve performance and reduce costs. 
+
 
 ## Q1
 
