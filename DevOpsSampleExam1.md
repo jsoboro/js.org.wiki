@@ -60,19 +60,37 @@ D. Develop a postmortem that includes the root causes, resolution, lessons learn
 ```
 
 ### Feedback
+B it could be based on this: In order to maintain a healthy postmortem culture within an organization, it’s important to share postmortems as widely as possible. Also based on blameless postmortem culture.
 
 ### Reference
 
-## Q1
+## Q4
 
 ```
+You have a set of applications running on a Google Kubernetes Engine (GKE) cluster, and you are using Stackdriver Kubernetes Engine Monitoring. 
+You are bringing a new containerized application required by your company into production. 
+This application is written by a third party and cannot be modified or reconfigured. 
+The application writes its log information to /var/log/app_messages.log, and you want to send these log entries to Stackdriver Logging. 
+What should you do?
 
+A. Use the default Stackdriver Kubernetes Engine Monitoring agent configuration.
+B. Deploy a Fluentd daemonset to GKE. Then create a customized input and output configuration to tail the log file in the application's pods and write to Stackdriver Logging.
+C. Install Kubernetes on Google Compute Engine (GCE) and redeploy your applications. Then customize the built-in Stackdriver Logging configuration to tail the log file in the application's pods and write to Stackdriver Logging.
+D. Write a script to tail the log file within the pod and write entries to standard output. Run the script as a sidecar container with the application's pod. Configure a shared volume between the containers to allow the script to have read access to /var/log in the application container.
 ```
 
 ### Feedback
+Besides the list of default logs that the Logging agent streams by default, you can customize the Logging agent to send additional logs to Logging or to adjust agent settings by adding input configurations.
+The configuration definitions in these sections apply to the fluent-plugin-google-cloud output plugin only and specify how logs are transformed and ingested into Cloud Logging.
+
+In this solution, you add a logging agent in a sidecar container to your application (in the same pod) and share an emptyDir volume between the two containers, as shown in this YAML example on GitHub. You then configure the application to write its logs to the shared volume and configure the logging agent to read and forward them where needed. (B)
+
+D sounds good, the practice way. But the question is mention about sending log to Cloud Logging but D is just send log to shared disk
 
 ### Reference
-
+- https://cloud.google.com/solutions/customizing-stackdriver-logs-fluentd
+- https://cloud.google.com/logging/docs/agent/logging/configuration#configure
+- https://cloud.google.com/architecture/best-practices-for-operating-containers#log_aggregator_sidecar_pattern
 
 ## Q1
 
