@@ -349,37 +349,74 @@ B, blameless postmortem
 ## Q13
 
 ```
+You are performing a semi-annual capacity planning exercise for your flagship service. 
+You expect a service user growth rate of 10% month-over-month over the next six months. 
+Your service is fully containerized and runs on Google Cloud Platform (GCP),
+ using a Google Kubernetes Engine (GKE) Standard regional cluster on three zones with cluster autoscaler enabled. 
+You currently consume about 30% of your total deployed CPU capacity,
+ and you require resilience against the failure of a zone. 
+You want to ensure that your users experience minimal negative impact as a result of this growth or as a result of zone failure,
+ while avoiding unnecessary costs. How should you prepare to handle the predicted growth?
 
+A. Verify the maximum node pool size, enable a horizontal pod autoscaler, and then perform a load test to verify your expected resource needs.
+B. Because you are deployed on GKE and are using a cluster autoscaler, your GKE cluster will scale automatically, regardless of growth rate.
+C. Because you are at only 30% utilization, you have significant headroom and you won't need to add any additional capacity for this rate of growth.
+D. Proactively add 60% more node capacity to account for six months of 10% growth rate, and then perform a load test to make sure you have enough capacity.
+```
+
+### Feedback
+A: Correct. The Horizontal Pod Autoscaler changes the shape of your Kubernetes workload by automatically increasing or decreasing the number of Pods in response to the workload's CPU or memory consumption
+B: Incorrect. It is not based on the CPU its based on the workload
+C: No, Hope is not an strategy
+D: No, have more resource than needed
+
+### Reference
+- https://cloud.google.com/kubernetes-engine/docs/concepts/horizontalpodautoscaler
+
+## Q14
+
+```
+Your application images are built and pushed to Google Container Registry (GCR). You want to build an automated pipeline that deploys the application when the image is updated while minimizing the development effort. What should you do?
+
+A. Use Cloud Build to trigger a Spinnaker pipeline.
+B. Use Cloud Pub/Sub to trigger a Spinnaker pipeline.
+C. Use a custom builder in Cloud Build to trigger Jenkins pipeline.
+D. Use Cloud Pub/Sub to trigger a custom deployment service running in Google Kubernetes Engine (GKE).
 ```
 
 ### Feedback
 
 ### Reference
 
-## Q1
+## Q15
 
 ```
+Your product is currently deployed in three Google Cloud Platform (GCP) zones with your users divided between the zones. You can fail over from one zone to another, but it causes a 10-minute service disruption for the affected users. You typically experience a database failure once per quarter and can detect it within five minutes. You are cataloging the reliability risks of a new real-time chat feature for your product. You catalog the following information for each risk:
+* Mean Time to Detect (MTTD) in minutes
+* Mean Time to Repair (MTTR) in minutes
+* Mean Time Between Failure (MTBF) in days
+* User Impact Percentage
+The chat feature requires a new database system that takes twice as long to successfully fail over between zones. You want to account for the risk of the new database failing in one zone. What would be the values for the risk of database failover with the new system?
 
+A. MTTD: 5 MTTR: 10 MTBF: 90 Impact: 33%
+B. MTTD: 5 MTTR: 20 MTBF: 90 Impact: 33%
+C. MTTD: 5 MTTR: 10 MTBF: 90 Impact: 50%
+D. MTTD: 5 MTTR: 20 MTBF: 90 Impact: 50%
 ```
 
 ### Feedback
 
 ### Reference
 
-## Q1
+## Q16
 
 ```
+You are managing the production deployment to a set of Google Kubernetes Engine (GKE) clusters. You want to make sure only images which are successfully built by your trusted CI/CD pipeline are deployed to production. What should you do?
 
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
+A. Enable Cloud Security Scanner on the clusters.
+B. Enable Vulnerability Analysis on the Container Registry.
+C. Set up the Kubernetes Engine clusters as private clusters.
+D. Set up the Kubernetes Engine clusters with Binary Authorization.
 ```
 
 ### Feedback
