@@ -444,41 +444,93 @@ Binary Authorization is a deploy time security service provided by Google that e
 ### Reference
 - https://cloud.google.com/binary-authorization/docs/overview
 
-## Q1
+## Q17
 
 ```
+You support an e-commerce application that runs on a large Google Kubernetes Engine (GKE) cluster
+ deployed on-premises and on Google Cloud Platform. 
+The application consists of microservices that run in containers. 
+You want to identify containers that are using the most CPU and memory. What should you do?
 
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
+A. Use Stackdriver Kubernetes Engine Monitoring.
+B. Use Prometheus to collect and aggregate logs per container, and then analyze the results in Grafana.
+C. Use the Stackdriver Monitoring API to create custom metrics, and then organize your containers using groups.
+D. Use Stackdriver Logging to export application logs to BigQuery, aggregate logs per container, and then analyze CPU and memory consumption.
 ```
 
 ### Feedback
+Google highly recommends Google Logging and monitoring when running workloads only on GKE on-prem and GKE. For applications with component running on GKE on-prem and traditional on-premises infrastructure, other monitoring and logging solutions for an end-to-end view of application can be considered
+considering what is stated in the question "GKE cluster deployed on-premises and Google Cloud Platform", should "A" be the answer
+
+
+### Reference
+* https://cloud.google.com/anthos/clusters/docs/on-prem/concepts/logging-and-monitoring
+You have several logging and monitoring options for your Anthos clusters on VMware:
++ Cloud Logging and Cloud Monitoring, enabled by in-cluster agents deployed with Anthos clusters on VMware.
++ Prometheus and Grafana, disabled by default.
++ Validated configurations with third-party solutions.
+
+=> it means, if not a special situation, the correct should be using the first option: Logging and Monitoring. In this case, we want metrics, so Monitoring (aka. Cloud Monitoring, Stackdriver Monitoring) should be used. We are talking about GKE, so we will use Kubernetest Engine Monitoring (https://cloud.google.com/kubernetes-engine-monitoring).
+
+
+## Q18
+
+```
+Your company experiences bugs, outages, and slowness in its production systems. 
+Developers use the production environment for new feature development and bug fixes. 
+Configuration and experiments are done in the production environment, causing outages for users. 
+Testers use the production environment for load testing, which often slows the production systems. 
+You need to redesign the environment to reduce the number of bugs and outages in production
+ and to enable testers to load test new features. 
+What should you do?
+
+A. Create an automated testing script in production to detect failures as soon as they occur.
+B. Create a development environment with smaller server capacity and give access only to developers and testers.
+C. Secure the production environment to ensure that developers can't change it and set up one controlled update per year.
+D. Create a development environment for writing code and a test environment for configurations, experiments, and load testing.
+```
+
+### Feedback
+Having a separate environment is a best practice. Answer is D.
 
 ### Reference
 
-
-## Q1
+## Q19
 
 ```
+You support an application running on App Engine. 
+The application is used globally and accessed from various device types. 
+You want to know the number of connections. 
+You are using Stackdriver Monitoring for App Engine. What metric should you use?
 
+A. flex/connections/current
+B. tcp_ssl_proxy/new_connections
+C. tcp_ssl_proxy/open_connections
+D. flex/instance/connections/current
+```
+
+### Feedback
+A: Metric for App engine & for version
+B: NO, Metrics for Cloud Load Balancing.
+C: NO, Metrics for Cloud Load Balancing.
+D: Metric for App engine & for instance
+
+An App Engine app is made up of a single application resource that consists of one or more services. Each service can be configured to use different runtimes and to operate with different performance settings. Within each service, you deploy versions of that service. Each version then runs within one or more instances, depending on how much traffic you configured it to handle.
+
+If the version runs within one or more instances we need for the version.
+The question is about number of connections of the app (could be multiple instances), not an instance.
+
+### Reference
+- https://cloud.google.com/monitoring/api/metrics_gcp#gcp-appengine
+
+## Q20
+
+```
+You support an application deployed on Compute Engine. The application connects to a Cloud SQL instance to store and retrieve data. After an update to the application, users report errors showing database timeout messages. The number of concurrent active users remained stable. You need to find the most probable cause of the database timeout. What should you do?
+A. Check the serial port logs of the Compute Engine instance.
+B. Use Stackdriver Profiler to visualize the resources utilization throughout the application.
+C. Determine whether there is an increased number of connections to the Cloud SQL instance.
+D. Use Cloud Security Scanner to see whether your Cloud SQL is under a Distributed Denial of Service (DDoS) attack.
 ```
 
 ### Feedback
