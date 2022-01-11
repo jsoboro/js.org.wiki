@@ -376,7 +376,10 @@ D: No, have more resource than needed
 ## Q14
 
 ```
-Your application images are built and pushed to Google Container Registry (GCR). You want to build an automated pipeline that deploys the application when the image is updated while minimizing the development effort. What should you do?
+Your application images are built and pushed to Google Container Registry (GCR). 
+You want to build an automated pipeline that deploys the application
+ when the image is updated while minimizing the development effort. 
+What should you do?
 
 A. Use Cloud Build to trigger a Spinnaker pipeline.
 B. Use Cloud Pub/Sub to trigger a Spinnaker pipeline.
@@ -385,18 +388,27 @@ D. Use Cloud Pub/Sub to trigger a custom deployment service running in Google Ku
 ```
 
 ### Feedback
+B, the pub/sub can trigger any deployment tool(spinnaker, cloud Run etc), but in platform native approach is to use spinnnaker.
+You can also validate this, because they have only used platform native tools in the question like google container registry(instead of docker hub)
 
 ### Reference
+- https://cloud.google.com/architecture/continuous-delivery-toolchain-spinnaker-cloud#triggering_a_spinnaker_pipeline_when_a_docker_image_is_pushed_to_container_registry
 
 ## Q15
 
 ```
-Your product is currently deployed in three Google Cloud Platform (GCP) zones with your users divided between the zones. You can fail over from one zone to another, but it causes a 10-minute service disruption for the affected users. You typically experience a database failure once per quarter and can detect it within five minutes. You are cataloging the reliability risks of a new real-time chat feature for your product. You catalog the following information for each risk:
+Your product is currently deployed in three Google Cloud Platform (GCP) zones with your users divided between the zones. 
+You can fail over from one zone to another, but it causes a 10-minute service disruption for the affected users. 
+You typically experience a database failure once per quarter and can detect it within five minutes. 
+You are cataloging the reliability risks of a new real-time chat feature for your product. 
+You catalog the following information for each risk:
 * Mean Time to Detect (MTTD) in minutes
 * Mean Time to Repair (MTTR) in minutes
 * Mean Time Between Failure (MTBF) in days
 * User Impact Percentage
-The chat feature requires a new database system that takes twice as long to successfully fail over between zones. You want to account for the risk of the new database failing in one zone. What would be the values for the risk of database failover with the new system?
+The chat feature requires a new database system that takes twice as long to successfully fail over between zones. 
+You want to account for the risk of the new database failing in one zone. 
+What would be the values for the risk of database failover with the new system?
 
 A. MTTD: 5 MTTR: 10 MTBF: 90 Impact: 33%
 B. MTTD: 5 MTTR: 20 MTBF: 90 Impact: 33%
@@ -405,13 +417,18 @@ D. MTTD: 5 MTTR: 20 MTBF: 90 Impact: 50%
 ```
 
 ### Feedback
+Ans B
 
 ### Reference
+- https://www.atlassian.com/incident-management/kpis/common-metrics
+- https://linkedin.github.io/school-of-sre/
 
 ## Q16
 
 ```
-You are managing the production deployment to a set of Google Kubernetes Engine (GKE) clusters. You want to make sure only images which are successfully built by your trusted CI/CD pipeline are deployed to production. What should you do?
+You are managing the production deployment to a set of Google Kubernetes Engine (GKE) clusters. 
+You want to make sure only images which are successfully built by your trusted CI/CD pipeline are deployed to production. 
+What should you do?
 
 A. Enable Cloud Security Scanner on the clusters.
 B. Enable Vulnerability Analysis on the Container Registry.
@@ -420,9 +437,12 @@ D. Set up the Kubernetes Engine clusters with Binary Authorization.
 ```
 
 ### Feedback
+Ans D
+
+Binary Authorization is a deploy time security service provided by Google that ensures that only trusted containers are deployed in our GKE cluster. It uses a policy driven model that allows us to configure security policies. Behind the scenes, this service talks to the Container Analysis service
 
 ### Reference
-
+- https://cloud.google.com/binary-authorization/docs/overview
 
 ## Q1
 
