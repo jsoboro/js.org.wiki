@@ -189,7 +189,7 @@ D. Count the number of home page request that load in under 100 ms, and then div
 ```
 
 ### Feedback
-B or C
+C (SLI = good events/valid events X 100)
 
 Ans is B
 After a lot of research i find out this:
