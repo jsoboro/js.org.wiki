@@ -102,15 +102,19 @@ You want to use Stackdriver Logging in the Google Cloud Platform Console to visu
 You notice that syslog is not showing up in the "All logs" dropdown list of the Logs Viewer. 
 What is the first thing you should do?
 
-A. Look for the agent test log entry in the Logs Viewer.
+A. Look for the agent's test log entry in the Logs Viewer.
 B. Install the most recent version of the Stackdriver agent.
 C. Verify the VM service account access scope includes the monitoring.write scope.
 D. SSH to the VM and execute the following commands on your VM: ps ax | grep fluentd.
 ```
 
 ### Feedback
+https://cloud.google.com/logging/docs/agent/logging/troubleshooting#checklist
+You will see that first recommended troubleshooting step is to check if the agent is running or not... So it should be D.
+Also if you refer to Google Groups link provided as the answer, you will see that they first checked if the agent is running/installed.
 
 ### Reference
+- https://groups.google.com/g/google-stackdriver-discussion/c/FXehB9a-5Vk?pli=1
 
 ## Q1
 
