@@ -179,12 +179,58 @@ In this way, you control for version and configuration only, and you reduce fact
 ## Q8
 
 ```
+You support a high-traffic web application and want to ensure that the home page loads in a timely manner. 
+As a first step, you decide to implement a Service Level Indicator (SLI) to represent home page request latency with an acceptable page load time set to 100 ms. What is the Google-recommended way of calculating this SLI?
 
+A. Bucketize the request latencies into ranges, and then compute the percentile at 100 ms.
+B. Bucketize the request latencies into ranges, and then compute the median and 90th percentiles.
+C. Count the number of home page requests that load in under 100 ms, and then divide by the total number of home page requests.
+D. Count the number of home page request that load in under 100 ms, and then divide by the total number of all web application requests.
 ```
 
 ### Feedback
+B or C
+
+Ans is B
+After a lot of research i find out this:
+
+The SLI for availability indicates whether the service is working. The SLI for availability is defined as follows:
+The proportion of valid requests served successfully. (good request / total request)
+
+The SLI for latency (sometimes called speed) indicates whether the service is fast enough.
+The proportion of valid requests served faster than a threshold.
+Latency is commonly measured as a distribution. Given a distribution, you can measure various percentiles. For example, you might measure the number of requests that are slower than the historical 99th percentile. In this case, we consider good events to be events that are faster than this threshold, which was set by examining the historical distribution. You can also set this threshold based on product requirements. You can even set multiple latency SLOs, for example typical latency versus tail latency.
+
+The correct answer is "C", you can confirm it here, https://sre.google/workbook/slo-document/
+
+Latency
+
+The proportion of sufficiently fast requests, as measured from the load balancer metrics.
+
+“Sufficiently fast” is defined as < 400 ms, or < 850 ms.
+
+count of "api" http_requests with
+a duration less than or equal to
+"0.4" seconds
+divided by
+count of all "api" http_requests
+
+and if this is not enough for you check how google calculate Availability and latency
+
+Availability
+
+sum(rate(http_requests_total{host="api", status!~"5.."}[7d]))
+/
+sum(rate(http_requests_total{host="api"}[7d])
+
+Latency
+histogram_quantile(0.9, rate(http_request_duration_seconds_bucket[7d]))
+histogram_quantile(0.99, rate(http_request_duration_seconds_bucket[7d]))
+
 
 ### Reference
+- https://sre.google/workbook/implementing-slos/
+- https://cloud.google.com/architecture/adopting-slos/
 
 ## Q1
 
