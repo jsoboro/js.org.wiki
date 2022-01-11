@@ -109,12 +109,453 @@ D. SSH to the VM and execute the following commands on your VM: ps ax | grep flu
 ```
 
 ### Feedback
+When an instance is created, we can specify which service account the instance uses when calling Google Cloud APIs. The instance is automatically configured with access scope and one such access scope is monitoring.write (Link : https://cloud.google.com/compute/docs/access/service- read is to publish metric data and logging.write is to write compute engine logs.
+
 https://cloud.google.com/logging/docs/agent/logging/troubleshooting#checklist
 You will see that first recommended troubleshooting step is to check if the agent is running or not... So it should be D.
 Also if you refer to Google Groups link provided as the answer, you will see that they first checked if the agent is running/installed.
 
 ### Reference
 - https://groups.google.com/g/google-stackdriver-discussion/c/FXehB9a-5Vk?pli=1
+
+## Q6
+
+```
+You use a multiple step Cloud Build pipeline to build and deploy your application to Google Kubernetes Engine (GKE). 
+You want to integrate with a third-party monitoring platform by performing a HTTP POST of the build information to a webhook. 
+You want to minimize the development effort. What should you do?
+
+A. Add logic to each Cloud Build step to HTTP POST the build information to a webhook.
+B. Add a new step at the end of the pipeline in Cloud Build to HTTP POST the build information to a webhook.
+C. Use Stackdriver Logging to create a logs-based metric from the Cloud Build logs. Create an Alert with a Webhook notification type.
+D. Create a Cloud Pub/Sub push subscription to the Cloud Build cloud-builds PubSub topic to HTTP POST the build information to a webhook.
+```
+
+### Feedback
+Ans: D Pub/Sub
+
+A: No becauseThere is not Structure attribute to create a http request in the steps and remember you want minimize the development effort.
+B: The same A
+C: minimize the development effort
+D: Its OK
+
+To receive messages from push subscriptions, use a webhook and process the POST requests that Pub/Sub sends to the push endpoint. For more information about processing these POST requests in App Engine, see Writing and responding to Pub/Sub messages.
+
+### Reference
+- https://cloud.google.com/pubsub/docs/push
+- https://cloud.google.com/build/docs/subscribe-build-notifications
+
+## Q7
+
+```
+You use Spinnaker to deploy your application and have created a canary deployment stage in the pipeline. 
+Your application has an in-memory cache that loads objects at start time. 
+You want to automate the comparison of the canary version against the production version. 
+How should you configure the canary analysis?
+
+A. Compare the canary with a new deployment of the current production version.
+B. Compare the canary with a new deployment of the previous production version.
+C. Compare the canary with the existing deployment of the current production version.
+D. Compare the canary with the average performance of a sliding window of previous production versions.
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
 
 ## Q1
 
