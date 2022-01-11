@@ -259,30 +259,58 @@ CI/CD its OK
 
 ### Reference
 
-## Q1
+## Q10
 
 ```
+You have a pool of application servers running on Compute Engine. 
+You need to provide a secure solution that requires the least amount of configuration 
+ and allows developers to easily access application logs for troubleshooting. 
+How would you implement the solution on GCP?
 
+A. - Deploy the Stackdriver logging agent to the application servers. 
+- Give the developers the IAM Logs Viewer role to access Stackdriver and view logs.
+B. - Deploy the Stackdriver logging agent to the application servers. 
+- Give the developers the IAM Logs Private Logs Viewer role to access Stackdriver and view logs.
+C. - Deploy the Stackdriver monitoring agent to the application servers. 
+- Give the developers the IAM Monitoring Viewer role to access Stackdriver and view metrics.
+D. - Install the gsutil command line tool on your application servers. 
+- Write a script using gsutil to upload your application log to a Cloud Storage bucket, and then schedule it to run via cron every 5 minutes. 
+- Give the developers the IAM Object Viewer access to view the logs in the specified bucket.
 ```
 
 ### Feedback
 
 ### Reference
 
-## Q1
+## Q11
 
 ```
+You support the backend of a mobile phone game that runs on a Google Kubernetes Engine (GKE) cluster. 
+The application is serving HTTP requests from users.
+You need to implement a solution that will reduce the network cost. What should you do?
 
+A. Configure the VPC as a Shared VPC Host project.
+B. Configure your network services on the Standard Tier.
+C. Configure your Kubernetes cluster as a Private Cluster.
+D. Configure a Google Cloud HTTP Load Balancer as Ingress.
 ```
 
 ### Feedback
 
 ### Reference
 
-## Q1
+## Q12
 
 ```
+You encountered a major service outage that affected all users of the service for multiple hours. 
+After several hours of incident management, the service returned to normal, and user access was restored. 
+You need to provide an incident summary to relevant stakeholders following the Site Reliability Engineering recommended practices. 
+What should you do first?
 
+A. Call individual stakeholders to explain what happened.
+B. Develop a post-mortem to be distributed to stakeholders.
+C. Send the Incident State Document to all the stakeholders.
+D. Require the engineer responsible to write an apology email to all stakeholders.
 ```
 
 ### Feedback
