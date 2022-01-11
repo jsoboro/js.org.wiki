@@ -279,6 +279,8 @@ D. - Install the gsutil command line tool on your application servers.
 ```
 
 ### Feedback
+A
+roles/logging.viewer (Logs Viewer) gives you read-only access to all features of Logging, except Access Transparency logs and Data Access audit logs.
 
 ### Reference
 
@@ -296,8 +298,28 @@ D. Configure a Google Cloud HTTP Load Balancer as Ingress.
 ```
 
 ### Feedback
+Ans is D
+
+A: No, Doest make sense
+B: Who says that we are using a premium tier?
+C: This does not help with the network cost?
+D: Ok :)
+
+Costs associated with a load balancer are charged to the project containing the load balancer components.
+Because of these benefits, container-native load balancing is the recommended solution for load balancing through Ingress. When NEGs are used with GKE Ingress, the Ingress controller facilitates the creation of all aspects of the L7 load balancer. This includes creating the virtual IP address, forwarding rules, health checks, firewall rules, and more.
+
+Ans is C.
+Private cluster has only private IP assigned to nodes. As this is backend service public IPs are not required. Public IPs are are chargable.
+https://cloud.google.com/architecture/prep-kubernetes-engine-for-prod#private_clusters
+D is not correct. Ingress traffic is not charged. Hence will not help in network cost saving.
+
+Who says that we aren't use the load balancer?
+I think it's B anyway, because you have to choose standard tier when "Cost is your main consideration, and you’re willing to trade-off some network performance"
 
 ### Reference
+- https://cloud.google.com/solutions/prep-kubernetes-engine-for-prod
+- https://cloud.google.com/architecture/best-practices-for-running-cost-effective-kubernetes-applications-on-gke
+- https://cloud.google.com/network-tiers
 
 ## Q12
 
