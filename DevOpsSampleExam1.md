@@ -232,13 +232,30 @@ histogram_quantile(0.99, rate(http_request_duration_seconds_bucket[7d]))
 - https://sre.google/workbook/implementing-slos/
 - https://cloud.google.com/architecture/adopting-slos/
 
-## Q1
+## Q9
 
 ```
+You deploy a new release of an internal application during a weekend maintenance window when there is minimal user tragic. 
+After the window ends, you learn that one of the new features isn't working as expected in the production environment. 
+After an extended outage, you roll back the new release and deploy a fix.
+You want to modify your release process to reduce the mean time to recovery so you can avoid extended outages in the future. 
+What should you do? (Choose two.)
 
+A. Before merging new code, require 2 different peers to review the code changes.
+B. Adopt the blue/green deployment strategy when releasing new code via a CD server.
+C. Integrate a code linting tool to validate coding standards before any code is accepted into the repository.
+D. Require developers to run automated integration tests on their local development environments before release.
+E. Configure a CI server. Add a suite of unit tests to your code and have your CI server run them on commit and verify any changes. 
 ```
 
 ### Feedback
+A: No, More peers to review dont automate anything
+B: Ok CD
+C: No, Linting is for code format
+D: No, Integration test are needed but its better automatically
+E: Ok CI
+
+CI/CD its OK
 
 ### Reference
 
