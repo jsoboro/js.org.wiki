@@ -336,6 +336,23 @@ D. Require the engineer responsible to write an apology email to all stakeholder
 ```
 
 ### Feedback
+A: No
+B: Correct
+C: No, Incident State document is used for consultation with incident participants.
+D: No, Blameless
+
+B, blameless postmortem
+
+### Reference
+- https://sre.google/sre-book/postmortem-culture/
+
+## Q13
+
+```
+
+```
+
+### Feedback
 
 ### Reference
 
@@ -348,6 +365,745 @@ D. Require the engineer responsible to write an apology email to all stakeholder
 ### Feedback
 
 ### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
+## Q1
+
+```
+
+```
+
+### Feedback
+
+### Reference
+
 
 ## Q1
 
