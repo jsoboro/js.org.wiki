@@ -585,6 +585,9 @@ D. Start a postmortem, add incident information, circulate the draft internally,
 ### Feedback
 Ans: C
 
+Mitigating the issue is not the job of Incident commander but of Operation Lead.
+Incident commander should setup common communication channel , so option C is correct i guess
+
 Prepare Beforehand: In addition to incident response training, it helps to prepare for an incident beforehand. 
 Use the following tips and strategies to be better prepared.
 
