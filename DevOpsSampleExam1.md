@@ -1,5 +1,5 @@
 ## Reference Link
-- https://www.examtopics.com/exams/google/professional-cloud-devops-engineer/view/4/
+- https://www.examtopics.com/exams/google/professional-cloud-devops-engineer/view/6/
 
 ## Q1
 
@@ -540,43 +540,78 @@ D. Use Cloud Security Scanner to see whether your Cloud SQL is under a Distribut
 ```
 
 ### Feedback
+Ans B
+
+Because timeout happened after app update, this is likely related to the app itself. Timeout could be due to no available resources in GCE.
 
 ### Reference
 
-## Q1
+## Q21
 
 ```
+Your application images are built using Cloud Build and pushed to Google Container Registry (GCR). 
+You want to be able to specify a particular version of your application for deployment based on the release version tagged in source control. 
+What should you do when you push the image?
 
+A. Reference the image digest in the source control tag.
+B. Supply the source control tag as a parameter within the image name.
+C. Use Cloud Build to include the release version tag in the application image.
+D. Use GCR digest versioning to match the image to the tag in source control.
+```
+
+### Feedback
+Ans C
+
+### Reference
+- https://cloud.google.com/container-registry/docs/pushing-and-pulling
+
+## Q22
+
+```
+You are on-call for an infrastructure service that has a large number of dependent systems. You receive an alert indicating that the service is failing to serve most of its requests and all of its dependent systems with hundreds of thousands of users are affected. As part of your Site Reliability Engineering (SRE) incident management protocol, you declare yourself Incident Commander (IC) and pull in two experienced people from your team as Operations Lead (OL) and Communications Lead (CL). What should you do next?
+A. Look for ways to mitigate user impact and deploy the mitigations to production.
+B. Contact the affected service owners and update them on the status of the incident.
+C. Establish a communication channel where incident responders and leads can communicate with each other.
+D. Start a postmortem, add incident information, circulate the draft internally, and ask internal stakeholders for input.
 ```
 
 ### Feedback
 
 ### Reference
 
-## Q1
+## Q23
 
 ```
+You are developing a strategy for monitoring your Google Cloud Platform (GCP) projects in production using Stackdriver Workspaces. One of the requirements is to be able to quickly identify and react to production environment issues without false alerts from development and staging projects. You want to ensure that you adhere to the principle of least privilege when providing relevant team members with access to Stackdriver Workspaces. What should you do?
 
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
+A. Grant relevant team members read access to all GCP production projects. Create Stackdriver workspaces inside each project.
+B. Grant relevant team members the Project Viewer IAM role on all GCP production projects. Create Stackdriver workspaces inside each project.
+C. Choose an existing GCP production project to host the monitoring workspace. Attach the production projects to this workspace. Grant relevant team members read access to the Stackdriver Workspace.
+D. Create a new GCP monitoring project and create a Stackdriver Workspace inside it. Attach the production projects to this workspace. Grant relevant team members read access to the Stackdriver Workspace.
 ```
 
 ### Feedback
 
 ### Reference
 
-## Q1
+## Q24
 
 ```
+You currently store the virtual machine (VM) utilization logs in Stackdriver. You need to provide an easy-to-share interactive VM utilization dashboard that is updated in real time and contains information aggregated on a quarterly basis. You want to use Google Cloud Platform solutions. What should you do?
 
+A. 1. Export VM utilization logs from Stackdriver to BigQuery. 
+ 2. Create a dashboard in Data Studio. 
+ 3. Share the dashboard with your stakeholders.
+B. 1. Export VM utilization logs from Stackdriver to Cloud Pub/Sub. 
+ 2. From Cloud Pub/Sub, send the logs to a Security Information and Event Management (SIEM) system. 
+ 3. Build the dashboards in the SIEM system and share with your stakeholders.
+C. 1. Export VM utilization logs from Stackdriver to BigQuery. 
+ 2. From BigQuery, export the logs to a CSV file. 
+ 3. Import the CSV file into Google Sheets. 4. Build a dashboard in Google Sheets and share it with your stakeholders.
+D. 1. Export VM utilization logs from Stackdriver to a Cloud Storage bucket. 
+ 2. Enable the Cloud Storage API to pull the logs programmatically. 
+ 3. Build a custom data visualization application. 
+ 4. Display the pulled logs in a custom dashboard.
 ```
 
 ### Feedback
