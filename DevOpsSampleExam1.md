@@ -897,8 +897,15 @@ D. Create a separate step in Cloud Build to retrieve service account credentials
 ```
 
 ### Feedback
+User managed service account in the option C can be used only for manual builds.
+
+As CI/CD is being used so assigning the permission to default build service account could be good idea. so it seems best answer is A
+
+A should be the correct one. because assigning permission to cloud build service account will give permission to deploy while minimizing additional overhead.
 
 ### Reference
+- https://cloud.google.com/build/docs/securing-builds/configure-user-specified-service-accounts
+- https://cloud.google.com/kubernetes-engine/docs/how-to/iam
 
 ## Q36
 
@@ -914,10 +921,12 @@ D. Configure BigQuery as a sink for Stackdriver Logging. Create a scheduled quer
 ```
 
 ### Feedback
+Ans: C
 
 ### Reference
+- https://cloud.google.com/logging/docs/logs-based-metrics#counter-metric
 
-## Q1
+## Q37
 
 ```
 
