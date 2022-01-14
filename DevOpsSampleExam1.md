@@ -602,7 +602,11 @@ Keep your audience informed: Unless you acknowledge that an incident is happenin
 ## Q23
 
 ```
-You are developing a strategy for monitoring your Google Cloud Platform (GCP) projects in production using Stackdriver Workspaces. One of the requirements is to be able to quickly identify and react to production environment issues without false alerts from development and staging projects. You want to ensure that you adhere to the principle of least privilege when providing relevant team members with access to Stackdriver Workspaces. What should you do?
+You are developing a strategy for monitoring your Google Cloud Platform (GCP) projects in production using Stackdriver Workspaces. 
+One of the requirements is to be able to quickly identify and react to production environment issues
+ without false alerts from development and staging projects. 
+You want to ensure that you adhere to the principle of least privilege
+ when providing relevant team members with access to Stackdriver Workspaces. What should you do?
 
 A. Grant relevant team members read access to all GCP production projects. Create Stackdriver workspaces inside each project.
 B. Grant relevant team members the Project Viewer IAM role on all GCP production projects. Create Stackdriver workspaces inside each project.
@@ -611,13 +615,16 @@ D. Create a new GCP monitoring project and create a Stackdriver Workspace inside
 ```
 
 ### Feedback
+D- new project with a stackdriver workspace (clean) + least privilege when giving read access to relevant members ..
 
 ### Reference
 
 ## Q24
 
 ```
-You currently store the virtual machine (VM) utilization logs in Stackdriver. You need to provide an easy-to-share interactive VM utilization dashboard that is updated in real time and contains information aggregated on a quarterly basis. You want to use Google Cloud Platform solutions. What should you do?
+You currently store the virtual machine (VM) utilization logs in Stackdriver. 
+You need to provide an easy-to-share interactive VM utilization dashboard that is updated in real time and contains information aggregated on a quarterly basis. 
+You want to use Google Cloud Platform solutions. What should you do?
 
 A. 1. Export VM utilization logs from Stackdriver to BigQuery. 
  2. Create a dashboard in Data Studio. 
@@ -635,10 +642,11 @@ D. 1. Export VM utilization logs from Stackdriver to a Cloud Storage bucket.
 ```
 
 ### Feedback
+A is correct. It mentioned clearly in the questions: "You want to use Google Cloud Platform solutions"
 
 ### Reference
 
-## Q1
+## Q25
 
 ```
 
