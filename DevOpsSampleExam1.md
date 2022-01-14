@@ -886,8 +886,10 @@ In that case, taking into account that this is a major incidente, C seems to be 
 ## Q35
 
 ```
-Your team uses Cloud Build for all CI/CD pipelines. You want to use the kubectl builder for Cloud Build to deploy new images to Google Kubernetes Engine
-(GKE). You need to authenticate to GKE while minimizing development effort. What should you do?
+Your team uses Cloud Build for all CI/CD pipelines. 
+You want to use the kubectl builder for Cloud Build to deploy new images to Google Kubernetes Engine(GKE). 
+You need to authenticate to GKE while minimizing development effort. What should you do?
+
 A. Assign the Container Developer role to the Cloud Build service account.
 B. Specify the Container Developer role for Cloud Build in the cloudbuild.yaml file.
 C. Create a new service account with the Container Developer role and use it to run Cloud Build.
