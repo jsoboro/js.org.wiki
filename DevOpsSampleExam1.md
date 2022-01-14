@@ -649,24 +649,46 @@ A is correct. It mentioned clearly in the questions: "You want to use Google Clo
 ## Q25
 
 ```
+You need to run a business-critical workload on a fixed set of Compute Engine instances for several months. 
+The workload is stable with the exact amount of resources allocated to it. 
+You want to lower the costs for this workload without any performance implications. What should you do?
 
+A. Purchase Committed Use Discounts.
+B. Migrate the instances to a Managed Instance Group.
+C. Convert the instances to preemptible virtual machines.
+D. Create an Unmanaged Instance Group for the instances used to run the workload.
 ```
 
 ### Feedback
+In study guide you can find “user discount” and “preemptable”. In this case performance are qequired, so C is not possible. A for sure
 
 ### Reference
+* https://cloud.google.com/compute/docs/instance-groups#pricing
+  - There is no additional charge for using managed or unmanaged instance groups. You are charged based on the resources that your group uses.
 
-## Q1
+## Q26
 
 ```
+You are part of an organization that follows SRE practices and principles. 
+You are taking over the management of a new service from the Development Team, and you conduct a Production Readiness Review (PRR). 
+After the PRR analysis phase, you determine that the service cannot currently meet its Service Level Objectives (SLOs). 
+You want to ensure that the service can meet its SLOs in production. What should you do next?
 
+A. Adjust the SLO targets to be achievable by the service so you can bring it into production.
+B. Notify the development team that they will have to provide production support for the service.
+C. Identify recommended reliability improvements to the service to be completed before handover.
+D. Bring the service into production with no SLOs and build them when you have collected operational data.
 ```
 
 ### Feedback
+Ans C
+
+According to SRE book, next phase of conducting PRR in Simple PRR model is to select items in PRR to improve before hand over the service to SRE team.
 
 ### Reference
+- https://sre.google/sre-book/evolving-sre-engagement-model/#improvements-and-refactoring-xqsrUdcyO
 
-## Q1
+## Q27
 
 ```
 
