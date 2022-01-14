@@ -691,14 +691,25 @@ According to SRE book, next phase of conducting PRR in Simple PRR model is to se
 ## Q27
 
 ```
+You are running an experiment to see whether your users like a new feature of a web application. 
+Shortly after deploying the feature as a canary release,
+ you receive a spike in the number of 500 errors sent to users, and your monitoring reports show increased latency. 
+You want to quickly minimize the negative impact on users. What should you do first?
 
+A. Roll back the experimental canary release.
+B. Start monitoring latency, traffic, errors, and saturation.
+C. Record data for the postmortem document of the incident.
+D. Trace the origin of 500 errors and the root cause of increased latency.
 ```
 
 ### Feedback
+A should be the answer. error happens after canary release so we are not sure for actual cause. so first we should rollback canary release.
+
+Agree with A, that is even why Spinnaker has "Manual judgment" stage that if Canary deployment seems dangerous, it can be immediately cancelled.
 
 ### Reference
 
-## Q1
+## Q28
 
 ```
 
