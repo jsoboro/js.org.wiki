@@ -929,42 +929,92 @@ Ans: C
 ## Q37
 
 ```
+You need to deploy a new service to production. 
+The service needs to automatically scale using a Managed Instance Group (MIG) and should be deployed over multiple regions. 
+The service needs a large number of resources for each instance and you need to plan for capacity. What should you do?
 
+A. Use the n1-highcpu-96 machine type in the configuration of the MIG.
+B. Monitor results of Stackdriver Trace to determine the required amount of resources.
+C. Validate that the resource requirements are within the available quota limits of each region.
+D. Deploy the service in one region and use a global load balancer to route traffic to this region.
 ```
 
 ### Feedback
+absolutely C 'cause this service is deployed into MIG and you only have to take care of quota.
 
 ### Reference
+- https://cloud.google.com/compute/quotas#understanding_quotas
 
-## Q1
+## Q38
 
 ```
+You are running an application on Compute Engine and collecting logs through Stackdriver. 
+You discover that some personally identifiable information (PII) is leaking into certain log entry fields. 
+All PII entries begin with the text userinfo. 
+You want to capture these log entries in a secure location for later review
+ and prevent them from leaking to Stackdriver Logging. What should you do?
 
+A. Create a basic log filter matching userinfo, and then configure a log export in the Stackdriver console with Cloud Storage as a sink.
+B. Use a Fluentd filter plugin with the Stackdriver Agent to remove log entries containing userinfo, and then copy the entries to a Cloud Storage bucket.
+C. Create an advanced log filter matching userinfo, configure a log export in the Stackdriver console with Cloud Storage as a sink, and then configure a log exclusion with userinfo as a filter.
+D. Use a Fluentd filter plugin with the Stackdriver Agent to remove log entries containing userinfo, create an advanced log filter matching userinfo, and then configure a log export in the Stackdriver console with Cloud Storage as a sink.
 ```
 
 ### Feedback
+Ans B, 
+Prevent them form leaking to Stackdriver logging
+
+A: Incorrect, Leaking to Stackdriver
+B: Correct, not leaking to Stackdriver & fluentD
+C: Incorrect, Leaking
+D: If we removed why we need to create a filter matching there will not be logs with userinfo?
 
 ### Reference
 
-## Q1
+## Q39
 
 ```
+You have a CI/CD pipeline that uses Cloud Build to build new Docker images and push them to Docker Hub. 
+You use Git for code versioning. 
+After making a change in the Cloud Build YAML configuration,
+ you notice that no new artifacts are being built by the pipeline. 
+You need to resolve the issue following Site Reliability Engineering practices. 
+What should you do?
 
+A. Disable the CI pipeline and revert to manually building and pushing the artifacts.
+B. Change the CI pipeline to push the artifacts is Container Registry instead of Docker Hub.
+C. Upload the configuration YAML file to Cloud Storage and use Error Reporting to identify and fix the issue.
+D. Run a Git compare between the previous and current Cloud Build Configuration files to find and fix the bug.
 ```
 
 ### Feedback
+Ans: D
 
 ### Reference
 
-## Q1
+## Q40
 
 ```
+Your company follows Site Reliability Engineering principles. 
+You are writing a postmortem for an incident, triggered by a software change, that severely affected users. 
+You want to prevent severe incidents from happening in the future. What should you do?
 
+A. Identify engineers responsible for the incident and escalate to their senior management.
+B. Ensure that test cases that catch errors of this type are run successfully before new software releases.
+C. Follow up with the employees who reviewed the changes and prescribe practices they should follow in the future.
+D. Design a policy that will require on-call teams to immediately call engineers and management to discuss a plan of action if an incident occurs.
 ```
 
 ### Feedback
+I would go with B as they are saying incident is triggered by a software change, if this has been tested thoroughly it would have been avoided.
+Agree with B. I find this answer in "Site Reliability Engineering: How Google Runs Production Systems".
+
+Being on-call is a critical duty that many operations and engineering teams must undertake in order to keep their services reliable and available.
+
+when an incident occurs, it’s important to evaluate what went wrong, recognize what went well, and take action to prevent the same errors from recurring in the future. SRE teams must write postmortems after significant incidents and detail a full timeline of the events that occurred.
 
 ### Reference
+- https://sre.google/sre-book/being-on-call/
 
 ## Q1
 
