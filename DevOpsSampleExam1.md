@@ -867,6 +867,15 @@ D. Provide all internal stakeholder emails to the Incident Commander, and allow 
 ```
 
 ### Feedback
+Ans: B (the communication lead CAN'T delegate)
+
+When disaster strikes, the person who declares the incident typically steps into the IC role and directs the high-level state of the incident. The IC concentrates on the 3Cs and does the following:
+
+Commands and coordinates the incident response, delegating roles as needed. By default, the IC assumes all roles that have not been delegated yet.
+Communicates effectively.
+Stays in control of the incident response.
+Works with other responders to resolve the incident.
+
 B was my first answer, but turns out that CL can delegate, according to SRE workbook (https://sre.google/workbook/incident-response/):
 "Both the CL and OL may lead a team of people to help manage their specific areas of incident response. These teams can expand or contract as needed. If the incident becomes small enough, the CL role can be subsumed back into the IC role."
 In that case, taking into account that this is a major incidente, C seems to be the most accurate answer.
@@ -877,17 +886,29 @@ In that case, taking into account that this is a major incidente, C seems to be 
 ## Q35
 
 ```
-
+Your team uses Cloud Build for all CI/CD pipelines. You want to use the kubectl builder for Cloud Build to deploy new images to Google Kubernetes Engine
+(GKE). You need to authenticate to GKE while minimizing development effort. What should you do?
+A. Assign the Container Developer role to the Cloud Build service account.
+B. Specify the Container Developer role for Cloud Build in the cloudbuild.yaml file.
+C. Create a new service account with the Container Developer role and use it to run Cloud Build.
+D. Create a separate step in Cloud Build to retrieve service account credentials and pass these to kubectl.
 ```
 
 ### Feedback
 
 ### Reference
 
-## Q1
+## Q36
 
 ```
+You support an application that stores product information in cached memory. 
+For every cache miss, an entry is logged in Stackdriver Logging. 
+You want to visualize how often a cache miss happens over time. What should you do?
 
+A. Link Stackdriver Logging as a source in Google Data Studio. Filter the logs on the cache misses.
+B. Configure Stackdriver Profiler to identify and visualize when the cache misses occur based on the logs.
+C. Create a logs-based metric in Stackdriver Logging and a dashboard for that metric in Stackdriver Monitoring.
+D. Configure BigQuery as a sink for Stackdriver Logging. Create a scheduled query to filter the cache miss logs and write them to a separate table.
 ```
 
 ### Feedback
