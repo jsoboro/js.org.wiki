@@ -1,5 +1,5 @@
 ## Reference Link
-- https://www.examtopics.com/exams/google/professional-cloud-devops-engineer/view/6/
+- https://www.examtopics.com/exams/google/professional-cloud-devops-engineer/view/8/
 
 ## Q1
 
@@ -712,17 +712,37 @@ Agree with A, that is even why Spinnaker has "Manual judgment" stage that if Can
 ## Q28
 
 ```
+You are responsible for creating and modifying the Terraform templates that define your Infrastructure. 
+Because two new engineers will also be working on the same code,
+ you need to define a process and adopt a tool that will prevent you from overwriting each other's code. 
+You also want to ensure that you capture all updates in the latest version. What should you do?
 
+A. - Store your code in a Git-based version control system. - Establish a process that allows developers to merge their own changes at the end of each day. - Package and upload code to a versioned Cloud Storage basket as the latest master version.
+B. - Store your code in a Git-based version control system. - Establish a process that includes code reviews by peers and unit testing to ensure integrity and functionality before integration of code. - Establish a process where the fully integrated code in the repository becomes the latest master version.
+C. - Store your code as text files in Google Drive in a defined folder structure that organizes the files. - At the end of each day, confirm that all changes have been captured in the files within the folder structure. - Rename the folder structure with a predefined naming convention that increments the version.
+D. - Store your code as text files in Google Drive in a defined folder structure that organizes the files. - At the end of each day, confirm that all changes have been captured in the files within the folder structure and create a new .zip archive with a predefined naming convention. - Upload the .zip archive to a versioned Cloud Storage bucket and accept it as the latest version.
 ```
 
 ### Feedback
+Ans B, peer review and source code management tool required
 
 ### Reference
 
-## Q1
+## Q29
 
 ```
+You support a high-traffic web application with a microservice architecture. 
+The home page of the application displays multiple widgets containing content such as the current weather, stock prices, and news headlines. 
+The main serving thread makes a call to a dedicated microservice for each widget and then lays out the homepage for the user. 
+The microservices occasionally fail; when that happens, the serving thread serves the homepage with some missing content. 
+Users of the application are unhappy if this degraded mode occurs too frequently, but they would rather have some content served instead of no content at all. 
+You want to set a Service Level Objective (SLO) to ensure that the user experience does not degrade too much. 
+What Service Level Indicator (SLI) should you use to measure this?
 
+A. A quality SLI: the ratio of non-degraded responses to total responses.
+B. An availability SLI: the ratio of healthy microservices to the total number of microservices.
+C. A freshness SLI: the proportion of widgets that have been updated within the last 10 minutes.
+D. A latency SLI: the ratio of microservice calls that complete in under 100 ms to the total number of microservice calls.
 ```
 
 ### Feedback
