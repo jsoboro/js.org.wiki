@@ -803,42 +803,78 @@ D. Emit all metrics in the form of application-specific log messages, pass these
 ```
 
 ### Feedback
+I would go with C
+C says OpenTelemetry which has merged with OpenSensus. There are many ways to capture custom metrics, including using the Cloud Monitoring API directly. Cloud Monitoring recommends that you use OpenCensus to instrument your code for collecting custom metrics.
+Although Cloud Monitoring provides an API that supports defining and collecting custom metrics, it is a low-level, proprietary API. OpenCensus provides a much more idiomatic API, along with an exporter that sends your metric data to Cloud Monitoring through the Monitoring API for you.
 
 ### Reference
+- https://cloud.google.com/monitoring/custom-metrics/open-census
 
 
-## Q1
+## Q32
 
 ```
+You support a production service that runs on a single Compute Engine instance. 
+You regularly need to spend time on recreating the service by deleting the crashing instance
+ and creating a new instance based on the relevant image. 
+You want to reduce the time spent performing manual operations while following Site Reliability Engineering principles. 
+What should you do?
 
+A. File a bug with the development team so they can find the root cause of the crashing instance.
+B. Create a Managed instance Group with a single instance and use health checks to determine the system status.
+C. Add a Load Balancer in front of the Compute Engine instance and use health checks to determine the system status.
+D. Create a Stackdriver Monitoring dashboard with SMS alerts to be able to start recreating the crashed instance promptly after it was crashed.
 ```
 
 ### Feedback
+B managed instance groups can be handled when a vm crashed and immediately created new one
 
 ### Reference
 
-## Q1
+## Q33
 
 ```
+Your application artifacts are being built and deployed via a CI/CD pipeline. 
+You want the CI/CD pipeline to securely access application secrets. 
+You also want to more easily rotate secrets in case of a security breach. What should you do?
 
+A. Prompt developers for secrets at build time. Instruct developers to not store secrets at rest.
+B. Store secrets in a separate configuration file on Git. Provide select developers with access to the configuration file.
+C. Store secrets in Cloud Storage encrypted with a key from Cloud KMS. Provide the CI/CD pipeline with access to Cloud KMS via IAM.
+D. Encrypt the secrets and store them in the source code repository. Store a decryption key in a separate repository and grant your pipeline access to it.
 ```
 
 ### Feedback
+Ans: C
 
 ### Reference
 
-## Q1
+## Q34
 
 ```
+Your company follows Site Reliability Engineering practices. 
+You are the person in charge of Communications for a large, ongoing incident affecting your customer-facing applications. 
+There is still no estimated time for a resolution of the outage. 
+You are receiving emails from internal stakeholders who want updates on the outage, 
+ as well as emails from customers who want to know what is happening. 
+You want to efficiently provide updates to everyone affected by the outage.
+What should you do? 
 
+A. Focus on responding to internal stakeholders at least every 30 minutes. Commit to "next update" times.
+B. Provide periodic updates to all stakeholders in a timely manner. Commit to a "next update" time in all communications.
+C. Delegate the responding to internal stakeholder emails to another member of the Incident Response Team. Focus on providing responses directly to customers.
+D. Provide all internal stakeholder emails to the Incident Commander, and allow them to manage internal communications. Focus on providing responses directly to customers.
 ```
 
 ### Feedback
+B was my first answer, but turns out that CL can delegate, according to SRE workbook (https://sre.google/workbook/incident-response/):
+"Both the CL and OL may lead a team of people to help manage their specific areas of incident response. These teams can expand or contract as needed. If the incident becomes small enough, the CL role can be subsumed back into the IC role."
+In that case, taking into account that this is a major incidente, C seems to be the most accurate answer.
 
 ### Reference
+- https://sre.google/workbook/incident-response/
 
-
-## Q1
+## Q35
 
 ```
 
