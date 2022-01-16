@@ -1113,7 +1113,9 @@ D. Expose the NGINX stats endpoint and configure the horizontal pod autoscaler t
 --> if you use request metrics as SLIs, you should use custom metrics as SLIs. it is a little bit redundant.
 
 ### Reference
+- https://cloud.google.com/kubernetes-engine/docs/tutorials/autoscaling-metrics#step1
 - https://cloud.google.com/kubernetes-engine/docs/tutorials/autoscaling-metrics#cpu_1
+
 
 ## Q1
 
