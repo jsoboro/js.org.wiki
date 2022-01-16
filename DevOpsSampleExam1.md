@@ -1031,24 +1031,14 @@ E. Use current and historic Request Logs to trace customer interaction with the 
 ```
 
 ### Feedback
-DE - synthetic transactions
-
-A&D should be the correct answer:
-D - Easy/default choice since this doesnt need any changes on the app
-A - Since the ask is to "measure reliability" - review and add the appropriate SLIs. Option E -tracing is needed only for collecting/troubleshooting latency issues - hence not the correct choice
-
-To me , it looks C & E
-B & D, need engineering changes and investment, hence I ruled these two out
-This leaves us with A, C and E - The question is asking for "Need to measure Application Reliability from User perspective without Engineering Changes" - This rules out A, as talks about adding new metric but not stating which one
-
-Considering high-traffic web application as "Request Driven Services" - Two of the suggested SLI's are Availability and Latency - C & E to me covers Latency
+DE - synthetic transaction management (STM)
 
 ```
 Synthetic monitoring, also called synthetic transaction management (STM), uses scripted recordings to simulate the expected path a user would take through an application. This approach allows IT to proactively measure the availability and performance of applications and related infrastructure.
 ```
 
 ### Reference
-- https://cloud.google.com/architecture/adopting-slos?hl=en
+
 
 ## Q42
 
