@@ -1032,6 +1032,7 @@ E. Use current and historic Request Logs to trace customer interaction with the 
 
 ### Feedback
 DE - synthetic transaction management (STM), Analyze the web proxy logs "only"?
+
 vs. CE - Create new synthetic clients would be engineering change? 
 
 ```
