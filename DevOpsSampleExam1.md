@@ -1019,42 +1019,90 @@ when an incident occurs, it’s important to evaluate what went wrong, recognize
 ## Q41
 
 ```
+You support a high-traffic web application that runs on Google Cloud Platform (GCP). 
+You need to measure application reliability from a user perspective without making any engineering changes to it. 
+What should you do? (Choose two.)
 
+A. Review current application metrics and add new ones as needed.
+B. Modify the code to capture additional information for user interaction.
+C. Analyze the web proxy logs only and capture response time of each request.
+D. Create new synthetic clients to simulate a user journey using the application.
+E. Use current and historic Request Logs to trace customer interaction with the application.
 ```
 
 ### Feedback
 
 ### Reference
 
-## Q1
+## Q42
 
 ```
+You manage an application that is writing logs to Stackdriver Logging. 
+You need to give some team members the ability to export logs. What should you do?
 
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
+A. Grant the team members the IAM role of logging.configWriter on Cloud IAM.
+B. Configure Access Context Manager to allow only these members to export logs.
+C. Create and grant a custom IAM role with the permissions logging.sinks.list and logging.sink.get.
+D. Create an Organizational Policy in Cloud IAM to allow only these members to create log exports.
 ```
 
 ### Feedback
+Ans: A
+
+logging.sinks.create is needed to export logs - this is why C is wrong
 
 ### Reference
+- https://cloud.google.com/logging/docs/routing/overview
+- https://cloud.google.com/logging/docs/export/configure_export_v2#before-you-begin
+- https://cloud.google.com/logging/docs/access-control
 
-## Q1
+## Q43
 
 ```
+Your application services run in Google Kubernetes Engine (GKE). 
+You want to make sure that only images from your centrally-managed Google Container Registry (GCR) image registry
+ in the altostrat-images project can be deployed to the cluster while minimizing development time. 
+What should you do?
 
+A. Create a custom builder for Cloud Build that will only push images to gcr.io/altostrat-images.
+B. Use a Binary Authorization policy that includes the whitelist name pattern gcr.io/altostrat-images/.
+C. Add logic to the deployment pipeline to check that all manifests contain only images from gcr.io/altostrat-images.
+D. Add a tag to each image in gcr.io/altostrat-images and check that this tag is present when the image is deployed.
 ```
 
 ### Feedback
+Ans: B 
 
 ### Reference
+* https://cloud.google.com/binary-authorization
+  - https://cloud.google.com/binary-authorization/docs/quickstart
+
+## Q44
+
+```
+Your team has recently deployed an NGINX-based application into Google Kubernetes Engine (GKE)
+ and has exposed it to the public via an HTTP Google Cloud Load Balancer (GCLB) ingress. 
+You want to scale the deployment of the application's frontend using an appropriate Service Level Indicator (SLI). 
+What should you do?
+
+A. Configure the horizontal pod autoscaler to use the average response time from the Liveness and Readiness probes.
+B. Configure the vertical pod autoscaler in GKE and enable the cluster autoscaler to scale the cluster as pods expand.
+C. Install the Stackdriver custom metrics adapter and configure a horizontal pod autoscaler to use the number of requests provided by the GCLB.
+D. Expose the NGINX stats endpoint and configure the horizontal pod autoscaler to use the request metrics exposed by the NGINX deployment.
+```
+
+### Feedback
+A. Configure the horizontal pod autoscaler to use the average response time from the Liveness and Readiness Probes.
+--> using health check as a trigger of scaling is weird. if the response time of the health check is delayed, it may be caused by resources issues such as CPU, memories, and so on. so you should use such values as SLIs.
+
+B. Configure the vertical pod autoscaler in GKE and enable the cluster autoscaler to scale the cluster as pods expand.
+--> it doesn't referred to pod autoscaling.
+
+D. Expose the NGINX stats endpoint and configure the horizontal pod autoscaler to use the request metrics exposed by the NGINX deployment.
+--> if you use request metrics as SLIs, you should use custom metrics as SLIs. it is a little bit redundant.
+
+### Reference
+- https://cloud.google.com/kubernetes-engine/docs/tutorials/autoscaling-metrics#cpu_1
 
 ## Q1
 
