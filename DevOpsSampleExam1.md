@@ -1035,7 +1035,10 @@ DE - synthetic transaction management (STM), Analyze the web proxy logs "only"?
 vs. CE - Create new synthetic clients would be engineering change? 
 
 ```
-Synthetic monitoring, also called synthetic transaction management (STM), uses scripted recordings to simulate the expected path a user would take through an application. This approach allows IT to proactively measure the availability and performance of applications and related infrastructure.
+Synthetic monitoring, also called synthetic transaction management (STM),
+ uses scripted recordings to simulate the expected path a user would take through an application.
+ This approach allows IT to proactively measure the availability
+ and performance of applications and related infrastructure.
 ```
 
 ### Reference
