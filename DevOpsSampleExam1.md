@@ -1043,6 +1043,10 @@ This leaves us with A, C and E - The question is asking for "Need to measure App
 
 Considering high-traffic web application as "Request Driven Services" - Two of the suggested SLI's are Availability and Latency - C & E to me covers Latency
 
+```
+Synthetic monitoring, also called synthetic transaction management (STM), uses scripted recordings to simulate the expected path a user would take through an application. This approach allows IT to proactively measure the availability and performance of applications and related infrastructure.
+```
+
 ### Reference
 - https://cloud.google.com/architecture/adopting-slos?hl=en
 
