@@ -140,7 +140,12 @@ C: Incorrect, we need to "enforce approvals" roles apply in the cluster and Ops 
 A: Incorrect, for me this answer sound well but this does not sound that an answer for a gcp exam and this do not enforce the use of the pipeline.
 D: Correct, they cannot push code to production without approval because their images are not signed.
 
+Agreed with D. The keywords here is "developers or operators". Option A the operators could push images to production without approval (operators could touch the cluster directly and the cluster cannot do any action against them). 
+
+Binary Authorization is a deploy-time security control that ensures only trusted container images are deployed on Google Kubernetes Engine (GKE) or Cloud Run. With Binary Authorization, you can require images to be signed by trusted authorities during the development process and then enforce signature validation when deploying. By enforcing validation, you can gain tighter control over your container environment by ensuring only verified images are integrated into the build-and-release process.
+
 ### Reference
+- https://cloud.google.com/binary-authorization
 
 ## Q51
 
