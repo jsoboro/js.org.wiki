@@ -109,12 +109,18 @@ Ans: A, as profiler works both inside and outside of GCP
 ## Q49
 
 ```
-
+You need to reduce the cost of virtual machines (VM) for your organization. After reviewing different options, you decide to leverage preemptible VM instances.
+Which application is suitable for preemptible VMs?
+A. A scalable in-memory caching system.
+B. The organizationג€™s public-facing website.
+C. A distributed, eventually consistent NoSQL database cluster with sufficient quorum.
+D. A GPU-accelerated video rendering platform that retrieves and stores videos in a storage bucket.
 ```
 
 ### Feedback
-
+Ans: D - external persistent storage
 ### Reference
+- https://cloud.google.com/compute/docs/instances/preemptible
 
 ## Q50
 
@@ -162,12 +168,18 @@ Ans: B
 ## Q53
 
 ```
-
+Your team of Infrastructure DevOps Engineers is growing, and you are starting to use Terraform to manage infrastructure. You need a way to implement code versioning and to share code with other team members. What should you do?
+A. Store the Terraform code in a version-control system. Establish procedures for pushing new versions and merging with the master.
+B. Store the Terraform code in a network shared folder with child folders for each version release. Ensure that everyone works on different files.
+C. Store the Terraform code in a Cloud Storage bucket using object versioning. Give access to the bucket to every team member so they can download the files.
+D. Store the Terraform code in a shared Google Drive folder so it syncs automatically to every team memberג€™s computer. Organize files with a naming convention that identifies each new version.
 ```
 
 ### Feedback
+Ans: A
 
 ### Reference
+- https://www.terraform.io/docs/cloud/guides/recommended-practices/part3.3.html
 
 ## Q54
 
@@ -200,10 +212,15 @@ The stackdriver agent would only provide metrics of resources. I think you need 
 ## Q55
 
 ```
-
+Your organization recently adopted a container-based workflow for application development. Your team develops numerous applications that are deployed continuously through an automated build pipeline to the production environment. A recent security audit alerted your team that the code pushed to production could contain vulnerabilities and that the existing tooling around virtual machine (VM) vulnerabilities no longer applies to the containerized environment. You need to ensure the security and patch level of all code running through the pipeline. What should you do?
+A. Set up Container Analysis to scan and report Common Vulnerabilities and Exposures.
+B. Configure the containers in the build pipeline to always update themselves before release.
+C. Reconfigure the existing operating system vulnerability software to exist inside the container.
+D. Implement static code analysis tooling against the Docker files used to create the containers.
 ```
 
 ### Feedback
+Ans: A
 
 ### Reference
 
@@ -256,12 +273,18 @@ Rollback first is needed to mitigate the impact. Once the is done review can be 
 ## Q58
 
 ```
-
+You are deploying an application that needs to access sensitive information. You need to ensure that this information is encrypted and the risk of exposure is minimal if a breach occurs. What should you do?
+A. Store the encryption keys in Cloud Key Management Service (KMS) and rotate the keys frequently
+B. Inject the secret at the time of instance creation via an encrypted configuration management system.
+C. Integrate the application with a Single sign-on (SSO) system and do not expose secrets to the application.
+D. Leverage a continuous build pipeline that produces multiple versions of the secret for each instance of the application.
 ```
 
 ### Feedback
+Ans: A
 
 ### Reference
+- https://cloud.google.com/security-key-management
 
 ## Q59
 
@@ -376,12 +399,18 @@ Ans: D
 ## Q63
 
 ```
-
+You are working with a government agency that requires you to archive application logs for seven years. You need to configure Stackdriver to export and store the logs while minimizing costs of storage. What should you do?
+A. Create a Cloud Storage bucket and develop your application to send logs directly to the bucket.
+B. Develop an App Engine application that pulls the logs from Stackdriver and saves them in BigQuery.
+C. Create an export in Stackdriver and configure Cloud Pub/Sub to store logs in permanent storage for seven years.
+D. Create a sink in Stackdriver, name it, create a bucket on Cloud Storage for storing archived logs, and then select the bucket as the log export destination.
 ```
 
 ### Feedback
+Ans: D
 
 ### Reference
+- https://cloud.google.com/logging/docs/routing/overview
 
 ## Q64
 
@@ -432,6 +461,7 @@ D. 90 percentile ג€" 250ms th 95 percentile ג€" 400ms th
 Ans: C
 
 Picking an SLO based upon current performance can commit you to unnecessarily strict SLOs. Select slightly lower SLO.
+
 "Don’t pick a target based on current performance"
 
 ### Reference
@@ -531,10 +561,15 @@ U NEED TO ADD LABELS TO INSTANCE FOR COST visibility
 ## Q70
 
 ```
-
+You use Cloud Build to build and deploy your application. You want to securely incorporate database credentials and other application secrets into the build pipeline. You also want to minimize the development effort. What should you do?
+A. Create a Cloud Storage bucket and use the built-in encryption at rest. Store the secrets in the bucket and grant Cloud Build access to the bucket.
+B. Encrypt the secrets and store them in the application repository. Store a decryption key in a separate repository and grant Cloud Build access to the repository.
+C. Use client-side encryption to encrypt the secrets and store them in a Cloud Storage bucket. Store a decryption key in the bucket and grant Cloud Build access to the bucket.
+D. Use Cloud Key Management Service (Cloud KMS) to encrypt the secrets and include them in your Cloud Build deployment configuration. Grant Cloud Build access to the KeyRing.
 ```
 
 ### Feedback
+Ans: D
 
 ### Reference
 
