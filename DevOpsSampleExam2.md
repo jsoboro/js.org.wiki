@@ -129,22 +129,35 @@ Ans: A, as profiler works both inside and outside of GCP
 ## Q51
 
 ```
-
+You support a stateless web-based API that is deployed on a single Compute Engine instance in the europe-west2-a zone. The Service Level Indicator (SLI) for service availability is below the specified Service Level Objective (SLO). A postmortem has revealed that requests to the API regularly time out. The time outs are due to the API having a high number of requests and running out memory. You want to improve service availability. What should you do?
+A. Change the specified SLO to match the measured SLI
+B. Move the service to higher-specification compute instances with more memory
+C. Set up additional service instances in other zones and load balance the traffic between all instances
+D. Set up additional service instances in other zones and use them as a failover in case the primary instance is unavailable
 ```
 
 ### Feedback
+Ans: C
 
 ### Reference
 
 ## Q52
 
 ```
+You are running a real-time gaming application on Compute Engine that has a production and testing environment. Each environment has their own Virtual Private
+Cloud (VPC) network. The application frontend and backend servers are located on different subnets in the environment's VPC. You suspect there is a malicious process communicating intermittently in your production frontend servers. You want to ensure that network traffic is captured for analysis. What should you do?
+A. Enable VPC Flow Logs on the production VPC network frontend and backend subnets only with a sample volume scale of 0.5.
+B. Enable VPC Flow Logs on the production VPC network frontend and backend subnets only with a sample volume scale of 1.0.
+C. Enable VPC Flow Logs on the testing and production VPC network frontend and backend subnets with a volume scale of 0.5. Apply changes in testing before production.
+D. Enable VPC Flow Logs on the testing and production VPC network frontend and backend subnets with a volume scale of 1.0. Apply changes in testing before production.
 
 ```
 
 ### Feedback
+Ans: B
 
 ### Reference
+- https://cloud.google.com/vpc/docs/flow-logs#log-sampling
 
 ## Q53
 
@@ -224,10 +237,18 @@ If you scroll down. - you can find -- "To increase the speed of your build, sele
 ## Q57
 
 ```
+You support a web application that is hosted on Compute Engine. The application provides a booking service for thousands of users. Shortly after the release of a new feature, your monitoring dashboard shows that all users are experiencing latency at login. You want to mitigate the impact of the incident on the users of your service. What should you do first?
+A. Roll back the recent release.
+B. Review the Stackdriver monitoring.
+C. Upsize the virtual machines running the login services.
+D. Deploy a new release to see whether it fixes the problem.
 
 ```
 
 ### Feedback
+Ans: A
+
+Rollback first is needed to mitigate the impact. Once the is done review can be done
 
 ### Reference
 
@@ -336,10 +357,19 @@ A high maximum reduces the number of idle instances more gradually when load lev
 ## Q62
 
 ```
+Your application runs on Google Cloud Platform (GCP). 
+You need to implement Jenkins for deploying application releases to GCP. 
+You want to streamline the release process, lower operational toil, and keep user data secure. 
+What should you do?
 
+A. Implement Jenkins on local workstations.
+B. Implement Jenkins on Kubernetes on-premises.
+C. Implement Jenkins on Google Cloud Functions.
+D. Implement Jenkins on Compute Engine virtual machines.
 ```
 
 ### Feedback
+Ans: D
 
 ### Reference
 
@@ -356,22 +386,56 @@ A high maximum reduces the number of idle instances more gradually when load lev
 ## Q64
 
 ```
-
+You support a trading application written in Python and hosted on App Engine flexible environment. You want to customize the error information being sent to
+Stackdriver Error Reporting. What should you do?
+A. Install the Stackdriver Error Reporting library for Python, and then run your code on a Compute Engine VM.
+B. Install the Stackdriver Error Reporting library for Python, and then run your code on Google Kubernetes Engine.
+C. Install the Stackdriver Error Reporting library for Python, and then run your code on App Engine flexible environment.
+D. Use the Stackdriver Error Reporting API to write errors from your application to ReportedErrorEvent, and then generate log entries with properly formatted error messages in Stackdriver Logging.
 ```
 
 ### Feedback
+Ans: C
+
+"Customization" is key
+
+the question is asking about "You want to customize the error information being sent to
+Stackdriver Error Reporting."
+so you can use the instrumentation libraries available for a number of languages:
+
+you answered wrong, here is what google says, re read the question
+App Engine flexible environment
+App Engine grants the Error Reporting Writer role by default.
+
+The Error Reporting library for Python can be used without needing to explicitly provide credentials.
+
+Error Reporting is automatically enabled for App Engine flexible environment applications. No additional setup is required.
 
 ### Reference
+- https://cloud.google.com/error-reporting/docs/setup/python
+- https://cloud.google.com/error-reporting/docs/setup/app-engine-flexible-environment#examples_using_the_instrumentation_libraries
 
 ## Q65
 
 ```
-
+You need to define Service Level Objectives (SLOs) for a high-traffic multi-region web application. Customers expect the application to always be available and have fast response times. Customers are currently happy with the application performance and availability. Based on current measurement, you observe that the
+90
+percentile of latency is 120ms and the 95
+percentile of latency is 275ms over a 28-day window. What latency SLO would you recommend to the team to th th publish?
+A. 90 percentile ג€" 100ms th 95 percentile ג€" 250ms th
+B. 90 percentile ג€" 120ms th 95 percentile ג€" 275ms th
+C. 90 percentile ג€" 150ms th 95 percentile ג€" 300ms th
+D. 90 percentile ג€" 250ms th 95 percentile ג€" 400ms th
 ```
 
 ### Feedback
+Ans: C
+
+Picking an SLO based upon current performance can commit you to unnecessarily strict SLOs. Select slightly lower SLO.
+"Don’t pick a target based on current performance"
 
 ### Reference
+- https://sre.google/sre-book/service-level-objectives/
 
 ## Q66
 
@@ -425,22 +489,44 @@ The answer is D (enterprise multi-tenancy using GKE, reduce costs and control ac
 ## Q68
 
 ```
-
+Some of your production services are running in Google Kubernetes Engine (GKE) in the eu-west-1 region. Your build system runs in the us-west-1 region. You want to push the container images from your build system to a scalable registry to maximize the bandwidth for transferring the images to the cluster. What should you do?
+A. Push the images to Google Container Registry (GCR) using the gcr.io hostname.
+B. Push the images to Google Container Registry (GCR) using the us.gcr.io hostname.
+C. Push the images to Google Container Registry (GCR) using the eu.gcr.io hostname.
+D. Push the images to a private image registry running on a Compute Engine instance in the eu-west-1 region.
 ```
 
 ### Feedback
+Ans: C
 
+To maximize the bandwidth for transferring the images to the cluster, one needs the the registry to be closer to the production or system where it needs to be deployed. I would go with C, since the production system is in Europe.
+
+It's C - because of GDPR compliance.
+
+Hostname Storage location
+gcr.io Stores images in data centers in the United States
+asia.gcr.io Stores images in data centers in Asia
+eu.gcr.io Stores images in data centers within member states of the European Union
+us.gcr.io Stores images in data centers in the United States
 ### Reference
 
 ## Q69
 
 ```
-
+You manage several production systems that run on Compute Engine in the same Google Cloud Platform (GCP) project. Each system has its own set of dedicated Compute Engine instances. You want to know how must it costs to run each of the systems. What should you do?
+A. In the Google Cloud Platform Console, use the Cost Breakdown section to visualize the costs per system.
+B. Assign all instances a label specific to the system they run. Configure BigQuery billing export and query costs per label.
+C. Enrich all instances with metadata specific to the system they run. Configure Stackdriver Logging to export to BigQuery, and query costs based on the metadata.
+D. Name each virtual machine (VM) after the system it runs. Set up a usage report export to a Cloud Storage bucket. Configure the bucket as a source in BigQuery to query costs based on VM name.
 ```
 
 ### Feedback
+Ans: B
+
+U NEED TO ADD LABELS TO INSTANCE FOR COST visibility
 
 ### Reference
+- https://cloud.google.com/billing/docs/how-to/export-data-bigquery
 
 ## Q70
 
@@ -548,23 +634,49 @@ The question is: "create an availability SLI for the report generation feature."
 ## Q75
 
 ```
-
+You have an application running in Google Kubernetes Engine. The application invokes multiple services per request but responds too slowly. You need to identify which downstream service or services are causing the delay. What should you do?
+A. Analyze VPC flow logs along the path of the request.
+B. Investigate the Liveness and Readiness probes for each service.
+C. Create a Dataflow pipeline to analyze service metrics in real time.
+D. Use a distributed tracing framework such as OpenTelemetry or Stackdriver Trace.
 ```
 
 ### Feedback
+Ans: D, OpenTelemetry 
 
 ### Reference
-
+- https://cloud.google.com/dataflow/docs/guides/using-monitoring-intf
 
 ## Q76
 
 ```
+You are creating and assigning action items in a postmodern for an outage. 
+The outage is over, but you need to address the root causes. 
+You want to ensure that your team handles the action items quickly and efficiently. 
+How should you assign owners and collaborators to action items?
 
+A. Assign one owner for each action item and any necessary collaborators.
+B. Assign multiple owners for each item to guarantee that the team addresses items quickly.
+C. Assign collaborators but no individual owners to the items to keep the postmortem blameless.
+D. Assign the team lead as the owner for all action items because they are in charge of the SRE team.
 ```
 
 ### Feedback
+Ans: A
+
+The fact that the the question STRESSES that the outage is OVER ust give you a clue.
+Check what google SRE book says
+
+Missing ownership
+Declaring official ownership results in accountability, which leads to action. Our example postmortem contains several examples of missing ownership:
+
+The postmortem lists four owners. Ideally, an owner is a single point of contact who is responsible for the postmortem, follow-up, and completion.
+The Action Items section has little or no ownership for its entries. Actions items without clear owners are less likely to be resolved.
+It’s better to have a single owner and multiple collaborators.
 
 ### Reference
+- https://sre.google/sre-book/example-postmortem/
+- https://sre.google/sre-book/postmortem-culture/
 
 ## Q77
 
@@ -612,20 +724,49 @@ Hence Introduction --> Announce Deprecation --> Deprecate --> Best effort suppor
 ## Q78
 
 ```
-
+You are running an application on Compute Engine and collecting logs through Stackdriver. You discover that some personally identifiable information (PII) is leaking into certain log entry fields. You want to prevent these fields from being written in new log entries as quickly as possible. What should you do?
+A. Use the filter-record-transformer Fluentd filter plugin to remove the fields from the log entries in flight.
+B. Use the fluent-plugin-record-reformer Fluentd output plugin to remove the fields from the log entries in flight.
+C. Wait for the application developers to patch the application, and then verify that the log entries are no longer exposing PII.
+D. Stage log entries to Cloud Storage, and then trigger a Cloud Function to remove the fields and write the entries to Stackdriver via the Stackdriver Logging API.
 ```
 
 ### Feedback
+Ans: A
+
+reformer is Fluentd plugin to add or replace fields of a event record, so ans is A
+
+Seems both A and B will work.
+However i will go with A, since it is included in the fluentd core and does not require installing a new plugin
+
+"The filter_record_transformer filter plugin mutates/transforms incoming event streams in a versatile manner. If there is a need to add/delete/modify events, this plugin is the first filter to try.
+It is included in the Fluentd's core."
+
+Yes, its A and not B as fluent-plugin-google-cloud from https://cloud.google.com/logging/docs/agent/logging/configuration#cloud-fluentd-config
+
+
+Besides the list of default logs that the Logging agent streams by default, you can customize the Logging agent to send additional logs to Logging or to adjust agent settings by adding input configurations.
+
+The configuration definitions in these sections apply to the fluent-plugin-google-cloud output plugin only and specify how logs are transformed and ingested into Cloud Logging.
+
+I think A because The fluent-plugin-record-reformer output plugin provides functionality similar to the filter_record_transformer filter plugin, except that it also allows you to modify log tags
 
 ### Reference
+- https://cloud.google.com/logging/docs/agent/logging/configuration#modifying_log_records
+- https://docs.fluentd.org/filter/record_transformer
 
 ## Q79
 
 ```
-
+You support a service that recently had an outage. The outage was caused by a new release that exhausted the service memory resources. You rolled back the release successfully to mitigate the impact on users. You are now in charge of the post-mortem for the outage. You want to follow Site Reliability Engineering practices when developing the post-mortem. What should you do?
+A. Focus on developing new features rather than avoiding the outages from recurring.
+B. Focus on identifying the contributing causes of the incident rather than the individual responsible for the cause.
+C. Plan individual meetings with all the engineers involved. Determine who approved and pushed the new release to production.
+D. Use the Git history to find the related code commit. Prevent the engineer who made that commit from working on production services.
 ```
 
 ### Feedback
+Ans: B
 
 ### Reference
 
@@ -660,12 +801,38 @@ I would go for B+D:
 ## Q81
 
 ```
+You support a service with a well-defined Service Level Objective (SLO). 
+Over the previous 6 months, your service has consistently met its SLO and customer satisfaction has been consistently high. 
+Most of your service's operations tasks are automated and few repetitive tasks occur frequently. 
+You want to optimize the balance between reliability and deployment velocity
+ while following site reliability engineering best practices. 
+What should you do? (Choose two.)
 
+A. Make the service's SLO more strict.
+B. Increase the service's deployment velocity and/or risk.
+C. Shift engineering time to other services that need more reliability.
+D. Get the product team to prioritize reliability work over new features.
+E. Change the implementation of your Service Level Indicators (SLIs) to increase coverage.
 ```
 
 ### Feedback
+BC
+
+
+
+A: wrong – SLO is already well-defined, customer satisfaction is high.
+E: wrong – change SLI means how SLO, which is already well-defined.
+
+CD are valid, but the best option is C because current product is already quite reliable.
+
+A No: SLO is well defined
+B YES: the service met the SLO so you have error budget available for DEPLOY
+C I think NO, you will reduce your team number
+D NO higher reliability is unnecessary (SLO well defined)
+E YES you can modify SLI to extend coverage
 
 ### Reference
+- https://sre.google/workbook/implementing-slos/#slo-decision-matrix
 
 ## Q82
 
