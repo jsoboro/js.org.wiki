@@ -106,7 +106,7 @@ Ans: A, as profiler works both inside and outside of GCP
 
 ### Reference
 
-## Q1
+## Q49
 
 ```
 
@@ -116,7 +116,7 @@ Ans: A, as profiler works both inside and outside of GCP
 
 ### Reference
 
-## Q1
+## Q50
 
 ```
 
@@ -126,7 +126,7 @@ Ans: A, as profiler works both inside and outside of GCP
 
 ### Reference
 
-## Q1
+## Q51
 
 ```
 
@@ -136,7 +136,7 @@ Ans: A, as profiler works both inside and outside of GCP
 
 ### Reference
 
-## Q1
+## Q52
 
 ```
 
@@ -146,7 +146,7 @@ Ans: A, as profiler works both inside and outside of GCP
 
 ### Reference
 
-## Q1
+## Q53
 
 ```
 
@@ -156,17 +156,33 @@ Ans: A, as profiler works both inside and outside of GCP
 
 ### Reference
 
-## Q1
+## Q54
 
 ```
+You are using Stackdriver to monitor applications hosted on Google Cloud Platform (GCP). 
+You recently deployed a new application, but its logs are not appearing on the Stackdriver dashboard.
+You need to troubleshoot the issue. What should you do?
 
+A. Confirm that the Stackdriver agent has been installed in the hosting virtual machine.
+B. Confirm that your account has the proper permissions to use the Stackdriver dashboard.
+C. Confirm that port 25 has been opened in the firewall to allow messages through to Stackdriver.
+D. Confirm that the application is using the required client library and the service account key has proper permissions.
 ```
 
 ### Feedback
+Why do you complicate stuff.
+A is the answer.
+Why not D, because if A is not there D is useless. Question says you are using Stackdriver monitoring, not saying you have an agent installed already. You need the agent to export logs. So first thing you'll always see in the agent is there, and running. Next service account, next client libraries.
+I hope this clears your doubts.
+
+The question mention application logs, not only monitoring metrics, so I think "D" is correct.
+The stackdriver agent would only provide metrics of resources. I think you need to setup logging "client libraries" on the application in order to have the logs, therefore "D". 
 
 ### Reference
+- https://cloud.google.com/logging/docs/agent/logging/troubleshooting#verifying_default_service_account_permission
+- https://cloud.google.com/logging/docs/reference/libraries
 
-## Q1
+## Q55
 
 ```
 
