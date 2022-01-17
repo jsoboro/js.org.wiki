@@ -378,12 +378,23 @@ Error Budget = 100% - SLO.
 ## Q67
 
 ```
+Your company is developing applications that are deployed on Google Kubernetes Engine (GKE). 
+Each team manages a different application. 
+You need to create the development and production environments for each team, while minimizing costs. 
+Different teams should not be able to access other teams' environments.
+What should you do?
 
+A. Create one GCP Project per team. In each project, create a cluster for Development and one for Production. Grant the teams IAM access to their respective clusters.
+B. Create one GCP Project per team. In each project, create a cluster with a Kubernetes namespace for Development and one for Production. Grant the teams IAM access to their respective clusters.
+C. Create a Development and a Production GKE cluster in separate projects. In each cluster, create a Kubernetes namespace per team, and then configure Identity Aware Proxy so that each team can only access its own namespace.
+D. Create a Development and a Production GKE cluster in separate projects. In each cluster, create a Kubernetes namespace per team, and then configure Kubernetes Role-based access control (RBAC) so that each team can only access its own namespace.
 ```
 
 ### Feedback
+The answer is D (enterprise multi-tenancy using GKE, reduce costs and control access by RBAC)
 
 ### Reference
+- https://cloud.google.com/architecture/prep-kubernetes-engine-for-prod#roles_and_groups
 
 ## Q68
 
@@ -462,12 +473,24 @@ AC
 ## Q73
 
 ```
+You are ready to deploy a new feature of a web-based application to production. 
+You want to use Google Kubernetes Engine (GKE) to perform a phased rollout to half of the web server pods.
+What should you do?
 
+A. Use a partitioned rolling update.
+B. Use Node taints with NoExecute.
+C. Use a replica set in the deployment specification.
+D. Use a stateful set with parallel pod management policy.
 ```
 
 ### Feedback
+Ans: A?
+
+partition rollout only works if the workload is stateful.
 
 ### Reference
+- https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/#partitions
+- https://cloud.google.com/kubernetes-engine/docs/how-to/updating-apps#partitioning_a_rollingupdate
 
 ## Q74
 
