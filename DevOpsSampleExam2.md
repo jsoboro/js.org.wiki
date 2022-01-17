@@ -170,6 +170,8 @@ D. Confirm that the application is using the required client library and the ser
 ```
 
 ### Feedback
+A vs D
+
 Why do you complicate stuff.
 A is the answer.
 Why not D, because if A is not there D is useless. Question says you are using Stackdriver monitoring, not saying you have an agent installed already. You need the agent to export logs. So first thing you'll always see in the agent is there, and running. Next service account, next client libraries.
@@ -192,7 +194,34 @@ The stackdriver agent would only provide metrics of resources. I think you need 
 
 ### Reference
 
-## Q1
+## Q56
+
+```
+You use Cloud Build to build your application. 
+You want to reduce the build time while minimizing cost and development effort. 
+What should you do?
+
+A. Use Cloud Storage to cache intermediate artifacts.
+B. Run multiple Jenkins agents to parallelize the build.
+C. Use multiple smaller build steps to minimize execution time.
+D. Use larger Cloud Build virtual machines (VMs) by using the machine-type option.
+```
+
+### Feedback
+Ans A
+
+A vs D
+
+A is not correct . From the Link shared -https://cloud.google.com/build/docs/speeding-up-builds - Cloud Build is to store previous builds and not intermediate. For Intermediate the ask is to use Kaniko.
+
+If you scroll down. - you can find -- "To increase the speed of your build, select a virtual machine with a higher CPU. Requesting a high-CPU machine may increase the startup time of your build as Cloud Build only starts these machines on demand."
+
+### Reference
+- https://cloud.google.com/storage/docs/best-practices
+- https://cloud.google.com/build/docs/speeding-up-builds#caching_directories_with_google_cloud_storage
+- https://cloud.google.com/build/docs/speeding-up-builds
+
+## Q57
 
 ```
 
@@ -202,7 +231,8 @@ The stackdriver agent would only provide metrics of resources. I think you need 
 
 ### Reference
 
-## Q1
+
+## Q58
 
 ```
 
@@ -212,26 +242,38 @@ The stackdriver agent would only provide metrics of resources. I think you need 
 
 ### Reference
 
-
-## Q1
+## Q59
 
 ```
+You encounter a large number of outages in the production systems you support. 
+You receive alerts for all the outages that wake you up at night. 
+The alerts are due to unhealthy systems that are automatically restarted within a minute. 
+You want to set up a process that would prevent staff burnout while following Site Reliability Engineering practices. 
+What should you do?
 
+A. Eliminate unactionable alerts.
+B. Create an incident report for each of the alerts.
+C. Distribute the alerts to engineers in different time zones.
+D. Redefine the related Service Level Objective so that the error budget is not exhausted.
 ```
 
 ### Feedback
+A vs D
+
+I reckon its A, the reason is because it seems like the problem is automatically fixed with an restart of the service after a minute, therefore engineers don't really need to be woken up about these problems. If it failed multiple times or if the restart failed, then the engineer should be woken up
+
+The team may continue to work on non-reliability features if:
+The outage was caused by a company-wide networking problem.
+The outage was caused by a service maintained by another team, who have themselves frozen releases to address their reliability issues.
+The error budget was consumed by users out of scope for the SLO (e.g., load tests or penetration testers).
+Miscategorized errors consume budget even though no users were impacted.
+
+answer is c. it follows google SRE and prevents staff burnout. 
 
 ### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
+- https://sre.google/workbook/error-budget-policy/
+- https://www.atlassian.com/incident-management/kpis/error-budget
+- https://sre.google/workbook/team-lifecycles/
 
 ## Q1
 
