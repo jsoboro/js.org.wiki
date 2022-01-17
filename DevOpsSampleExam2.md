@@ -606,12 +606,30 @@ Hence Introduction --> Announce Deprecation --> Deprecate --> Best effort suppor
 ## Q80
 
 ```
+You support a user-facing web application. 
+When analyzing the application's error budget over the previous six months,
+ you notice that the application has never consumed more than 5% of its error budget in any given time window. 
+You hold a Service Level Objective (SLO) review with business stakeholders and confirm that the SLO is set appropriately. 
+You want your application's SLO to more closely reflect its observed reliability. 
+What steps can you take to further that goal while balancing velocity, reliability, and business needs? (Choose two.)
 
+A. Add more serving capacity to all of your application's zones.
+B. Have more frequent or potentially risky application releases.
+C. Tighten the SLO match the application's observed reliability.
+D. Implement and measure additional Service Level Indicators (SLIs) for the application.
+E. Announce planned downtime to consume more error budget, and ensure that users are not depending on a tighter SLO.
 ```
 
 ### Feedback
+I would go for B+D:
+-A: no, there's no reason to add capacity if we are barely scratching error budget;
+-B: everything seems fine, so it's ok to dare with more innovative/risky releases;
+-C: no, stakeholders said SLO is ok;
+-D: adding additional SLIs (and so SLOs) might be a way to reflect observer reliability more closely;
+-E: put the servers down for no reason is a no-no.
 
 ### Reference
+- https://cloud.google.com/blog/products/management-tools/sre-error-budgets-and-maintenance-windows
 
 ## Q81
 
