@@ -275,7 +275,29 @@ answer is c. it follows google SRE and prevents staff burnout.
 - https://www.atlassian.com/incident-management/kpis/error-budget
 - https://sre.google/workbook/team-lifecycles/
 
-## Q1
+## Q60
+
+```
+You have migrated an e-commerce application to Google Cloud Platform (GCP). 
+You want to prepare the application for the upcoming busy season. 
+What should you do first to prepare for the busy season?
+
+A. Load teat the application to profile its performance for scaling.
+B. Enable AutoScaling on the production clusters, in case there is growth.
+C. Pre-provision double the compute power used last season, expecting growth.
+D. Create a runbook on inflating the disaster recovery (DR) environment if there is growth.
+```
+
+### Feedback
+The objective of the preparation stage is to test the system's ability to scale for peak user traffic and to document the results. Completing the preparation stage results in architecture refinement to handle peak traffic more efficiently and increase system reliability. This stage also yields procedures for operations and support that help streamline processes for handling the peak event and any issues that might occur. Consider this stage as practice for the peak event from a system and operations perspective.
+
+A is exactly what mentioned above.
+B is the step after the preparation stage.
+
+### Reference
+- https://cloud.google.com/architecture/black-friday-production-readiness#preparation_stage
+
+## Q61
 
 ```
 
@@ -285,18 +307,7 @@ answer is c. it follows google SRE and prevents staff burnout.
 
 ### Reference
 
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
+## Q62
 
 ```
 
@@ -306,7 +317,7 @@ answer is c. it follows google SRE and prevents staff burnout.
 
 ### Reference
 
-## Q1
+## Q63
 
 ```
 
@@ -316,7 +327,7 @@ answer is c. it follows google SRE and prevents staff burnout.
 
 ### Reference
 
-## Q1
+## Q64
 
 ```
 
@@ -326,7 +337,7 @@ answer is c. it follows google SRE and prevents staff burnout.
 
 ### Reference
 
-## Q1
+## Q65
 
 ```
 
@@ -336,7 +347,35 @@ answer is c. it follows google SRE and prevents staff burnout.
 
 ### Reference
 
-## Q1
+## Q66
+
+```
+You support a large service with a well-defined Service Level Objective (SLO). 
+The development team deploys new releases of the service multiple times a week.
+If a major incident causes the service to miss its SLO,
+ you want the development team to shift its focus from working on features to improving service reliability.
+What should you do before a major incident occurs?
+
+A. Develop an appropriate error budget policy in cooperation with all service stakeholders.
+B. Negotiate with the product team to always prioritize service reliability over releasing new features.
+C. Negotiate with the development team to reduce the release frequency to no more than once a week.
+D. Add a plugin to your Jenkins pipeline that prevents new releases whenever your service is out of SLO.
+```
+
+### Feedback
+Ans: A
+
+Reason : Incident has not occurred yet, even when development team is already pushing new features multiple times a week.
+The option A says, to define an error budget "policy", not to define error budget(It is already present). Just simple means to bring in all stakeholders, and decide how to consume the error budget effectively that could bring balance between feature deployment and reliability.
+
+Error Budget Definition: A "Quantitative" measurement shared between SRE & product teams to balance innovation and stability. Hence first step is defining this "quantitative" error budget(Answer A). Only when there is risk of exceeding error budget then negotiate with product team (stakeholder) to prioritize reliability over features (option B)
+
+Error Budget = 100% - SLO.
+
+### Reference
+- https://sre.google/sre-book/embracing-risk/#xref_risk-management_unreliability-budgets
+
+## Q67
 
 ```
 
@@ -346,7 +385,7 @@ answer is c. it follows google SRE and prevents staff burnout.
 
 ### Reference
 
-## Q1
+## Q68
 
 ```
 
@@ -356,7 +395,7 @@ answer is c. it follows google SRE and prevents staff burnout.
 
 ### Reference
 
-## Q1
+## Q69
 
 ```
 
@@ -366,7 +405,7 @@ answer is c. it follows google SRE and prevents staff burnout.
 
 ### Reference
 
-## Q1
+## Q70
 
 ```
 
@@ -376,20 +415,19 @@ answer is c. it follows google SRE and prevents staff burnout.
 
 ### Reference
 
-## Q1
+## Q71
 
 ```
+You support a popular mobile game application deployed on Google Kubernetes Engine (GKE) across several Google Cloud regions. 
+Each region has multiple Kubernetes clusters. 
+You receive a report that none of the users in a specific region can connect to the application. 
+You want to resolve the incident while following Site Reliability Engineering practices. 
+What should you do first?
 
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
+A. Reroute the user traffic from the affected region to other regions that donג€™t report issues.
+B. Use Stackdriver Monitoring to check for a spike in CPU or memory usage for the affected region.
+C. Add an extra node pool that consists of high memory and high CPU machine type instances to the cluster.
+D. Use Stackdriver Logging to filter on the clusters in the affected region, and inspect error messages in the logs.
 ```
 
 ### Feedback
