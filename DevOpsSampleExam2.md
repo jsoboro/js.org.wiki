@@ -424,614 +424,42 @@ You receive a report that none of the users in a specific region can connect to 
 You want to resolve the incident while following Site Reliability Engineering practices. 
 What should you do first?
 
-A. Reroute the user traffic from the affected region to other regions that donג€™t report issues.
+A. Reroute the user traffic from the affected region to other regions that don't report issues.
 B. Use Stackdriver Monitoring to check for a spike in CPU or memory usage for the affected region.
 C. Add an extra node pool that consists of high memory and high CPU machine type instances to the cluster.
 D. Use Stackdriver Logging to filter on the clusters in the affected region, and inspect error messages in the logs.
 ```
 
 ### Feedback
+Ans: A
 
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
+Issue is that one region is not serving requests. 
+First thing to resolve is make the application responsive to users as soon as possible affected by this issue. 
+Look into the error logs later.
 
 ### Reference
 
-## Q1
+## Q72
 
 ```
+You are writing a postmortem for an incident that severely affected users. 
+You want to prevent similar incidents in the future. 
+Which two of the following sections should you include in the postmortem? (Choose two.)
 
+A. An explanation of the root cause of the incident.
+B. A list of employees responsible for causing the incident
+C. A list of action items to prevent a recurrence of the incident
+D. Your opinion of the incident's severity compared to past incidents
+E. Copies of the design documents for all the services impacted by the incident
 ```
 
 ### Feedback
+AC
 
 ### Reference
+- https://cloud.google.com/blog/products/gcp/fearless-shared-postmortems-cre-life-lessons
 
-## Q1
+## Q73
 
 ```
 
@@ -1040,29 +468,35 @@ D. Use Stackdriver Logging to filter on the clusters in the affected region, and
 ### Feedback
 
 ### Reference
-
 
-## Q1
+## Q74
 
 ```
+You are responsible for the reliability of a high-volume enterprise application. 
+A large number of users report that an important subset of the application's functionality
+ `" a data intensive reporting feature `" is consistently failing with an HTTP 500 error. 
+When you investigate your application's dashboards,
+ you notice a strong correlation between the failures and a metric
+ that represents the size of an internal queue used for generating reports. 
+You trace the failures to a reporting backend that is experiencing high I/O wait times. 
+You quickly fix the issue by resizing the backend's persistent disk (PD). 
+How you need to create an availability Service Level Indicator (SLI) for the report generation feature. 
+How would you define it?
 
+A. As the I/O wait times aggregated across all report generation backends
+B. As the proportion of report generation requests that result in a successful response
+C. As the application's report generation queue size compared to a known-good threshold
+D. As the reporting backend PD throughout capacity compared to a known-good threshold
 ```
 
 ### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
+Ans: B
 
-### Feedback
+The question is: "create an availability SLI for the report generation feature." => availability.
 
 ### Reference
 
-## Q1
+## Q75
 
 ```
 
@@ -1073,7 +507,7 @@ D. Use Stackdriver Logging to filter on the clusters in the affected region, and
 ### Reference
 
 
-## Q1
+## Q76
 
 ```
 
@@ -1083,27 +517,50 @@ D. Use Stackdriver Logging to filter on the clusters in the affected region, and
 
 ### Reference
 
-## Q1
+## Q77
 
 ```
+Your development team has created a new version of their service's API. 
+You need to deploy the new versions of the API with the least disruption
+ to third-party developers and end users of third-party installed applications. 
+What should you do?
 
+A. Introduce the new version of the API. 
+Announce deprecation of the old version of the API. 
+Deprecate the old version of the API. 
+Contact remaining users of the old API. 
+Provide best effort support to users of the old API. 
+Turn down the old version of the API.
+B. Announce deprecation of the old version of the API. 
+Introduce the new version of the API. 
+Contact remaining users on the old API. 
+Deprecate the old version of the API. 
+Turn down the old version of the API. 
+Provide best effort support to users of the old API.
+C. Announce deprecation of the old version of the API. 
+Contact remaining users on the old API. 
+Introduce the new version of the API. 
+Deprecate the old version of the API. 
+Provide best effort support to users of the old API. 
+Turn down the old version of the API.
+D. Introduce the new version of the API. 
+Contact remaining users of the old API. 
+Announce deprecation of the old version of the API. 
+Deprecate the old version of the API. 
+Turn down the old version of the API. 
+Provide best effort support to users of the old API.
 ```
 
 ### Feedback
-
-### Reference
-
-## Q1
-
-```
-
-```
+Ans: A
 
-### Feedback
+"A" makes more sense. "Deprecated" = function still works but not supported or recommended.
+Hence Introduction --> Announce Deprecation --> Deprecate --> Best effort support --> Turn OFF ...makes perfect sense
 
 ### Reference
+- https://httptoolkit.tech/blog/how-to-turn-off-your-old-apis/
 
-## Q1
+## Q78
 
 ```
 
@@ -1113,7 +570,7 @@ D. Use Stackdriver Logging to filter on the clusters in the affected region, and
 
 ### Reference
 
-## Q1
+## Q79
 
 ```
 
@@ -1123,7 +580,7 @@ D. Use Stackdriver Logging to filter on the clusters in the affected region, and
 
 ### Reference
 
-## Q1
+## Q80
 
 ```
 
@@ -1133,7 +590,7 @@ D. Use Stackdriver Logging to filter on the clusters in the affected region, and
 
 ### Reference
 
-## Q1
+## Q81
 
 ```
 
@@ -1143,7 +600,7 @@ D. Use Stackdriver Logging to filter on the clusters in the affected region, and
 
 ### Reference
 
-## Q1
+## Q82
 
 ```
 
@@ -1153,7 +610,7 @@ D. Use Stackdriver Logging to filter on the clusters in the affected region, and
 
 ### Reference
 
-## Q1
+## Q83
 
 ```
 
@@ -1163,7 +620,7 @@ D. Use Stackdriver Logging to filter on the clusters in the affected region, and
 
 ### Reference
 
-## Q1
+## Q84
 
 ```
 
@@ -1173,7 +630,7 @@ D. Use Stackdriver Logging to filter on the clusters in the affected region, and
 
 ### Reference
 
-## Q1
+## Q85
 
 ```
 
@@ -1193,7 +650,6 @@ D. Use Stackdriver Logging to filter on the clusters in the affected region, and
 
 ### Reference
 
-
 ## Q1
 
 ```
@@ -1203,16 +659,7 @@ D. Use Stackdriver Logging to filter on the clusters in the affected region, and
 ### Feedback
 
 ### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
 
-### Reference
 
 ## Q1
 
@@ -1224,7 +671,6 @@ D. Use Stackdriver Logging to filter on the clusters in the affected region, and
 
 ### Reference
 
-
 ## Q1
 
 ```
@@ -1244,16 +690,7 @@ D. Use Stackdriver Logging to filter on the clusters in the affected region, and
 ### Feedback
 
 ### Reference
-
-## Q1
-
-```
-
-```
-
-### Feedback
 
-### Reference
 
 ## Q1
 
@@ -1285,15 +722,6 @@ D. Use Stackdriver Logging to filter on the clusters in the affected region, and
 
 ### Reference
 
-## Q1
-
-```
-
-```
-
-### Feedback
-
-### Reference
 
 ## Q1
 
