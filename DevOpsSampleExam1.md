@@ -181,7 +181,9 @@ In this way, you control for version and configuration only, and you reduce fact
 
 ```
 You support a high-traffic web application and want to ensure that the home page loads in a timely manner. 
-As a first step, you decide to implement a Service Level Indicator (SLI) to represent home page request latency with an acceptable page load time set to 100 ms. What is the Google-recommended way of calculating this SLI?
+As a first step, you decide to implement a Service Level Indicator (SLI)
+ to represent home page request latency with an acceptable page load time set to 100 ms. 
+What is the Google-recommended way of calculating this SLI?
 
 A. Bucketize the request latencies into ranges, and then compute the percentile at 100 ms.
 B. Bucketize the request latencies into ranges, and then compute the median and 90th percentiles.
@@ -236,7 +238,7 @@ histogram_quantile(0.99, rate(http_request_duration_seconds_bucket[7d]))
 ## Q9
 
 ```
-You deploy a new release of an internal application during a weekend maintenance window when there is minimal user tragic. 
+You deploy a new release of an internal application during a weekend maintenance window when there is minimal user traffic. 
 After the window ends, you learn that one of the new features isn't working as expected in the production environment. 
 After an extended outage, you roll back the new release and deploy a fix.
 You want to modify your release process to reduce the mean time to recovery so you can avoid extended outages in the future. 
@@ -310,7 +312,7 @@ Costs associated with a load balancer are charged to the project containing the 
 Because of these benefits, container-native load balancing is the recommended solution for load balancing through Ingress. When NEGs are used with GKE Ingress, the Ingress controller facilitates the creation of all aspects of the L7 load balancer. This includes creating the virtual IP address, forwarding rules, health checks, firewall rules, and more.
 
 Ans is C.
-Private cluster has only private IP assigned to nodes. As this is backend service public IPs are not required. Public IPs are are chargable.
+Private cluster has only private IP assigned to nodes. As this is backend service public IPs are not required. Public IPs are chargable.
 https://cloud.google.com/architecture/prep-kubernetes-engine-for-prod#private_clusters
 D is not correct. Ingress traffic is not charged. Hence will not help in network cost saving.
 
