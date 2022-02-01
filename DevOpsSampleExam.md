@@ -35,12 +35,16 @@ The keyword is "make several requests to dependent app". So you need trace for i
 You created a Stackdriver chart for CPU utilization in a dashboard within your workspace project. 
 You want to share the chart with your Site Reliability Engineering (SRE) team only. 
 You want to ensure you follow the principle of least privilege. What should you do?
+```
 
 A. Share the workspace Project ID with the SRE team. Assign the SRE team the Monitoring Viewer IAM role in the workspace project.
+
 B. Share the workspace Project ID with the SRE team. Assign the SRE team the Dashboard Viewer IAM role in the workspace project.
-C. Click <Share chart by URL> and provide the URL to the SRE team. Assign the SRE team the Monitoring Viewer IAM role in the workspace project.
+
+**C. Click <Share chart by URL> and provide the URL to the SRE team. Assign the SRE team the Monitoring Viewer IAM role in the workspace project.**
+
 D. Click <Share chart by URL> and provide the URL to the SRE team. Assign the SRE team the Dashboard Viewer IAM role in the workspace project.
-```
+
 
 ### Feedback
 This question is kind of weird because the role is: roles/monitoring.dashboardViewer "Monitoring Dashboard Configuration Viewer" but monitoring viewer its too much access so I tested in console. Dashboard Viewer Provides read-only access to get and list information about all monitoring data and configurations. 
@@ -56,12 +60,16 @@ With Dashboard Viewer I would´nt be allowed to see the chart URL, while with mo
 Your organization wants to implement Site Reliability Engineering (SRE) culture and principles. 
 Recently, a service that you support had a limited outage. 
 A manager on another team asks you to provide a formal explanation of what happened so they can action remediations. What should you do?
+```
 
 A. Develop a postmortem that includes the root causes, resolution, lessons learned, and a prioritized list of action items. Share it with the manager only.
-B. Develop a postmortem that includes the root causes, resolution, lessons learned, and a prioritized list of action items. Share it on the engineering organization's document portal.
+
+**B. Develop a postmortem that includes the root causes, resolution, lessons learned, and a prioritized list of action items. Share it on the engineering organization's document portal.**
+
 C. Develop a postmortem that includes the root causes, resolution, lessons learned, the list of people responsible, and a list of action items for each person. Share it with the manager only.
+
 D. Develop a postmortem that includes the root causes, resolution, lessons learned, the list of people responsible, and a list of action items for each person. Share it on the engineering organization's document portal.
-```
+
 
 ### Feedback
 B it could be based on this: In order to maintain a healthy postmortem culture within an organization, it’s important to share postmortems as widely as possible. Also based on blameless postmortem culture.
@@ -76,12 +84,15 @@ You are bringing a new containerized application required by your company into p
 This application is written by a third party and cannot be modified or reconfigured. 
 The application writes its log information to /var/log/app_messages.log, and you want to send these log entries to Stackdriver Logging. 
 What should you do?
+```
 
 A. Use the default Stackdriver Kubernetes Engine Monitoring agent configuration.
-B. Deploy a Fluentd daemonset to GKE. Then create a customized input and output configuration to tail the log file in the application's pods and write to Stackdriver Logging.
+
+**B. Deploy a Fluentd daemonset to GKE. Then create a customized input and output configuration to tail the log file in the application's pods and write to Stackdriver Logging.**
+
 C. Install Kubernetes on Google Compute Engine (GCE) and redeploy your applications. Then customize the built-in Stackdriver Logging configuration to tail the log file in the application's pods and write to Stackdriver Logging.
+
 D. Write a script to tail the log file within the pod and write entries to standard output. Run the script as a sidecar container with the application's pod. Configure a shared volume between the containers to allow the script to have read access to /var/log in the application container.
-```
 
 ### Feedback
 Besides the list of default logs that the Logging agent streams by default, you can customize the Logging agent to send additional logs to Logging or to adjust agent settings by adding input configurations.
@@ -105,12 +116,16 @@ The VM has the cloud-platform scope. The application is logging information via 
 You want to use Stackdriver Logging in the Google Cloud Platform Console to visualize the logs. 
 You notice that syslog is not showing up in the "All logs" dropdown list of the Logs Viewer. 
 What is the first thing you should do?
+```
 
 A. Look for the agent's test log entry in the Logs Viewer.
+
 B. Install the most recent version of the Stackdriver agent.
+
 C. Verify the VM service account access scope includes the monitoring.write scope.
-D. SSH to the VM and execute the following commands on your VM: ps ax | grep fluentd.
-```
+
+**D. SSH to the VM and execute the following commands on your VM: ps ax | grep fluentd.**
+
 
 ### Feedback
 When an instance is created, we can specify which service account the instance uses when calling Google Cloud APIs. The instance is automatically configured with access scope and one such access scope is monitoring.write (Link : https://cloud.google.com/compute/docs/access/service- read is to publish metric data and logging.write is to write compute engine logs.
@@ -128,12 +143,16 @@ Also if you refer to Google Groups link provided as the answer, you will see tha
 You use a multiple step Cloud Build pipeline to build and deploy your application to Google Kubernetes Engine (GKE). 
 You want to integrate with a third-party monitoring platform by performing a HTTP POST of the build information to a webhook. 
 You want to minimize the development effort. What should you do?
+```
 
 A. Add logic to each Cloud Build step to HTTP POST the build information to a webhook.
+
 B. Add a new step at the end of the pipeline in Cloud Build to HTTP POST the build information to a webhook.
+
 C. Use Stackdriver Logging to create a logs-based metric from the Cloud Build logs. Create an Alert with a Webhook notification type.
-D. Create a Cloud Pub/Sub push subscription to the Cloud Build cloud-builds PubSub topic to HTTP POST the build information to a webhook.
-```
+
+**D. Create a Cloud Pub/Sub push subscription to the Cloud Build cloud-builds PubSub topic to HTTP POST the build information to a webhook.**
+
 
 ### Feedback
 Ans: D Pub/Sub
@@ -156,12 +175,15 @@ You use Spinnaker to deploy your application and have created a canary deploymen
 Your application has an in-memory cache that loads objects at start time. 
 You want to automate the comparison of the canary version against the production version. 
 How should you configure the canary analysis?
-
-A. Compare the canary with a new deployment of the current production version.
-B. Compare the canary with a new deployment of the previous production version.
-C. Compare the canary with the existing deployment of the current production version.
-D. Compare the canary with the average performance of a sliding window of previous production versions.
 ```
+
+**A. Compare the canary with a new deployment of the current production version.**
+
+B. Compare the canary with a new deployment of the previous production version.
+
+C. Compare the canary with the existing deployment of the current production version.
+
+D. Compare the canary with the average performance of a sliding window of previous production versions.
 
 ### Feedback
 Ans A
@@ -187,12 +209,16 @@ You support a high-traffic web application and want to ensure that the home page
 As a first step, you decide to implement a Service Level Indicator (SLI)
  to represent home page request latency with an acceptable page load time set to 100 ms. 
 What is the Google-recommended way of calculating this SLI?
+```
 
 A. Bucketize the request latencies into ranges, and then compute the percentile at 100 ms.
-B. Bucketize the request latencies into ranges, and then compute the median and 90th percentiles.
+
+**B. Bucketize the request latencies into ranges, and then compute the median and 90th percentiles.**
+
 C. Count the number of home page requests that load in under 100 ms, and then divide by the total number of home page requests.
+
 D. Count the number of home page request that load in under 100 ms, and then divide by the total number of all web application requests.
-```
+
 
 ### Feedback
 C (SLI = good events/valid events X 100)
@@ -246,13 +272,18 @@ After the window ends, you learn that one of the new features isn't working as e
 After an extended outage, you roll back the new release and deploy a fix.
 You want to modify your release process to reduce the mean time to recovery so you can avoid extended outages in the future. 
 What should you do? (Choose two.)
+```
 
 A. Before merging new code, require 2 different peers to review the code changes.
-B. Adopt the blue/green deployment strategy when releasing new code via a CD server.
+
+**B. Adopt the blue/green deployment strategy when releasing new code via a CD server.**
+
 C. Integrate a code linting tool to validate coding standards before any code is accepted into the repository.
+
 D. Require developers to run automated integration tests on their local development environments before release.
-E. Configure a CI server. Add a suite of unit tests to your code and have your CI server run them on commit and verify any changes. 
-```
+
+**E. Configure a CI server. Add a suite of unit tests to your code and have your CI server run them on commit and verify any changes. **
+
 
 ### Feedback
 A: No, More peers to review dont automate anything
@@ -272,17 +303,21 @@ You have a pool of application servers running on Compute Engine.
 You need to provide a secure solution that requires the least amount of configuration 
  and allows developers to easily access application logs for troubleshooting. 
 How would you implement the solution on GCP?
+```
 
-A. - Deploy the Stackdriver logging agent to the application servers. 
-- Give the developers the IAM Logs Viewer role to access Stackdriver and view logs.
+**A. - Deploy the Stackdriver logging agent to the application servers. **
+**- Give the developers the IAM Logs Viewer role to access Stackdriver and view logs.**
+
 B. - Deploy the Stackdriver logging agent to the application servers. 
 - Give the developers the IAM Logs Private Logs Viewer role to access Stackdriver and view logs.
+
 C. - Deploy the Stackdriver monitoring agent to the application servers. 
 - Give the developers the IAM Monitoring Viewer role to access Stackdriver and view metrics.
+
 D. - Install the gsutil command line tool on your application servers. 
 - Write a script using gsutil to upload your application log to a Cloud Storage bucket, and then schedule it to run via cron every 5 minutes. 
 - Give the developers the IAM Object Viewer access to view the logs in the specified bucket.
-```
+
 
 ### Feedback
 A
@@ -296,12 +331,16 @@ roles/logging.viewer (Logs Viewer) gives you read-only access to all features of
 You support the backend of a mobile phone game that runs on a Google Kubernetes Engine (GKE) cluster. 
 The application is serving HTTP requests from users.
 You need to implement a solution that will reduce the network cost. What should you do?
+```
 
 A. Configure the VPC as a Shared VPC Host project.
+
 B. Configure your network services on the Standard Tier.
+
 C. Configure your Kubernetes cluster as a Private Cluster.
-D. Configure a Google Cloud HTTP Load Balancer as Ingress.
-```
+
+**D. Configure a Google Cloud HTTP Load Balancer as Ingress.**
+
 
 ### Feedback
 Ans is D
@@ -334,12 +373,17 @@ You encountered a major service outage that affected all users of the service fo
 After several hours of incident management, the service returned to normal, and user access was restored. 
 You need to provide an incident summary to relevant stakeholders following the Site Reliability Engineering recommended practices. 
 What should you do first?
+```
 
 A. Call individual stakeholders to explain what happened.
-B. Develop a post-mortem to be distributed to stakeholders.
+
+**B. Develop a post-mortem to be distributed to stakeholders.**
+
 C. Send the Incident State Document to all the stakeholders.
+
 D. Require the engineer responsible to write an apology email to all stakeholders.
-```
+
+
 
 ### Feedback
 A: No
@@ -363,12 +407,17 @@ You currently consume about 30% of your total deployed CPU capacity,
  and you require resilience against the failure of a zone. 
 You want to ensure that your users experience minimal negative impact as a result of this growth or as a result of zone failure,
  while avoiding unnecessary costs. How should you prepare to handle the predicted growth?
-
-A. Verify the maximum node pool size, enable a horizontal pod autoscaler, and then perform a load test to verify your expected resource needs.
-B. Because you are deployed on GKE and are using a cluster autoscaler, your GKE cluster will scale automatically, regardless of growth rate.
-C. Because you are at only 30% utilization, you have significant headroom and you won't need to add any additional capacity for this rate of growth.
-D. Proactively add 60% more node capacity to account for six months of 10% growth rate, and then perform a load test to make sure you have enough capacity.
 ```
+
+**A. Verify the maximum node pool size, enable a horizontal pod autoscaler, and then perform a load test to verify your expected resource needs.**
+
+B. Because you are deployed on GKE and are using a cluster autoscaler, your GKE cluster will scale automatically, regardless of growth rate.
+
+C. Because you are at only 30% utilization, you have significant headroom and you won't need to add any additional capacity for this rate of growth.
+
+D. Proactively add 60% more node capacity to account for six months of 10% growth rate, and then perform a load test to make sure you have enough 
+capacity.
+
 
 ### Feedback
 A: Correct. The Horizontal Pod Autoscaler changes the shape of your Kubernetes workload by automatically increasing or decreasing the number of Pods in response to the workload's CPU or memory consumption
@@ -386,12 +435,16 @@ Your application images are built and pushed to Google Container Registry (GCR).
 You want to build an automated pipeline that deploys the application
  when the image is updated while minimizing the development effort. 
 What should you do?
+```
 
 A. Use Cloud Build to trigger a Spinnaker pipeline.
-B. Use Cloud Pub/Sub to trigger a Spinnaker pipeline.
+
+**B. Use Cloud Pub/Sub to trigger a Spinnaker pipeline.**
+
 C. Use a custom builder in Cloud Build to trigger Jenkins pipeline.
+
 D. Use Cloud Pub/Sub to trigger a custom deployment service running in Google Kubernetes Engine (GKE).
-```
+
 
 ### Feedback
 B, the pub/sub can trigger any deployment tool(spinnaker, cloud Run etc), but in platform native approach is to use spinnnaker.
@@ -415,12 +468,17 @@ You catalog the following information for each risk:
 The chat feature requires a new database system that takes twice as long to successfully fail over between zones. 
 You want to account for the risk of the new database failing in one zone. 
 What would be the values for the risk of database failover with the new system?
+```
 
 A. MTTD: 5 MTTR: 10 MTBF: 90 Impact: 33%
-B. MTTD: 5 MTTR: 20 MTBF: 90 Impact: 33%
+
+**B. MTTD: 5 MTTR: 20 MTBF: 90 Impact: 33%**
+
 C. MTTD: 5 MTTR: 10 MTBF: 90 Impact: 50%
+
 D. MTTD: 5 MTTR: 20 MTBF: 90 Impact: 50%
-```
+
+
 
 ### Feedback
 Ans B
@@ -435,12 +493,16 @@ Ans B
 You are managing the production deployment to a set of Google Kubernetes Engine (GKE) clusters. 
 You want to make sure only images which are successfully built by your trusted CI/CD pipeline are deployed to production. 
 What should you do?
+```
 
 A. Enable Cloud Security Scanner on the clusters.
+
 B. Enable Vulnerability Analysis on the Container Registry.
+
 C. Set up the Kubernetes Engine clusters as private clusters.
-D. Set up the Kubernetes Engine clusters with Binary Authorization.
-```
+
+**D. Set up the Kubernetes Engine clusters with Binary Authorization.**
+
 
 ### Feedback
 Ans D
@@ -457,12 +519,16 @@ You support an e-commerce application that runs on a large Google Kubernetes Eng
  deployed on-premises and on Google Cloud Platform. 
 The application consists of microservices that run in containers. 
 You want to identify containers that are using the most CPU and memory. What should you do?
+```
 
 A. Use Stackdriver Kubernetes Engine Monitoring.
+
 B. Use Prometheus to collect and aggregate logs per container, and then analyze the results in Grafana.
+
 C. Use the Stackdriver Monitoring API to create custom metrics, and then organize your containers using groups.
+
 D. Use Stackdriver Logging to export application logs to BigQuery, aggregate logs per container, and then analyze CPU and memory consumption.
-```
+
 
 ### Feedback
 Google highly recommends Google Logging and monitoring when running workloads only on GKE on-prem and GKE. For applications with component running on GKE on-prem and traditional on-premises infrastructure, other monitoring and logging solutions for an end-to-end view of application can be considered
