@@ -521,7 +521,7 @@ The application consists of microservices that run in containers.
 You want to identify containers that are using the most CPU and memory. What should you do?
 ```
 
-A. Use Stackdriver Kubernetes Engine Monitoring.
+**A. Use Stackdriver Kubernetes Engine Monitoring.**
 
 B. Use Prometheus to collect and aggregate logs per container, and then analyze the results in Grafana.
 
@@ -555,12 +555,16 @@ Testers use the production environment for load testing, which often slows the p
 You need to redesign the environment to reduce the number of bugs and outages in production
  and to enable testers to load test new features. 
 What should you do?
+```
 
 A. Create an automated testing script in production to detect failures as soon as they occur.
+
 B. Create a development environment with smaller server capacity and give access only to developers and testers.
+
 C. Secure the production environment to ensure that developers can't change it and set up one controlled update per year.
-D. Create a development environment for writing code and a test environment for configurations, experiments, and load testing.
-```
+
+**D. Create a development environment for writing code and a test environment for configurations, experiments, and load testing.**
+
 
 ### Feedback
 Having a separate environment is a best practice. Answer is D.
@@ -574,12 +578,16 @@ You support an application running on App Engine.
 The application is used globally and accessed from various device types. 
 You want to know the number of connections. 
 You are using Stackdriver Monitoring for App Engine. What metric should you use?
-
-A. flex/connections/current
-B. tcp_ssl_proxy/new_connections
-C. tcp_ssl_proxy/open_connections
-D. flex/instance/connections/current
 ```
+
+**A. flex/connections/current**
+
+B. tcp_ssl_proxy/new_connections
+
+C. tcp_ssl_proxy/open_connections
+
+D. flex/instance/connections/current
+
 
 ### Feedback
 A: Metric for App engine & for version
@@ -604,12 +612,17 @@ After an update to the application, users report errors showing database timeout
 The number of concurrent active users remained stable. 
 You need to find the most probable cause of the database timeout. 
 What should you do?
+```
 
 A. Check the serial port logs of the Compute Engine instance.
-B. Use Stackdriver Profiler to visualize the resources utilization throughout the application.
+
+**B. Use Stackdriver Profiler to visualize the resources utilization throughout the application.**
+
 C. Determine whether there is an increased number of connections to the Cloud SQL instance.
+
 D. Use Cloud Security Scanner to see whether your Cloud SQL is under a Distributed Denial of Service (DDoS) attack.
-```
+
+
 
 ### Feedback
 Ans B
@@ -623,13 +636,17 @@ Because timeout happened after app update, this is likely related to the app its
 ```
 Your application images are built using Cloud Build and pushed to Google Container Registry (GCR). 
 You want to be able to specify a particular version of your application for deployment based on the release version tagged in source control. 
-What should you do when you push the image?
+What should you do when you push the image? 
+```
 
 A. Reference the image digest in the source control tag.
+
 B. Supply the source control tag as a parameter within the image name.
-C. Use Cloud Build to include the release version tag in the application image.
+
+**C. Use Cloud Build to include the release version tag in the application image.**
+
 D. Use GCR digest versioning to match the image to the tag in source control.
-```
+
 
 ### Feedback
 Ans C
@@ -647,12 +664,16 @@ As part of your Site Reliability Engineering (SRE) incident management protocol,
  you declare yourself Incident Commander (IC)
  and pull in two experienced people from your team as Operations Lead (OL) and Communications Lead (CL). 
 What should you do next?
+```
 
 A. Look for ways to mitigate user impact and deploy the mitigations to production.
+
 B. Contact the affected service owners and update them on the status of the incident.
-C. Establish a communication channel where incident responders and leads can communicate with each other.
+
+**C. Establish a communication channel where incident responders and leads can communicate with each other.**
+
 D. Start a postmortem, add incident information, circulate the draft internally, and ask internal stakeholders for input.
-```
+
 
 ### Feedback
 Ans: C
@@ -679,12 +700,17 @@ One of the requirements is to be able to quickly identify and react to productio
  without false alerts from development and staging projects. 
 You want to ensure that you adhere to the principle of least privilege
  when providing relevant team members with access to Stackdriver Workspaces. What should you do?
+```
 
 A. Grant relevant team members read access to all GCP production projects. Create Stackdriver workspaces inside each project.
+
 B. Grant relevant team members the Project Viewer IAM role on all GCP production projects. Create Stackdriver workspaces inside each project.
-C. Choose an existing GCP production project to host the monitoring workspace. Attach the production projects to this workspace. Grant relevant team members read access to the Stackdriver Workspace.
-D. Create a new GCP monitoring project and create a Stackdriver Workspace inside it. Attach the production projects to this workspace. Grant relevant team members read access to the Stackdriver Workspace.
-```
+
+C. Choose an existing GCP production project to host the monitoring workspace. Attach the production projects to this workspace. Grant relevant team 
+members read access to the Stackdriver Workspace.
+
+**D. Create a new GCP monitoring project and create a Stackdriver Workspace inside it. Attach the production projects to this workspace. Grant relevant team members read access to the Stackdriver Workspace.**
+
 
 ### Feedback
 D- new project with a stackdriver workspace (clean) + least privilege when giving read access to relevant members ..
@@ -695,23 +721,28 @@ D- new project with a stackdriver workspace (clean) + least privilege when givin
 
 ```
 You currently store the virtual machine (VM) utilization logs in Stackdriver. 
-You need to provide an easy-to-share interactive VM utilization dashboard that is updated in real time and contains information aggregated on a quarterly basis. 
+You need to provide an easy-to-share interactive VM utilization dashboard
+ that is updated in real time and contains information aggregated on a quarterly basis. 
 You want to use Google Cloud Platform solutions. What should you do?
+```
 
-A. 1. Export VM utilization logs from Stackdriver to BigQuery. 
- 2. Create a dashboard in Data Studio. 
- 3. Share the dashboard with your stakeholders.
+**A. 1. Export VM utilization logs from Stackdriver to BigQuery. **
+ **2. Create a dashboard in Data Studio. **
+ **3. Share the dashboard with your stakeholders.**
+
 B. 1. Export VM utilization logs from Stackdriver to Cloud Pub/Sub. 
  2. From Cloud Pub/Sub, send the logs to a Security Information and Event Management (SIEM) system. 
  3. Build the dashboards in the SIEM system and share with your stakeholders.
+
 C. 1. Export VM utilization logs from Stackdriver to BigQuery. 
  2. From BigQuery, export the logs to a CSV file. 
  3. Import the CSV file into Google Sheets. 4. Build a dashboard in Google Sheets and share it with your stakeholders.
+
 D. 1. Export VM utilization logs from Stackdriver to a Cloud Storage bucket. 
  2. Enable the Cloud Storage API to pull the logs programmatically. 
  3. Build a custom data visualization application. 
  4. Display the pulled logs in a custom dashboard.
-```
+
 
 ### Feedback
 A is correct. It mentioned clearly in the questions: "You want to use Google Cloud Platform solutions"
@@ -724,15 +755,19 @@ A is correct. It mentioned clearly in the questions: "You want to use Google Clo
 You need to run a business-critical workload on a fixed set of Compute Engine instances for several months. 
 The workload is stable with the exact amount of resources allocated to it. 
 You want to lower the costs for this workload without any performance implications. What should you do?
-
-A. Purchase Committed Use Discounts.
-B. Migrate the instances to a Managed Instance Group.
-C. Convert the instances to preemptible virtual machines.
-D. Create an Unmanaged Instance Group for the instances used to run the workload.
 ```
 
+**A. Purchase Committed Use Discounts.**
+
+B. Migrate the instances to a Managed Instance Group.
+
+C. Convert the instances to preemptible virtual machines.
+
+D. Create an Unmanaged Instance Group for the instances used to run the workload.
+
+
 ### Feedback
-In study guide you can find “user discount” and “preemptable”. In this case performance are qequired, so C is not possible. A for sure
+In study guide you can find “user discount” and “preemptable”. In this case performance are required, so C is not possible. A for sure
 
 ### Reference
 * https://cloud.google.com/compute/docs/instance-groups#pricing
@@ -745,12 +780,16 @@ You are part of an organization that follows SRE practices and principles.
 You are taking over the management of a new service from the Development Team, and you conduct a Production Readiness Review (PRR). 
 After the PRR analysis phase, you determine that the service cannot currently meet its Service Level Objectives (SLOs). 
 You want to ensure that the service can meet its SLOs in production. What should you do next?
+```
 
 A. Adjust the SLO targets to be achievable by the service so you can bring it into production.
+
 B. Notify the development team that they will have to provide production support for the service.
-C. Identify recommended reliability improvements to the service to be completed before handover.
+
+**C. Identify recommended reliability improvements to the service to be completed before handover.**
+
 D. Bring the service into production with no SLOs and build them when you have collected operational data.
-```
+
 
 ### Feedback
 Ans C
@@ -767,12 +806,16 @@ You are running an experiment to see whether your users like a new feature of a 
 Shortly after deploying the feature as a canary release,
  you receive a spike in the number of 500 errors sent to users, and your monitoring reports show increased latency. 
 You want to quickly minimize the negative impact on users. What should you do first?
-
-A. Roll back the experimental canary release.
-B. Start monitoring latency, traffic, errors, and saturation.
-C. Record data for the postmortem document of the incident.
-D. Trace the origin of 500 errors and the root cause of increased latency.
 ```
+
+**A. Roll back the experimental canary release.**
+
+B. Start monitoring latency, traffic, errors, and saturation.
+
+C. Record data for the postmortem document of the incident.
+
+D. Trace the origin of 500 errors and the root cause of increased latency.
+
 
 ### Feedback
 A should be the answer. error happens after canary release so we are not sure for actual cause. so first we should rollback canary release.
@@ -788,12 +831,16 @@ You are responsible for creating and modifying the Terraform templates that defi
 Because two new engineers will also be working on the same code,
  you need to define a process and adopt a tool that will prevent you from overwriting each other's code. 
 You also want to ensure that you capture all updates in the latest version. What should you do?
+```
 
 A. - Store your code in a Git-based version control system. - Establish a process that allows developers to merge their own changes at the end of each day. - Package and upload code to a versioned Cloud Storage basket as the latest master version.
+
 B. - Store your code in a Git-based version control system. - Establish a process that includes code reviews by peers and unit testing to ensure integrity and functionality before integration of code. - Establish a process where the fully integrated code in the repository becomes the latest master version.
+
 C. - Store your code as text files in Google Drive in a defined folder structure that organizes the files. - At the end of each day, confirm that all changes have been captured in the files within the folder structure. - Rename the folder structure with a predefined naming convention that increments the version.
+
 D. - Store your code as text files in Google Drive in a defined folder structure that organizes the files. - At the end of each day, confirm that all changes have been captured in the files within the folder structure and create a new .zip archive with a predefined naming convention. - Upload the .zip archive to a versioned Cloud Storage bucket and accept it as the latest version.
-```
+
 
 ### Feedback
 Ans B, peer review and source code management tool required
