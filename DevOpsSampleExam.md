@@ -1036,7 +1036,7 @@ You want to visualize how often a cache miss happens over time. What should you 
 
 A. Link Stackdriver Logging as a source in Google Data Studio. Filter the logs on the cache misses.
 B. Configure Stackdriver Profiler to identify and visualize when the cache misses occur based on the logs.
-C. Create a logs-based metric in Stackdriver Logging and a dashboard for that metric in Stackdriver Monitoring.
+**C. Create a logs-based metric in Stackdriver Logging and a dashboard for that metric in Stackdriver Monitoring.**
 D. Configure BigQuery as a sink for Stackdriver Logging. Create a scheduled query to filter the cache miss logs and write them to a separate table.
 
 ### Feedback
@@ -1051,12 +1051,12 @@ Ans: C
 You need to deploy a new service to production. 
 The service needs to automatically scale using a Managed Instance Group (MIG) and should be deployed over multiple regions. 
 The service needs a large number of resources for each instance and you need to plan for capacity. What should you do?
+```
 
 A. Use the n1-highcpu-96 machine type in the configuration of the MIG.
 B. Monitor results of Stackdriver Trace to determine the required amount of resources.
-C. Validate that the resource requirements are within the available quota limits of each region.
+**C. Validate that the resource requirements are within the available quota limits of each region.**
 D. Deploy the service in one region and use a global load balancer to route traffic to this region.
-```
 
 ### Feedback
 absolutely C 'cause this service is deployed into MIG and you only have to take care of quota.
