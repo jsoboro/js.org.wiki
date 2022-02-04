@@ -726,9 +726,9 @@ You need to provide an easy-to-share interactive VM utilization dashboard
 You want to use Google Cloud Platform solutions. What should you do?
 ```
 
-**A. 1. Export VM utilization logs from Stackdriver to BigQuery. **
- **2. Create a dashboard in Data Studio. **
- **3. Share the dashboard with your stakeholders.**
+**A. 1. Export VM utilization logs from Stackdriver to BigQuery. 
+ 2. Create a dashboard in Data Studio. 
+ 3. Share the dashboard with your stakeholders.**
 
 B. 1. Export VM utilization logs from Stackdriver to Cloud Pub/Sub. 
  2. From Cloud Pub/Sub, send the logs to a Security Information and Event Management (SIEM) system. 
