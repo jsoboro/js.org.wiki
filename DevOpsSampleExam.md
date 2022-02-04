@@ -861,8 +861,11 @@ What Service Level Indicator (SLI) should you use to measure this?
 ```
 
 **A. A quality SLI: the ratio of non-degraded responses to total responses.**
+
 B. An availability SLI: the ratio of healthy microservices to the total number of microservices.
+
 C. A freshness SLI: the proportion of widgets that have been updated within the last 10 minutes.
+
 D. A latency SLI: the ratio of microservice calls that complete in under 100 ms to the total number of microservice calls.
 
 ### Feedback
@@ -886,9 +889,13 @@ However, you want to increase coverage in case of a potential load balancer misc
 ```
 
 A. Your application servers' logs.
+
 **B. Instrumentation coded directly in the client.**
+
 C. Metrics exported from the application servers.
+
 D. GKE health checks for your application servers.
+
 **E. A synthetic client that periodically sends simulated user requests.**
 
 ### Feedback
@@ -916,8 +923,11 @@ What should you do?
 ```
 
 A. Publish various metrics from the application directly to the Stackdriver Monitoring API, and then observe these custom metrics in Stackdriver.
+
 B. Install the Cloud Pub/Sub client libraries, push various metrics from the application to various topics, and then observe the aggregated metrics in Stackdriver.
+
 **C. Install the OpenTelemetry client libraries in the application, configure Stackdriver as the export destination for the metrics, and then observe the application's metrics in Stackdriver.**
+
 D. Emit all metrics in the form of application-specific log messages, pass these messages from the containers to the Stackdriver logging collector, and then observe metrics in Stackdriver.
 
 
@@ -941,8 +951,11 @@ What should you do?
 ```
 
 A. File a bug with the development team so they can find the root cause of the crashing instance.
+
 **B. Create a Managed instance Group with a single instance and use health checks to determine the system status.**
+
 C. Add a Load Balancer in front of the Compute Engine instance and use health checks to determine the system status.
+
 D. Create a Stackdriver Monitoring dashboard with SMS alerts to be able to start recreating the crashed instance promptly after it was crashed.
 
 ### Feedback
@@ -959,8 +972,11 @@ You also want to more easily rotate secrets in case of a security breach. What s
 ```
 
 A. Prompt developers for secrets at build time. Instruct developers to not store secrets at rest.
+
 B. Store secrets in a separate configuration file on Git. Provide select developers with access to the configuration file.
+
 **C. Store secrets in Cloud Storage encrypted with a key from Cloud KMS. Provide the CI/CD pipeline with access to Cloud KMS via IAM.**
+
 D. Encrypt the secrets and store them in the source code repository. Store a decryption key in a separate repository and grant your pipeline access to it.
 
 ### Feedback
@@ -981,8 +997,11 @@ What should you do?
 ```
 
 A. Focus on responding to internal stakeholders at least every 30 minutes. Commit to "next update" times.
+
 **B. Provide periodic updates to all stakeholders in a timely manner. Commit to a "next update" time in all communications.**
+
 C. Delegate the responding to internal stakeholder emails to another member of the Incident Response Team. Focus on providing responses directly to customers.
+
 D. Provide all internal stakeholder emails to the Incident Commander, and allow them to manage internal communications. Focus on providing responses directly to customers.
 
 ### Feedback
@@ -1011,8 +1030,11 @@ You need to authenticate to GKE while minimizing development effort. What should
 ```
 
 **A. Assign the Container Developer role to the Cloud Build service account.**
+
 B. Specify the Container Developer role for Cloud Build in the cloudbuild.yaml file.
+
 C. Create a new service account with the Container Developer role and use it to run Cloud Build.
+
 D. Create a separate step in Cloud Build to retrieve service account credentials and pass these to kubectl.
 
 ### Feedback
@@ -1035,8 +1057,11 @@ You want to visualize how often a cache miss happens over time. What should you 
 ```
 
 A. Link Stackdriver Logging as a source in Google Data Studio. Filter the logs on the cache misses.
+
 B. Configure Stackdriver Profiler to identify and visualize when the cache misses occur based on the logs.
+
 **C. Create a logs-based metric in Stackdriver Logging and a dashboard for that metric in Stackdriver Monitoring.**
+
 D. Configure BigQuery as a sink for Stackdriver Logging. Create a scheduled query to filter the cache miss logs and write them to a separate table.
 
 ### Feedback
@@ -1054,8 +1079,11 @@ The service needs a large number of resources for each instance and you need to 
 ```
 
 A. Use the n1-highcpu-96 machine type in the configuration of the MIG.
+
 B. Monitor results of Stackdriver Trace to determine the required amount of resources.
+
 **C. Validate that the resource requirements are within the available quota limits of each region.**
+
 D. Deploy the service in one region and use a global load balancer to route traffic to this region.
 
 ### Feedback
@@ -1075,8 +1103,11 @@ You want to capture these log entries in a secure location for later review
 ```
 
 A. Create a basic log filter matching userinfo, and then configure a log export in the Stackdriver console with Cloud Storage as a sink.
+
 **B. Use a Fluentd filter plugin with the Stackdriver Agent to remove log entries containing userinfo, and then copy the entries to a Cloud Storage bucket.**
+
 C. Create an advanced log filter matching userinfo, configure a log export in the Stackdriver console with Cloud Storage as a sink, and then configure a log exclusion with userinfo as a filter.
+
 D. Use a Fluentd filter plugin with the Stackdriver Agent to remove log entries containing userinfo, create an advanced log filter matching userinfo, and then configure a log export in the Stackdriver console with Cloud Storage as a sink.
 
 ### Feedback
@@ -1102,8 +1133,11 @@ What should you do?
 ```
 
 A. Disable the CI pipeline and revert to manually building and pushing the artifacts.
+
 B. Change the CI pipeline to push the artifacts is Container Registry instead of Docker Hub.
+
 C. Upload the configuration YAML file to Cloud Storage and use Error Reporting to identify and fix the issue.
+
 **D. Run a Git compare between the previous and current Cloud Build Configuration files to find and fix the bug.**
 
 ### Feedback
@@ -1120,9 +1154,13 @@ You want to prevent severe incidents from happening in the future. What should y
 ```
 
 A. Identify engineers responsible for the incident and escalate to their senior management.
-B. Ensure that test cases that catch errors of this type are run successfully before new software releases.
+
+**B. Ensure that test cases that catch errors of this type are run successfully before new software releases.**
+
 C. Follow up with the employees who reviewed the changes and prescribe practices they should follow in the future.
+
 D. Design a policy that will require on-call teams to immediately call engineers and management to discuss a plan of action if an incident occurs.
+
 
 ### Feedback
 I would go with B as they are saying incident is triggered by a software change, if this has been tested thoroughly it would have been avoided.
@@ -1141,13 +1179,17 @@ when an incident occurs, it’s important to evaluate what went wrong, recognize
 You support a high-traffic web application that runs on Google Cloud Platform (GCP). 
 You need to measure application reliability from a user perspective without making any engineering changes to it. 
 What should you do? (Choose two.)
+```
 
 A. Review current application metrics and add new ones as needed.
+
 B. Modify the code to capture additional information for user interaction.
+
 C. Analyze the web proxy logs only and capture response time of each request.
+
 D. Create new synthetic clients to simulate a user journey using the application.
+
 E. Use current and historic Request Logs to trace customer interaction with the application.
-```
 
 ### Feedback
 DE - synthetic transaction management (STM), Analyze the web proxy logs "only"?
