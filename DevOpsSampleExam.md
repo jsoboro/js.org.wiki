@@ -1099,12 +1099,12 @@ After making a change in the Cloud Build YAML configuration,
  you notice that no new artifacts are being built by the pipeline. 
 You need to resolve the issue following Site Reliability Engineering practices. 
 What should you do?
+```
 
 A. Disable the CI pipeline and revert to manually building and pushing the artifacts.
 B. Change the CI pipeline to push the artifacts is Container Registry instead of Docker Hub.
 C. Upload the configuration YAML file to Cloud Storage and use Error Reporting to identify and fix the issue.
-D. Run a Git compare between the previous and current Cloud Build Configuration files to find and fix the bug.
-```
+**D. Run a Git compare between the previous and current Cloud Build Configuration files to find and fix the bug.**
 
 ### Feedback
 Ans: D
@@ -1117,12 +1117,12 @@ Ans: D
 Your company follows Site Reliability Engineering principles. 
 You are writing a postmortem for an incident, triggered by a software change, that severely affected users. 
 You want to prevent severe incidents from happening in the future. What should you do?
+```
 
 A. Identify engineers responsible for the incident and escalate to their senior management.
 B. Ensure that test cases that catch errors of this type are run successfully before new software releases.
 C. Follow up with the employees who reviewed the changes and prescribe practices they should follow in the future.
 D. Design a policy that will require on-call teams to immediately call engineers and management to discuss a plan of action if an incident occurs.
-```
 
 ### Feedback
 I would go with B as they are saying incident is triggered by a software change, if this has been tested thoroughly it would have been avoided.
