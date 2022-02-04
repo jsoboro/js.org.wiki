@@ -835,7 +835,7 @@ You also want to ensure that you capture all updates in the latest version. What
 
 A. - Store your code in a Git-based version control system. - Establish a process that allows developers to merge their own changes at the end of each day. - Package and upload code to a versioned Cloud Storage basket as the latest master version.
 
-B. - Store your code in a Git-based version control system. - Establish a process that includes code reviews by peers and unit testing to ensure integrity and functionality before integration of code. - Establish a process where the fully integrated code in the repository becomes the latest master version.
+**B. - Store your code in a Git-based version control system. - Establish a process that includes code reviews by peers and unit testing to ensure integrity and functionality before integration of code. - Establish a process where the fully integrated code in the repository becomes the latest master version.**
 
 C. - Store your code as text files in Google Drive in a defined folder structure that organizes the files. - At the end of each day, confirm that all changes have been captured in the files within the folder structure. - Rename the folder structure with a predefined naming convention that increments the version.
 
@@ -858,12 +858,12 @@ Users of the application are unhappy if this degraded mode occurs too frequently
  but they would rather have some content served instead of no content at all. 
 You want to set a Service Level Objective (SLO) to ensure that the user experience does not degrade too much. 
 What Service Level Indicator (SLI) should you use to measure this?
+```
 
-A. A quality SLI: the ratio of non-degraded responses to total responses.
+**A. A quality SLI: the ratio of non-degraded responses to total responses.**
 B. An availability SLI: the ratio of healthy microservices to the total number of microservices.
 C. A freshness SLI: the proportion of widgets that have been updated within the last 10 minutes.
 D. A latency SLI: the ratio of microservice calls that complete in under 100 ms to the total number of microservice calls.
-```
 
 ### Feedback
 Ans: A
@@ -883,13 +883,13 @@ You support a multi-region web service running on Google Kubernetes Engine (GKE)
 For legacy reasons, user requests first go through a third-party Content Delivery Network (CDN), which then routes traffic to the CLB. 
 You have already implemented an availability Service Level Indicator (SLI) at the CLB level. 
 However, you want to increase coverage in case of a potential load balancer misconfiguration, CDN failure, or other global networking catastrophe. Where should you measure this new SLI? (Choose two.)
+```
 
 A. Your application servers' logs.
-B. Instrumentation coded directly in the client.
+**B. Instrumentation coded directly in the client.**
 C. Metrics exported from the application servers.
 D. GKE health checks for your application servers.
-E. A synthetic client that periodically sends simulated user requests.
-```
+**E. A synthetic client that periodically sends simulated user requests.**
 
 ### Feedback
 Ans: BE
@@ -913,13 +913,13 @@ Your team is designing a new application for deployment into Google Kubernetes E
 You need to set up monitoring to collect and aggregate various application-level metrics in a centralized location. 
 You want to use Google Cloud Platform services while minimizing the amount of work required to set up monitoring. 
 What should you do?
+```
 
 A. Publish various metrics from the application directly to the Stackdriver Monitoring API, and then observe these custom metrics in Stackdriver.
 B. Install the Cloud Pub/Sub client libraries, push various metrics from the application to various topics, and then observe the aggregated metrics in Stackdriver.
-C. Install the OpenTelemetry client libraries in the application, configure Stackdriver as the export destination for the metrics, and then observe the application's metrics in Stackdriver.
+**C. Install the OpenTelemetry client libraries in the application, configure Stackdriver as the export destination for the metrics, and then observe the application's metrics in Stackdriver.**
 D. Emit all metrics in the form of application-specific log messages, pass these messages from the containers to the Stackdriver logging collector, and then observe metrics in Stackdriver.
 
-```
 
 ### Feedback
 I would go with C
@@ -938,12 +938,12 @@ You regularly need to spend time on recreating the service by deleting the crash
  and creating a new instance based on the relevant image. 
 You want to reduce the time spent performing manual operations while following Site Reliability Engineering principles. 
 What should you do?
+```
 
 A. File a bug with the development team so they can find the root cause of the crashing instance.
-B. Create a Managed instance Group with a single instance and use health checks to determine the system status.
+**B. Create a Managed instance Group with a single instance and use health checks to determine the system status.**
 C. Add a Load Balancer in front of the Compute Engine instance and use health checks to determine the system status.
 D. Create a Stackdriver Monitoring dashboard with SMS alerts to be able to start recreating the crashed instance promptly after it was crashed.
-```
 
 ### Feedback
 B managed instance groups can be handled when a vm crashed and immediately created new one
@@ -956,12 +956,12 @@ B managed instance groups can be handled when a vm crashed and immediately creat
 Your application artifacts are being built and deployed via a CI/CD pipeline. 
 You want the CI/CD pipeline to securely access application secrets. 
 You also want to more easily rotate secrets in case of a security breach. What should you do?
+```
 
 A. Prompt developers for secrets at build time. Instruct developers to not store secrets at rest.
 B. Store secrets in a separate configuration file on Git. Provide select developers with access to the configuration file.
-C. Store secrets in Cloud Storage encrypted with a key from Cloud KMS. Provide the CI/CD pipeline with access to Cloud KMS via IAM.
+**C. Store secrets in Cloud Storage encrypted with a key from Cloud KMS. Provide the CI/CD pipeline with access to Cloud KMS via IAM.**
 D. Encrypt the secrets and store them in the source code repository. Store a decryption key in a separate repository and grant your pipeline access to it.
-```
 
 ### Feedback
 Ans: C
@@ -978,12 +978,12 @@ You are receiving emails from internal stakeholders who want updates on the outa
  as well as emails from customers who want to know what is happening. 
 You want to efficiently provide updates to everyone affected by the outage.
 What should you do? 
+```
 
 A. Focus on responding to internal stakeholders at least every 30 minutes. Commit to "next update" times.
-B. Provide periodic updates to all stakeholders in a timely manner. Commit to a "next update" time in all communications.
+**B. Provide periodic updates to all stakeholders in a timely manner. Commit to a "next update" time in all communications.**
 C. Delegate the responding to internal stakeholder emails to another member of the Incident Response Team. Focus on providing responses directly to customers.
 D. Provide all internal stakeholder emails to the Incident Commander, and allow them to manage internal communications. Focus on providing responses directly to customers.
-```
 
 ### Feedback
 Ans: B (the communication lead CAN'T delegate)
@@ -1008,12 +1008,12 @@ In that case, taking into account that this is a major incidente, C seems to be 
 Your team uses Cloud Build for all CI/CD pipelines. 
 You want to use the kubectl builder for Cloud Build to deploy new images to Google Kubernetes Engine(GKE). 
 You need to authenticate to GKE while minimizing development effort. What should you do?
+```
 
-A. Assign the Container Developer role to the Cloud Build service account.
+**A. Assign the Container Developer role to the Cloud Build service account.**
 B. Specify the Container Developer role for Cloud Build in the cloudbuild.yaml file.
 C. Create a new service account with the Container Developer role and use it to run Cloud Build.
 D. Create a separate step in Cloud Build to retrieve service account credentials and pass these to kubectl.
-```
 
 ### Feedback
 User managed service account in the option C can be used only for manual builds.
@@ -1032,12 +1032,12 @@ A should be the correct one. because assigning permission to cloud build service
 You support an application that stores product information in cached memory. 
 For every cache miss, an entry is logged in Stackdriver Logging. 
 You want to visualize how often a cache miss happens over time. What should you do?
+```
 
 A. Link Stackdriver Logging as a source in Google Data Studio. Filter the logs on the cache misses.
 B. Configure Stackdriver Profiler to identify and visualize when the cache misses occur based on the logs.
 C. Create a logs-based metric in Stackdriver Logging and a dashboard for that metric in Stackdriver Monitoring.
 D. Configure BigQuery as a sink for Stackdriver Logging. Create a scheduled query to filter the cache miss logs and write them to a separate table.
-```
 
 ### Feedback
 Ans: C
