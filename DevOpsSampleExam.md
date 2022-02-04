@@ -1072,12 +1072,12 @@ You discover that some personally identifiable information (PII) is leaking into
 All PII entries begin with the text userinfo. 
 You want to capture these log entries in a secure location for later review
  and prevent them from leaking to Stackdriver Logging. What should you do?
+```
 
 A. Create a basic log filter matching userinfo, and then configure a log export in the Stackdriver console with Cloud Storage as a sink.
-B. Use a Fluentd filter plugin with the Stackdriver Agent to remove log entries containing userinfo, and then copy the entries to a Cloud Storage bucket.
+**B. Use a Fluentd filter plugin with the Stackdriver Agent to remove log entries containing userinfo, and then copy the entries to a Cloud Storage bucket.**
 C. Create an advanced log filter matching userinfo, configure a log export in the Stackdriver console with Cloud Storage as a sink, and then configure a log exclusion with userinfo as a filter.
 D. Use a Fluentd filter plugin with the Stackdriver Agent to remove log entries containing userinfo, create an advanced log filter matching userinfo, and then configure a log export in the Stackdriver console with Cloud Storage as a sink.
-```
 
 ### Feedback
 Ans B, 
