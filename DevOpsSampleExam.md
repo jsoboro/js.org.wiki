@@ -1187,9 +1187,9 @@ B. Modify the code to capture additional information for user interaction.
 
 C. Analyze the web proxy logs only and capture response time of each request.
 
-D. Create new synthetic clients to simulate a user journey using the application.
+**D. Create new synthetic clients to simulate a user journey using the application.**
 
-E. Use current and historic Request Logs to trace customer interaction with the application.
+**E. Use current and historic Request Logs to trace customer interaction with the application.**
 
 ### Feedback
 DE - synthetic transaction management (STM), Analyze the web proxy logs "only"?
@@ -1211,12 +1211,12 @@ Synthetic monitoring, also called synthetic transaction management (STM),
 ```
 You manage an application that is writing logs to Stackdriver Logging. 
 You need to give some team members the ability to export logs. What should you do?
+```
 
-A. Grant the team members the IAM role of logging.configWriter on Cloud IAM.
+**A. Grant the team members the IAM role of logging.configWriter on Cloud IAM.**
 B. Configure Access Context Manager to allow only these members to export logs.
 C. Create and grant a custom IAM role with the permissions logging.sinks.list and logging.sink.get.
 D. Create an Organizational Policy in Cloud IAM to allow only these members to create log exports.
-```
 
 ### Feedback
 Ans: A
@@ -1235,12 +1235,12 @@ Your application services run in Google Kubernetes Engine (GKE).
 You want to make sure that only images from your centrally-managed Google Container Registry (GCR) image registry
  in the altostrat-images project can be deployed to the cluster while minimizing development time. 
 What should you do?
+```
 
 A. Create a custom builder for Cloud Build that will only push images to gcr.io/altostrat-images.
-B. Use a Binary Authorization policy that includes the whitelist name pattern gcr.io/altostrat-images/.
+**B. Use a Binary Authorization policy that includes the whitelist name pattern gcr.io/altostrat-images/.**
 C. Add logic to the deployment pipeline to check that all manifests contain only images from gcr.io/altostrat-images.
 D. Add a tag to each image in gcr.io/altostrat-images and check that this tag is present when the image is deployed.
-```
 
 ### Feedback
 Ans: B 
@@ -1256,12 +1256,12 @@ Your team has recently deployed an NGINX-based application into Google Kubernete
  and has exposed it to the public via an HTTP Google Cloud Load Balancer (GCLB) ingress. 
 You want to scale the deployment of the application's frontend using an appropriate Service Level Indicator (SLI). 
 What should you do?
+```
 
 A. Configure the horizontal pod autoscaler to use the average response time from the Liveness and Readiness probes.
 B. Configure the vertical pod autoscaler in GKE and enable the cluster autoscaler to scale the cluster as pods expand.
 C. Install the Stackdriver custom metrics adapter and configure a horizontal pod autoscaler to use the number of requests provided by the GCLB.
 D. Expose the NGINX stats endpoint and configure the horizontal pod autoscaler to use the request metrics exposed by the NGINX deployment.
-```
 
 ### Feedback
 A. Configure the horizontal pod autoscaler to use the average response time from the Liveness and Readiness Probes.
