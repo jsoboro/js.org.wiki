@@ -1481,26 +1481,35 @@ A. Change the specified SLO to match the measured SLI
 
 B. Move the service to higher-specification compute instances with more memory
 
-C. Set up additional service instances in other zones and load balance the traffic between all instances
+**C. Set up additional service instances in other zones and load balance the traffic between all instances**
 
 D. Set up additional service instances in other zones and use them as a failover in case the primary instance is unavailable
 
 ### Feedback
 Ans: C
 
+C, this option will offer resilience and distribute the load, also provides ability to configure health checks at VM level and Load Balancer can send only to Healthy Instances.
+
 ### Reference
 
 ## Q52
 
 ```
-You are running a real-time gaming application on Compute Engine that has a production and testing environment. Each environment has their own Virtual Private
-Cloud (VPC) network. The application frontend and backend servers are located on different subnets in the environment's VPC. You suspect there is a malicious process communicating intermittently in your production frontend servers. You want to ensure that network traffic is captured for analysis. What should you do?
+You are running a real-time gaming application on Compute Engine that has a production and testing environment. 
+Each environment has their own Virtual Private Cloud (VPC) network. 
+The application frontend and backend servers are located on different subnets in the environment's VPC. 
+You suspect there is a malicious process communicating intermittently in your production frontend servers. 
+You want to ensure that network traffic is captured for analysis. What should you do?
+```
+
 A. Enable VPC Flow Logs on the production VPC network frontend and backend subnets only with a sample volume scale of 0.5.
+
 B. Enable VPC Flow Logs on the production VPC network frontend and backend subnets only with a sample volume scale of 1.0.
+
 C. Enable VPC Flow Logs on the testing and production VPC network frontend and backend subnets with a volume scale of 0.5. Apply changes in testing before production.
+
 D. Enable VPC Flow Logs on the testing and production VPC network frontend and backend subnets with a volume scale of 1.0. Apply changes in testing before production.
 
-```
 
 ### Feedback
 Ans: B
@@ -1511,12 +1520,19 @@ Ans: B
 ## Q53
 
 ```
-Your team of Infrastructure DevOps Engineers is growing, and you are starting to use Terraform to manage infrastructure. You need a way to implement code versioning and to share code with other team members. What should you do?
-A. Store the Terraform code in a version-control system. Establish procedures for pushing new versions and merging with the master.
-B. Store the Terraform code in a network shared folder with child folders for each version release. Ensure that everyone works on different files.
-C. Store the Terraform code in a Cloud Storage bucket using object versioning. Give access to the bucket to every team member so they can download the files.
-D. Store the Terraform code in a shared Google Drive folder so it syncs automatically to every team memberג€™s computer. Organize files with a naming convention that identifies each new version.
+Your team of Infrastructure DevOps Engineers is growing,
+ and you are starting to use Terraform to manage infrastructure. 
+You need a way to implement code versioning and to share code with other team members. 
+What should you do? 
 ```
+
+**A. Store the Terraform code in a version-control system. Establish procedures for pushing new versions and merging with the master.**
+
+B. Store the Terraform code in a network shared folder with child folders for each version release. Ensure that everyone works on different files.
+
+C. Store the Terraform code in a Cloud Storage bucket using object versioning. Give access to the bucket to every team member so they can download the files.
+
+D. Store the Terraform code in a shared Google Drive folder so it syncs automatically to every team memberג€™s computer. Organize files with a naming convention that identifies each new version.
 
 ### Feedback
 Ans: A
@@ -1530,15 +1546,18 @@ Ans: A
 You are using Stackdriver to monitor applications hosted on Google Cloud Platform (GCP). 
 You recently deployed a new application, but its logs are not appearing on the Stackdriver dashboard.
 You need to troubleshoot the issue. What should you do?
-
-A. Confirm that the Stackdriver agent has been installed in the hosting virtual machine.
-B. Confirm that your account has the proper permissions to use the Stackdriver dashboard.
-C. Confirm that port 25 has been opened in the firewall to allow messages through to Stackdriver.
-D. Confirm that the application is using the required client library and the service account key has proper permissions.
 ```
 
+A. Confirm that the Stackdriver agent has been installed in the hosting virtual machine.
+
+B. Confirm that your account has the proper permissions to use the Stackdriver dashboard.
+
+C. Confirm that port 25 has been opened in the firewall to allow messages through to Stackdriver.
+
+**D. Confirm that the application is using the required client library and the service account key has proper permissions.**
+
 ### Feedback
-A vs D
+D
 
 Why do you complicate stuff.
 A is the answer.
@@ -1555,12 +1574,21 @@ The stackdriver agent would only provide metrics of resources. I think you need 
 ## Q55
 
 ```
-Your organization recently adopted a container-based workflow for application development. Your team develops numerous applications that are deployed continuously through an automated build pipeline to the production environment. A recent security audit alerted your team that the code pushed to production could contain vulnerabilities and that the existing tooling around virtual machine (VM) vulnerabilities no longer applies to the containerized environment. You need to ensure the security and patch level of all code running through the pipeline. What should you do?
-A. Set up Container Analysis to scan and report Common Vulnerabilities and Exposures.
+Your organization recently adopted a container-based workflow for application development. 
+Your team develops numerous applications that are deployed continuously
+ through an automated build pipeline to the production environment. 
+A recent security audit alerted your team
+ that the code pushed to production could contain vulnerabilities
+ and that the existing tooling around virtual machine (VM) vulnerabilities
+ no longer applies to the containerized environment. 
+You need to ensure the security and patch level of all code running through the pipeline. 
+What should you do?
+```
+
+**A. Set up Container Analysis to scan and report Common Vulnerabilities and Exposures.**
 B. Configure the containers in the build pipeline to always update themselves before release.
 C. Reconfigure the existing operating system vulnerability software to exist inside the container.
 D. Implement static code analysis tooling against the Docker files used to create the containers.
-```
 
 ### Feedback
 Ans: A
@@ -1573,12 +1601,15 @@ Ans: A
 You use Cloud Build to build your application. 
 You want to reduce the build time while minimizing cost and development effort. 
 What should you do?
-
-A. Use Cloud Storage to cache intermediate artifacts.
-B. Run multiple Jenkins agents to parallelize the build.
-C. Use multiple smaller build steps to minimize execution time.
-D. Use larger Cloud Build virtual machines (VMs) by using the machine-type option.
 ```
+
+**A. Use Cloud Storage to cache intermediate artifacts.**
+
+B. Run multiple Jenkins agents to parallelize the build.
+
+C. Use multiple smaller build steps to minimize execution time.
+
+D. Use larger Cloud Build virtual machines (VMs) by using the machine-type option.
 
 ### Feedback
 Ans A
@@ -1597,13 +1628,21 @@ If you scroll down. - you can find -- "To increase the speed of your build, sele
 ## Q57
 
 ```
-You support a web application that is hosted on Compute Engine. The application provides a booking service for thousands of users. Shortly after the release of a new feature, your monitoring dashboard shows that all users are experiencing latency at login. You want to mitigate the impact of the incident on the users of your service. What should you do first?
-A. Roll back the recent release.
+You support a web application that is hosted on Compute Engine. 
+The application provides a booking service for thousands of users. 
+Shortly after the release of a new feature,
+ your monitoring dashboard shows that all users are experiencing latency at login. 
+You want to mitigate the impact of the incident on the users of your service. What should you do first?
+```
+
+**A. Roll back the recent release.**
+
 B. Review the Stackdriver monitoring.
+
 C. Upsize the virtual machines running the login services.
+
 D. Deploy a new release to see whether it fixes the problem.
 
-```
 
 ### Feedback
 Ans: A
@@ -1616,12 +1655,18 @@ Rollback first is needed to mitigate the impact. Once the is done review can be 
 ## Q58
 
 ```
-You are deploying an application that needs to access sensitive information. You need to ensure that this information is encrypted and the risk of exposure is minimal if a breach occurs. What should you do?
-A. Store the encryption keys in Cloud Key Management Service (KMS) and rotate the keys frequently
-B. Inject the secret at the time of instance creation via an encrypted configuration management system.
-C. Integrate the application with a Single sign-on (SSO) system and do not expose secrets to the application.
-D. Leverage a continuous build pipeline that produces multiple versions of the secret for each instance of the application.
+You are deploying an application that needs to access sensitive information. 
+You need to ensure that this information is encrypted and the risk of exposure is minimal if a breach occurs. 
+What should you do? 
 ```
+
+**A. Store the encryption keys in Cloud Key Management Service (KMS) and rotate the keys frequently**
+
+B. Inject the secret at the time of instance creation via an encrypted configuration management system.
+
+C. Integrate the application with a Single sign-on (SSO) system and do not expose secrets to the application.
+
+D. Leverage a continuous build pipeline that produces multiple versions of the secret for each instance of the application.
 
 ### Feedback
 Ans: A
@@ -1637,17 +1682,18 @@ You receive alerts for all the outages that wake you up at night.
 The alerts are due to unhealthy systems that are automatically restarted within a minute. 
 You want to set up a process that would prevent staff burnout while following Site Reliability Engineering practices. 
 What should you do?
-
-A. Eliminate unactionable alerts.
-B. Create an incident report for each of the alerts.
-C. Distribute the alerts to engineers in different time zones.
-D. Redefine the related Service Level Objective so that the error budget is not exhausted.
 ```
 
-### Feedback
-A vs D
+A. Eliminate unactionable alerts.
 
-I reckon its A, the reason is because it seems like the problem is automatically fixed with an restart of the service after a minute, therefore engineers don't really need to be woken up about these problems. If it failed multiple times or if the restart failed, then the engineer should be woken up
+B. Create an incident report for each of the alerts.
+
+C. Distribute the alerts to engineers in different time zones.
+
+D. Redefine the related Service Level Objective so that the error budget is not exhausted.
+
+### Feedback
+D
 
 The team may continue to work on non-reliability features if:
 The outage was caused by a company-wide networking problem.
@@ -1655,7 +1701,7 @@ The outage was caused by a service maintained by another team, who have themselv
 The error budget was consumed by users out of scope for the SLO (e.g., load tests or penetration testers).
 Miscategorized errors consume budget even though no users were impacted.
 
-answer is c. it follows google SRE and prevents staff burnout. 
+
 
 ### Reference
 - https://sre.google/workbook/error-budget-policy/
@@ -1668,12 +1714,15 @@ answer is c. it follows google SRE and prevents staff burnout.
 You have migrated an e-commerce application to Google Cloud Platform (GCP). 
 You want to prepare the application for the upcoming busy season. 
 What should you do first to prepare for the busy season?
+```
 
 A. Load teat the application to profile its performance for scaling.
+
 B. Enable AutoScaling on the production clusters, in case there is growth.
+
 C. Pre-provision double the compute power used last season, expecting growth.
+
 D. Create a runbook on inflating the disaster recovery (DR) environment if there is growth.
-```
 
 ### Feedback
 The objective of the preparation stage is to test the system's ability to scale for peak user traffic and to document the results. Completing the preparation stage results in architecture refinement to handle peak traffic more efficiently and increase system reliability. This stage also yields procedures for operations and support that help streamline processes for handling the peak event and any issues that might occur. Consider this stage as practice for the peak event from a system and operations perspective.
