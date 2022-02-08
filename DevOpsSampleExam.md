@@ -1892,12 +1892,12 @@ Picking an SLO based upon current performance can commit you to unnecessarily st
 ```
 You support a large service with a well-defined Service Level Objective (SLO). 
 The development team deploys new releases of the service multiple times a week.
-If a major incident causes the service to miss its SLO,
+If a major incident causes the service to miss its SLO, 
  you want the development team to shift its focus from working on features to improving service reliability.
 What should you do before a major incident occurs?
 ```
 
-A. Develop an appropriate error budget policy in cooperation with all service stakeholders.
+**A. Develop an appropriate error budget policy in cooperation with all service stakeholders.**
 
 B. Negotiate with the product team to always prioritize service reliability over releasing new features.
 
@@ -1926,12 +1926,15 @@ Each team manages a different application.
 You need to create the development and production environments for each team, while minimizing costs. 
 Different teams should not be able to access other teams' environments.
 What should you do?
+```
 
 A. Create one GCP Project per team. In each project, create a cluster for Development and one for Production. Grant the teams IAM access to their respective clusters.
+
 B. Create one GCP Project per team. In each project, create a cluster with a Kubernetes namespace for Development and one for Production. Grant the teams IAM access to their respective clusters.
+
 C. Create a Development and a Production GKE cluster in separate projects. In each cluster, create a Kubernetes namespace per team, and then configure Identity Aware Proxy so that each team can only access its own namespace.
-D. Create a Development and a Production GKE cluster in separate projects. In each cluster, create a Kubernetes namespace per team, and then configure Kubernetes Role-based access control (RBAC) so that each team can only access its own namespace.
-```
+
+**D. Create a Development and a Production GKE cluster in separate projects. In each cluster, create a Kubernetes namespace per team, and then configure Kubernetes Role-based access control (RBAC) so that each team can only access its own namespace.**
 
 ### Feedback
 The answer is D (enterprise multi-tenancy using GKE, reduce costs and control access by RBAC)
@@ -1942,36 +1945,50 @@ The answer is D (enterprise multi-tenancy using GKE, reduce costs and control ac
 ## Q68
 
 ```
-Some of your production services are running in Google Kubernetes Engine (GKE) in the eu-west-1 region. Your build system runs in the us-west-1 region. You want to push the container images from your build system to a scalable registry to maximize the bandwidth for transferring the images to the cluster. What should you do?
-A. Push the images to Google Container Registry (GCR) using the gcr.io hostname.
-B. Push the images to Google Container Registry (GCR) using the us.gcr.io hostname.
-C. Push the images to Google Container Registry (GCR) using the eu.gcr.io hostname.
-D. Push the images to a private image registry running on a Compute Engine instance in the eu-west-1 region.
+Some of your production services are running in Google Kubernetes Engine (GKE) in the eu-west-1 region. 
+Your build system runs in the us-west-1 region. 
+You want to push the container images from your build system to a scalable registry
+ to maximize the bandwidth for transferring the images to the cluster. 
+What should you do?
 ```
+
+A. Push the images to Google Container Registry (GCR) using the gcr.io hostname.
+
+B. Push the images to Google Container Registry (GCR) using the us.gcr.io hostname.
+
+**C. Push the images to Google Container Registry (GCR) using the eu.gcr.io hostname.**
+
+D. Push the images to a private image registry running on a Compute Engine instance in the eu-west-1 region.
 
 ### Feedback
 Ans: C
 
-To maximize the bandwidth for transferring the images to the cluster, one needs the the registry to be closer to the production or system where it needs to be deployed. I would go with C, since the production system is in Europe.
+To maximize the bandwidth for transferring the images to the cluster, one needs that the registry to be closer to the production or system where it needs to be deployed. I would go with C, since the production system is in Europe.
 
-It's C - because of GDPR compliance.
 
 Hostname Storage location
 gcr.io Stores images in data centers in the United States
 asia.gcr.io Stores images in data centers in Asia
 eu.gcr.io Stores images in data centers within member states of the European Union
 us.gcr.io Stores images in data centers in the United States
+
 ### Reference
 
 ## Q69
 
 ```
-You manage several production systems that run on Compute Engine in the same Google Cloud Platform (GCP) project. Each system has its own set of dedicated Compute Engine instances. You want to know how must it costs to run each of the systems. What should you do?
-A. In the Google Cloud Platform Console, use the Cost Breakdown section to visualize the costs per system.
-B. Assign all instances a label specific to the system they run. Configure BigQuery billing export and query costs per label.
-C. Enrich all instances with metadata specific to the system they run. Configure Stackdriver Logging to export to BigQuery, and query costs based on the metadata.
-D. Name each virtual machine (VM) after the system it runs. Set up a usage report export to a Cloud Storage bucket. Configure the bucket as a source in BigQuery to query costs based on VM name.
+You manage several production systems that run on Compute Engine in the same Google Cloud Platform (GCP) project. 
+Each system has its own set of dedicated Compute Engine instances. 
+You want to know how must it costs to run each of the systems. What should you do?
 ```
+
+A. In the Google Cloud Platform Console, use the Cost Breakdown section to visualize the costs per system.
+
+**B. Assign all instances a label specific to the system they run. Configure BigQuery billing export and query costs per label.**
+
+C. Enrich all instances with metadata specific to the system they run. Configure Stackdriver Logging to export to BigQuery, and query costs based on the metadata.
+
+D. Name each virtual machine (VM) after the system it runs. Set up a usage report export to a Cloud Storage bucket. Configure the bucket as a source in BigQuery to query costs based on VM name.
 
 ### Feedback
 Ans: B
@@ -1984,12 +2001,19 @@ U NEED TO ADD LABELS TO INSTANCE FOR COST visibility
 ## Q70
 
 ```
-You use Cloud Build to build and deploy your application. You want to securely incorporate database credentials and other application secrets into the build pipeline. You also want to minimize the development effort. What should you do?
-A. Create a Cloud Storage bucket and use the built-in encryption at rest. Store the secrets in the bucket and grant Cloud Build access to the bucket.
-B. Encrypt the secrets and store them in the application repository. Store a decryption key in a separate repository and grant Cloud Build access to the repository.
-C. Use client-side encryption to encrypt the secrets and store them in a Cloud Storage bucket. Store a decryption key in the bucket and grant Cloud Build access to the bucket.
-D. Use Cloud Key Management Service (Cloud KMS) to encrypt the secrets and include them in your Cloud Build deployment configuration. Grant Cloud Build access to the KeyRing.
+You use Cloud Build to build and deploy your application. 
+You want to securely incorporate database credentials and other application secrets into the build pipeline. 
+You also want to minimize the development effort. 
+What should you do?
 ```
+
+A. Create a Cloud Storage bucket and use the built-in encryption at rest. Store the secrets in the bucket and grant Cloud Build access to the bucket.
+
+B. Encrypt the secrets and store them in the application repository. Store a decryption key in a separate repository and grant Cloud Build access to the repository.
+
+C. Use client-side encryption to encrypt the secrets and store them in a Cloud Storage bucket. Store a decryption key in the bucket and grant Cloud Build access to the bucket.
+
+**D. Use Cloud Key Management Service (Cloud KMS) to encrypt the secrets and include them in your Cloud Build deployment configuration. Grant Cloud Build access to the KeyRing.**
 
 ### Feedback
 Ans: D
@@ -2004,12 +2028,15 @@ Each region has multiple Kubernetes clusters.
 You receive a report that none of the users in a specific region can connect to the application. 
 You want to resolve the incident while following Site Reliability Engineering practices. 
 What should you do first?
+```
 
 A. Reroute the user traffic from the affected region to other regions that don't report issues.
+
 B. Use Stackdriver Monitoring to check for a spike in CPU or memory usage for the affected region.
+
 C. Add an extra node pool that consists of high memory and high CPU machine type instances to the cluster.
+
 D. Use Stackdriver Logging to filter on the clusters in the affected region, and inspect error messages in the logs.
-```
 
 ### Feedback
 Ans: A
