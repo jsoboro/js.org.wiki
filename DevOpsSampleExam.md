@@ -1214,8 +1214,11 @@ You need to give some team members the ability to export logs. What should you d
 ```
 
 **A. Grant the team members the IAM role of logging.configWriter on Cloud IAM.**
+
 B. Configure Access Context Manager to allow only these members to export logs.
+
 C. Create and grant a custom IAM role with the permissions logging.sinks.list and logging.sink.get.
+
 D. Create an Organizational Policy in Cloud IAM to allow only these members to create log exports.
 
 ### Feedback
@@ -1238,8 +1241,11 @@ What should you do?
 ```
 
 A. Create a custom builder for Cloud Build that will only push images to gcr.io/altostrat-images.
+
 **B. Use a Binary Authorization policy that includes the whitelist name pattern gcr.io/altostrat-images/.**
+
 C. Add logic to the deployment pipeline to check that all manifests contain only images from gcr.io/altostrat-images.
+
 D. Add a tag to each image in gcr.io/altostrat-images and check that this tag is present when the image is deployed.
 
 ### Feedback
@@ -1259,8 +1265,11 @@ What should you do?
 ```
 
 A. Configure the horizontal pod autoscaler to use the average response time from the Liveness and Readiness probes.
+
 B. Configure the vertical pod autoscaler in GKE and enable the cluster autoscaler to scale the cluster as pods expand.
+
 **C. Install the Stackdriver custom metrics adapter and configure a horizontal pod autoscaler to use the number of requests provided by the GCLB.**
+
 D. Expose the NGINX stats endpoint and configure the horizontal pod autoscaler to use the request metrics exposed by the NGINX deployment.
 
 ### Feedback
@@ -1292,9 +1301,13 @@ What roles should you assign? (Choose two.)
 ```
 
 **A. Operations Lead**
+
 B. Engineering Lead
+
 **C. Communications Lead**
+
 D. Customer Impact Assessor
+
 E. External Customer Communications Lead
 
 ### Feedback
@@ -1313,8 +1326,11 @@ You have already identified the alerting policies you want to configure this for
 ```
 
 A. Download and configure a third-party integration between Stackdriver Monitoring and an SMS gateway. Ensure that your team members add their SMS/phone numbers to the external tool.
+
 B. Select the Webhook notifications option for each alerting policy, and configure it to use a third-party integration tool. Ensure that your team members add their SMS/phone numbers to the external tool.
-C. Ensure that your team members set their SMS/phone numbers in their Stackdriver Profile. Select the SMS notification option for each alerting policy and then select the appropriate SMS/phone numbers from the list.
+
+**C. Ensure that your team members set their SMS/phone numbers in their Stackdriver Profile. Select the SMS notification option for each alerting policy and then select the appropriate SMS/phone numbers from the list.**
+
 D. Configure a Slack notification for each alerting policy. Set up a Slack-to-SMS integration to send SMS messages when Slack messages are received. Ensure that your team members add their SMS/phone numbers to the external integration.
 
 
@@ -1337,12 +1353,15 @@ You are managing an application that exposes an HTTP endpoint without using a lo
 The latency of the HTTP responses is important for the user experience. 
 You want to understand what HTTP latencies all of your users are experiencing. 
 You use Stackdriver Monitoring. What should you do?
+```
 
 A. - In your application, create a metric with a metricKind set to DELTA and a valueType set to DOUBLE. - In Stackdriver's Metrics Explorer, use a Stacked Bar graph to visualize the metric.
+
 B. - In your application, create a metric with a metricKind set to CUMULATIVE and a valueType set to DOUBLE. - In Stackdriver's Metrics Explorer, use a Line graph to visualize the metric.
-C. - In your application, create a metric with a metricKind set to GAUGE and a valueType set to DISTRIBUTION. - In Stackdriver's Metrics Explorer, use a Heatmap graph to visualize the metric.
+
+**C. - In your application, create a metric with a metricKind set to GAUGE and a valueType set to DISTRIBUTION. - In Stackdriver's Metrics Explorer, use a Heatmap graph to visualize the metric.**
+
 D. - In your application, create a metric with a metricKind set to METRIC_KIND_UNSPECIFIED and a valueType set to INT64. - In Stackdriver's Metrics Explorer, use a Stacked Area graph to visualize the metric.
-```
 
 ### Feedback
 - GAUGE Metric : In which value measures a specific instant in time
@@ -1375,12 +1394,16 @@ Your team is designing a new application for deployment both inside and outside 
 You need to collect detailed metrics such as system resource utilization. 
 You want to use centralized GCP services while minimizing the amount of work required to set up this collection system. 
 What should you do?
-
-A. Import the Stackdriver Profiler package, and configure it to relay function timing data to Stackdriver for further analysis.
-B. Import the Stackdriver Debugger package, and configure the application to emit debug messages with timing information.
-C. Instrument the code using a timing library, and publish the metrics via a health check endpoint that is scraped by Stackdriver.
-D. Install an Application Performance Monitoring (APM) tool in both locations, and configure an export to a central data storage location for analysis.
 ```
+
+**A. Import the Stackdriver Profiler package, and configure it to relay function timing data to Stackdriver for further analysis.**
+
+B. Import the Stackdriver Debugger package, and configure the application to emit debug messages with timing information.
+
+C. Instrument the code using a timing library, and publish the metrics via a health check endpoint that is scraped by Stackdriver.
+
+D. Install an Application Performance Monitoring (APM) tool in both locations, and configure an export to a central data storage location for analysis.
+
 
 ### Feedback
 Ans: A, as profiler works both inside and outside of GCP
@@ -1390,28 +1413,44 @@ Ans: A, as profiler works both inside and outside of GCP
 ## Q49
 
 ```
-You need to reduce the cost of virtual machines (VM) for your organization. After reviewing different options, you decide to leverage preemptible VM instances.
+You need to reduce the cost of virtual machines (VM) for your organization. 
+After reviewing different options, you decide to leverage preemptible VM instances.
 Which application is suitable for preemptible VMs?
-A. A scalable in-memory caching system.
-B. The organizationג€™s public-facing website.
-C. A distributed, eventually consistent NoSQL database cluster with sufficient quorum.
-D. A GPU-accelerated video rendering platform that retrieves and stores videos in a storage bucket.
 ```
+
+A. A scalable in-memory caching system.
+
+B. The organization's public-facing website.
+
+C. A distributed, eventually consistent NoSQL database cluster with sufficient quorum.
+
+**D. A GPU-accelerated video rendering platform that retrieves and stores videos in a storage bucket.**
 
 ### Feedback
 Ans: D - external persistent storage
+
 ### Reference
 - https://cloud.google.com/compute/docs/instances/preemptible
 
 ## Q50
 
 ```
-Your organization recently adopted a container-based workflow for application development. Your team develops numerous applications that are deployed continuously through an automated build pipeline to a Kubernetes cluster in the production environment. The security auditor is concerned that developers or operators could circumvent automated testing and push code changes to production without approval. What should you do to enforce approvals?
-A. Configure the build system with protected branches that require pull request approval.
-B. Use an Admission Controller to verify that incoming requests originate from approved sources.
-C. Leverage Kubernetes Role-Based Access Control (RBAC) to restrict access to only approved users.
-D. Enable binary authorization inside the Kubernetes cluster and configure the build pipeline as an attestor.
+Your organization recently adopted a container-based workflow for application development. 
+Your team develops numerous applications
+ that are deployed continuously through an automated build pipeline
+ to a Kubernetes cluster in the production environment. 
+The security auditor is concerned that developers or operators could circumvent automated testing
+ and push code changes to production without approval. 
+What should you do to enforce approvals?
 ```
+
+A. Configure the build system with protected branches that require pull request approval.
+
+B. Use an Admission Controller to verify that incoming requests originate from approved sources.
+
+C. Leverage Kubernetes Role-Based Access Control (RBAC) to restrict access to only approved users.
+
+**D. Enable binary authorization inside the Kubernetes cluster and configure the build pipeline as an attestor.**
 
 ### Feedback
 this question is a little bit strange, but first we need to remove the invalid answers
@@ -1431,12 +1470,20 @@ Binary Authorization is a deploy-time security control that ensures only trusted
 ## Q51
 
 ```
-You support a stateless web-based API that is deployed on a single Compute Engine instance in the europe-west2-a zone. The Service Level Indicator (SLI) for service availability is below the specified Service Level Objective (SLO). A postmortem has revealed that requests to the API regularly time out. The time outs are due to the API having a high number of requests and running out memory. You want to improve service availability. What should you do?
-A. Change the specified SLO to match the measured SLI
-B. Move the service to higher-specification compute instances with more memory
-C. Set up additional service instances in other zones and load balance the traffic between all instances
-D. Set up additional service instances in other zones and use them as a failover in case the primary instance is unavailable
+You support a stateless web-based API that is deployed on a single Compute Engine instance in the europe-west2-a zone. 
+The Service Level Indicator (SLI) for service availability is below the specified Service Level Objective (SLO). 
+A postmortem has revealed that requests to the API regularly time out. 
+The time outs are due to the API having a high number of requests and running out memory. 
+You want to improve service availability. What should you do?
 ```
+
+A. Change the specified SLO to match the measured SLI
+
+B. Move the service to higher-specification compute instances with more memory
+
+C. Set up additional service instances in other zones and load balance the traffic between all instances
+
+D. Set up additional service instances in other zones and use them as a failover in case the primary instance is unavailable
 
 ### Feedback
 Ans: C
