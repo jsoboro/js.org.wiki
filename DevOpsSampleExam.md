@@ -1289,13 +1289,13 @@ Your company follows Site Reliability Engineering practices.
 You are the Incident Commander for a new, customer-impacting incident. 
 You need to immediately assign two incident management roles to assist you in an effective incident response. 
 What roles should you assign? (Choose two.)
+```
 
-A. Operations Lead
+**A. Operations Lead**
 B. Engineering Lead
-C. Communications Lead
+**C. Communications Lead**
 D. Customer Impact Assessor
 E. External Customer Communications Lead
-```
 
 ### Feedback
 Ans: AC
@@ -1310,12 +1310,13 @@ Ans: AC
 You support an application running on GCP
  and want to configure SMS notifications to your team for the most critical alerts in Stackdriver Monitoring. 
 You have already identified the alerting policies you want to configure this for. What should you do?
+```
 
 A. Download and configure a third-party integration between Stackdriver Monitoring and an SMS gateway. Ensure that your team members add their SMS/phone numbers to the external tool.
 B. Select the Webhook notifications option for each alerting policy, and configure it to use a third-party integration tool. Ensure that your team members add their SMS/phone numbers to the external tool.
 C. Ensure that your team members set their SMS/phone numbers in their Stackdriver Profile. Select the SMS notification option for each alerting policy and then select the appropriate SMS/phone numbers from the list.
 D. Configure a Slack notification for each alerting policy. Set up a Slack-to-SMS integration to send SMS messages when Slack messages are received. Ensure that your team members add their SMS/phone numbers to the external integration.
-```
+
 
 ### Feedback
 Ans: C
