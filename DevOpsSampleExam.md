@@ -1833,10 +1833,10 @@ B. Install the Stackdriver Error Reporting library for Python, and then run your
 
 **C. Install the Stackdriver Error Reporting library for Python, and then run your code on App Engine flexible environment.**
 
-**D. Use the Stackdriver Error Reporting API to write errors from your application to ReportedErrorEvent, and then generate log entries with properly formatted error messages in Stackdriver Logging.**
+D. Use the Stackdriver Error Reporting API to write errors from your application to ReportedErrorEvent, and then generate log entries with properly formatted error messages in Stackdriver Logging.
 
 ### Feedback
-Ans: D
+Ans: C
 
 "Customization" is key
 
@@ -1861,15 +1861,21 @@ Error Reporting is automatically enabled for App Engine flexible environment app
 ## Q65
 
 ```
-You need to define Service Level Objectives (SLOs) for a high-traffic multi-region web application. Customers expect the application to always be available and have fast response times. Customers are currently happy with the application performance and availability. Based on current measurement, you observe that the
-90
-percentile of latency is 120ms and the 95
-percentile of latency is 275ms over a 28-day window. What latency SLO would you recommend to the team to th th publish?
-A. 90 percentile ג€" 100ms th 95 percentile ג€" 250ms th
-B. 90 percentile ג€" 120ms th 95 percentile ג€" 275ms th
-C. 90 percentile ג€" 150ms th 95 percentile ג€" 300ms th
-D. 90 percentile ג€" 250ms th 95 percentile ג€" 400ms th
+You need to define Service Level Objectives (SLOs) for a high-traffic multi-region web application. 
+Customers expect the application to always be available and have fast response times. 
+Customers are currently happy with the application performance and availability. 
+Based on current measurement, you observe that the 90 percentile of latency is 120ms
+ and the 95 percentile of latency is 275ms over a 28-day window. 
+What latency SLO would you recommend to the team to th th publish?
 ```
+
+A. 90 percentile 100 ms th 95 percentile 250 ms th
+
+B. 90 percentile 120 ms th 95 percentile 275 ms th
+
+**C. 90 percentile 150 ms th 95 percentile 300 ms th**
+
+D. 90 percentile 250 ms th 95 percentile 400 ms th
 
 ### Feedback
 Ans: C
@@ -1889,12 +1895,15 @@ The development team deploys new releases of the service multiple times a week.
 If a major incident causes the service to miss its SLO,
  you want the development team to shift its focus from working on features to improving service reliability.
 What should you do before a major incident occurs?
+```
 
 A. Develop an appropriate error budget policy in cooperation with all service stakeholders.
+
 B. Negotiate with the product team to always prioritize service reliability over releasing new features.
+
 C. Negotiate with the development team to reduce the release frequency to no more than once a week.
+
 D. Add a plugin to your Jenkins pipeline that prevents new releases whenever your service is out of SLO.
-```
 
 ### Feedback
 Ans: A
