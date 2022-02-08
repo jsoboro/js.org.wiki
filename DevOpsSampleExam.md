@@ -1746,6 +1746,7 @@ Initial troubleshooting reveals:
 ✑ Requests for content from the CloudSQL database and images from Cloud Storage show the same high latency.
 ✑ No changes were made to the website around the time the latency increased.
 ✑ There is no increase in the number of errors to the users.
+
 You expect another spike in website traffic in the coming days and want to make sure users don't experience latency. 
 What should you do?
 ```
@@ -1756,7 +1757,7 @@ B. Enable high availability on the CloudSQL instances.
 
 C. Move the application from App Engine to Compute Engine.
 
-D. Modify the App Engine configuration to have additional idle instances.
+**D. Modify the App Engine configuration to have additional idle instances.**
 
 ### Feedback
 Ans: D
@@ -1779,12 +1780,16 @@ Your application runs on Google Cloud Platform (GCP).
 You need to implement Jenkins for deploying application releases to GCP. 
 You want to streamline the release process, lower operational toil, and keep user data secure. 
 What should you do?
+```
 
 A. Implement Jenkins on local workstations.
+
 B. Implement Jenkins on Kubernetes on-premises.
+
 C. Implement Jenkins on Google Cloud Functions.
-D. Implement Jenkins on Compute Engine virtual machines.
-```
+
+**D. Implement Jenkins on Compute Engine virtual machines.**
+
 
 ### Feedback
 Ans: D
@@ -1794,12 +1799,18 @@ Ans: D
 ## Q63
 
 ```
-You are working with a government agency that requires you to archive application logs for seven years. You need to configure Stackdriver to export and store the logs while minimizing costs of storage. What should you do?
-A. Create a Cloud Storage bucket and develop your application to send logs directly to the bucket.
-B. Develop an App Engine application that pulls the logs from Stackdriver and saves them in BigQuery.
-C. Create an export in Stackdriver and configure Cloud Pub/Sub to store logs in permanent storage for seven years.
-D. Create a sink in Stackdriver, name it, create a bucket on Cloud Storage for storing archived logs, and then select the bucket as the log export destination.
+You are working with a government agency that requires you to archive application logs for seven years. 
+You need to configure Stackdriver to export and store the logs while minimizing costs of storage. 
+What should you do?
 ```
+
+A. Create a Cloud Storage bucket and develop your application to send logs directly to the bucket.
+
+B. Develop an App Engine application that pulls the logs from Stackdriver and saves them in BigQuery.
+
+C. Create an export in Stackdriver and configure Cloud Pub/Sub to store logs in permanent storage for seven years.
+
+**D. Create a sink in Stackdriver, name it, create a bucket on Cloud Storage for storing archived logs, and then select the bucket as the log export destination.**
 
 ### Feedback
 Ans: D
@@ -1807,19 +1818,25 @@ Ans: D
 ### Reference
 - https://cloud.google.com/logging/docs/routing/overview
 
+
 ## Q64
 
 ```
-You support a trading application written in Python and hosted on App Engine flexible environment. You want to customize the error information being sent to
-Stackdriver Error Reporting. What should you do?
-A. Install the Stackdriver Error Reporting library for Python, and then run your code on a Compute Engine VM.
-B. Install the Stackdriver Error Reporting library for Python, and then run your code on Google Kubernetes Engine.
-C. Install the Stackdriver Error Reporting library for Python, and then run your code on App Engine flexible environment.
-D. Use the Stackdriver Error Reporting API to write errors from your application to ReportedErrorEvent, and then generate log entries with properly formatted error messages in Stackdriver Logging.
+You support a trading application written in Python and hosted on App Engine flexible environment. 
+You want to customize the error information being sent to Stackdriver Error Reporting. 
+What should you do?
 ```
 
+A. Install the Stackdriver Error Reporting library for Python, and then run your code on a Compute Engine VM.
+
+B. Install the Stackdriver Error Reporting library for Python, and then run your code on Google Kubernetes Engine.
+
+**C. Install the Stackdriver Error Reporting library for Python, and then run your code on App Engine flexible environment.**
+
+**D. Use the Stackdriver Error Reporting API to write errors from your application to ReportedErrorEvent, and then generate log entries with properly formatted error messages in Stackdriver Logging.**
+
 ### Feedback
-Ans: C
+Ans: D
 
 "Customization" is key
 
@@ -1838,6 +1855,8 @@ Error Reporting is automatically enabled for App Engine flexible environment app
 ### Reference
 - https://cloud.google.com/error-reporting/docs/setup/python
 - https://cloud.google.com/error-reporting/docs/setup/app-engine-flexible-environment#examples_using_the_instrumentation_libraries
+- https://cloud.google.com/error-reporting/docs/formatting-error-messages
+- https://cloud.google.com/error-reporting/docs/reference/libraries#client-libraries-install-python
 
 ## Q65
 
