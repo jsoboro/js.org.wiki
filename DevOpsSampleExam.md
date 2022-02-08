@@ -2132,12 +2132,19 @@ availability = good time / total time.
 ## Q75
 
 ```
-You have an application running in Google Kubernetes Engine. The application invokes multiple services per request but responds too slowly. You need to identify which downstream service or services are causing the delay. What should you do?
-A. Analyze VPC flow logs along the path of the request.
-B. Investigate the Liveness and Readiness probes for each service.
-C. Create a Dataflow pipeline to analyze service metrics in real time.
-D. Use a distributed tracing framework such as OpenTelemetry or Stackdriver Trace.
+You have an application running in Google Kubernetes Engine. 
+The application invokes multiple services per request but responds too slowly. 
+You need to identify which downstream service or services are causing the delay. 
+What should you do?
 ```
+
+A. Analyze VPC flow logs along the path of the request.
+
+B. Investigate the Liveness and Readiness probes for each service.
+
+C. Create a Dataflow pipeline to analyze service metrics in real time.
+
+**D. Use a distributed tracing framework such as OpenTelemetry or Stackdriver Trace.**
 
 ### Feedback
 Ans: D, OpenTelemetry 
@@ -2152,12 +2159,15 @@ You are creating and assigning action items in a postmodern for an outage.
 The outage is over, but you need to address the root causes. 
 You want to ensure that your team handles the action items quickly and efficiently. 
 How should you assign owners and collaborators to action items?
-
-A. Assign one owner for each action item and any necessary collaborators.
-B. Assign multiple owners for each item to guarantee that the team addresses items quickly.
-C. Assign collaborators but no individual owners to the items to keep the postmortem blameless.
-D. Assign the team lead as the owner for all action items because they are in charge of the SRE team.
 ```
+
+**A. Assign one owner for each action item and any necessary collaborators.**
+
+B. Assign multiple owners for each item to guarantee that the team addresses items quickly.
+
+C. Assign collaborators but no individual owners to the items to keep the postmortem blameless.
+
+D. Assign the team lead as the owner for all action items because they are in charge of the SRE team.
 
 ### Feedback
 Ans: A
@@ -2183,32 +2193,35 @@ Your development team has created a new version of their service's API.
 You need to deploy the new versions of the API with the least disruption
  to third-party developers and end users of third-party installed applications. 
 What should you do?
+```
 
-A. Introduce the new version of the API. 
+**A. Introduce the new version of the API. 
 Announce deprecation of the old version of the API. 
 Deprecate the old version of the API. 
 Contact remaining users of the old API. 
 Provide best effort support to users of the old API. 
-Turn down the old version of the API.
+Turn down the old version of the API.**
+
 B. Announce deprecation of the old version of the API. 
 Introduce the new version of the API. 
 Contact remaining users on the old API. 
 Deprecate the old version of the API. 
 Turn down the old version of the API. 
 Provide best effort support to users of the old API.
+
 C. Announce deprecation of the old version of the API. 
 Contact remaining users on the old API. 
 Introduce the new version of the API. 
 Deprecate the old version of the API. 
 Provide best effort support to users of the old API. 
 Turn down the old version of the API.
+
 D. Introduce the new version of the API. 
 Contact remaining users of the old API. 
 Announce deprecation of the old version of the API. 
 Deprecate the old version of the API. 
 Turn down the old version of the API. 
 Provide best effort support to users of the old API.
-```
 
 ### Feedback
 Ans: A
@@ -2222,12 +2235,19 @@ Hence Introduction --> Announce Deprecation --> Deprecate --> Best effort suppor
 ## Q78
 
 ```
-You are running an application on Compute Engine and collecting logs through Stackdriver. You discover that some personally identifiable information (PII) is leaking into certain log entry fields. You want to prevent these fields from being written in new log entries as quickly as possible. What should you do?
-A. Use the filter-record-transformer Fluentd filter plugin to remove the fields from the log entries in flight.
-B. Use the fluent-plugin-record-reformer Fluentd output plugin to remove the fields from the log entries in flight.
-C. Wait for the application developers to patch the application, and then verify that the log entries are no longer exposing PII.
-D. Stage log entries to Cloud Storage, and then trigger a Cloud Function to remove the fields and write the entries to Stackdriver via the Stackdriver Logging API.
+You are running an application on Compute Engine and collecting logs through Stackdriver. 
+You discover that some personally identifiable information (PII) is leaking into certain log entry fields. 
+You want to prevent these fields from being written in new log entries as quickly as possible. 
+What should you do?
 ```
+
+**A. Use the filter-record-transformer Fluentd filter plugin to remove the fields from the log entries in flight.**
+
+B. Use the fluent-plugin-record-reformer Fluentd output plugin to remove the fields from the log entries in flight.
+
+C. Wait for the application developers to patch the application, and then verify that the log entries are no longer exposing PII.
+
+D. Stage log entries to Cloud Storage, and then trigger a Cloud Function to remove the fields and write the entries to Stackdriver via the Stackdriver Logging API.
 
 ### Feedback
 Ans: A
@@ -2256,12 +2276,21 @@ I think A because The fluent-plugin-record-reformer output plugin provides funct
 ## Q79
 
 ```
-You support a service that recently had an outage. The outage was caused by a new release that exhausted the service memory resources. You rolled back the release successfully to mitigate the impact on users. You are now in charge of the post-mortem for the outage. You want to follow Site Reliability Engineering practices when developing the post-mortem. What should you do?
-A. Focus on developing new features rather than avoiding the outages from recurring.
-B. Focus on identifying the contributing causes of the incident rather than the individual responsible for the cause.
-C. Plan individual meetings with all the engineers involved. Determine who approved and pushed the new release to production.
-D. Use the Git history to find the related code commit. Prevent the engineer who made that commit from working on production services.
+You support a service that recently had an outage. 
+The outage was caused by a new release that exhausted the service memory resources. 
+You rolled back the release successfully to mitigate the impact on users. 
+You are now in charge of the post-mortem for the outage. 
+You want to follow Site Reliability Engineering practices when developing the post-mortem. 
+What should you do?
 ```
+
+A. Focus on developing new features rather than avoiding the outages from recurring.
+
+**B. Focus on identifying the contributing causes of the incident rather than the individual responsible for the cause.**
+
+C. Plan individual meetings with all the engineers involved. Determine who approved and pushed the new release to production.
+
+D. Use the Git history to find the related code commit. Prevent the engineer who made that commit from working on production services.
 
 ### Feedback
 Ans: B
@@ -2276,14 +2305,19 @@ When analyzing the application's error budget over the previous six months,
  you notice that the application has never consumed more than 5% of its error budget in any given time window. 
 You hold a Service Level Objective (SLO) review with business stakeholders and confirm that the SLO is set appropriately. 
 You want your application's SLO to more closely reflect its observed reliability. 
-What steps can you take to further that goal while balancing velocity, reliability, and business needs? (Choose two.)
+What steps can you take to further that goal while balancing velocity, reliability, and business needs? 
+(Choose two.)
+```
 
 A. Add more serving capacity to all of your application's zones.
-B. Have more frequent or potentially risky application releases.
+
+**B. Have more frequent or potentially risky application releases.**
+
 C. Tighten the SLO match the application's observed reliability.
-D. Implement and measure additional Service Level Indicators (SLIs) for the application.
+
+**D. Implement and measure additional Service Level Indicators (SLIs) for the application.**
+
 E. Announce planned downtime to consume more error budget, and ensure that users are not depending on a tighter SLO.
-```
 
 ### Feedback
 I would go for B+D:
@@ -2300,18 +2334,23 @@ I would go for B+D:
 
 ```
 You support a service with a well-defined Service Level Objective (SLO). 
-Over the previous 6 months, your service has consistently met its SLO and customer satisfaction has been consistently high. 
+Over the previous 6 months, your service has consistently met its SLO
+ and customer satisfaction has been consistently high. 
 Most of your service's operations tasks are automated and few repetitive tasks occur frequently. 
 You want to optimize the balance between reliability and deployment velocity
  while following site reliability engineering best practices. 
 What should you do? (Choose two.)
+```
 
 A. Make the service's SLO more strict.
-B. Increase the service's deployment velocity and/or risk.
-C. Shift engineering time to other services that need more reliability.
+
+**B. Increase the service's deployment velocity and/or risk.**
+
+**C. Shift engineering time to other services that need more reliability.**
+
 D. Get the product team to prioritize reliability work over new features.
+
 E. Change the implementation of your Service Level Indicators (SLIs) to increase coverage.
-```
 
 ### Feedback
 BC
