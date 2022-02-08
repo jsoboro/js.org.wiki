@@ -2030,7 +2030,7 @@ You want to resolve the incident while following Site Reliability Engineering pr
 What should you do first?
 ```
 
-A. Reroute the user traffic from the affected region to other regions that don't report issues.
+**A. Reroute the user traffic from the affected region to other regions that don't report issues.**
 
 B. Use Stackdriver Monitoring to check for a spike in CPU or memory usage for the affected region.
 
@@ -2053,13 +2053,17 @@ Look into the error logs later.
 You are writing a postmortem for an incident that severely affected users. 
 You want to prevent similar incidents in the future. 
 Which two of the following sections should you include in the postmortem? (Choose two.)
-
-A. An explanation of the root cause of the incident.
-B. A list of employees responsible for causing the incident
-C. A list of action items to prevent a recurrence of the incident
-D. Your opinion of the incident's severity compared to past incidents
-E. Copies of the design documents for all the services impacted by the incident
 ```
+
+**A. An explanation of the root cause of the incident.**
+
+B. A list of employees responsible for causing the incident
+
+**C. A list of action items to prevent a recurrence of the incident**
+
+D. Your opinion of the incident's severity compared to past incidents
+
+E. Copies of the design documents for all the services impacted by the incident
 
 ### Feedback
 AC
@@ -2073,15 +2077,18 @@ AC
 You are ready to deploy a new feature of a web-based application to production. 
 You want to use Google Kubernetes Engine (GKE) to perform a phased rollout to half of the web server pods.
 What should you do?
-
-A. Use a partitioned rolling update.
-B. Use Node taints with NoExecute.
-C. Use a replica set in the deployment specification.
-D. Use a stateful set with parallel pod management policy.
 ```
 
+**A. Use a partitioned rolling update.**
+
+B. Use Node taints with NoExecute.
+
+C. Use a replica set in the deployment specification.
+
+D. Use a stateful set with parallel pod management policy.
+
 ### Feedback
-Ans: A?
+Ans: A
 
 partition rollout only works if the workload is stateful.
 
@@ -2096,23 +2103,29 @@ You are responsible for the reliability of a high-volume enterprise application.
 A large number of users report that an important subset of the application's functionality
  `" a data intensive reporting feature `" is consistently failing with an HTTP 500 error. 
 When you investigate your application's dashboards,
- you notice a strong correlation between the failures and a metric
- that represents the size of an internal queue used for generating reports. 
+ you notice a strong correlation between the failures
+ and a metric that represents the size of an internal queue used for generating reports. 
 You trace the failures to a reporting backend that is experiencing high I/O wait times. 
 You quickly fix the issue by resizing the backend's persistent disk (PD). 
 How you need to create an availability Service Level Indicator (SLI) for the report generation feature. 
 How would you define it?
+```
 
 A. As the I/O wait times aggregated across all report generation backends
-B. As the proportion of report generation requests that result in a successful response
+
+**B. As the proportion of report generation requests that result in a successful response**
+
 C. As the application's report generation queue size compared to a known-good threshold
+
 D. As the reporting backend PD throughout capacity compared to a known-good threshold
-```
+
+
 
 ### Feedback
 Ans: B
 
 The question is: "create an availability SLI for the report generation feature." => availability.
+availability = good time / total time.
 
 ### Reference
 
