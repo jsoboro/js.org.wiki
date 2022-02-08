@@ -1716,7 +1716,7 @@ You want to prepare the application for the upcoming busy season.
 What should you do first to prepare for the busy season?
 ```
 
-A. Load teat the application to profile its performance for scaling.
+**A. Load teat the application to profile its performance for scaling.**
 
 B. Enable AutoScaling on the production clusters, in case there is growth.
 
@@ -1748,12 +1748,15 @@ Initial troubleshooting reveals:
 ✑ There is no increase in the number of errors to the users.
 You expect another spike in website traffic in the coming days and want to make sure users don't experience latency. 
 What should you do?
+```
 
 A. Upgrade the GCS buckets to Multi-Regional.
+
 B. Enable high availability on the CloudSQL instances.
+
 C. Move the application from App Engine to Compute Engine.
+
 D. Modify the App Engine configuration to have additional idle instances.
-```
 
 ### Feedback
 Ans: D
