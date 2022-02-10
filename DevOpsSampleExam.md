@@ -2106,7 +2106,7 @@ When you investigate your application's dashboards,
  and a metric that represents the size of an internal queue used for generating reports. 
 You trace the failures to a reporting backend that is experiencing high I/O wait times. 
 You quickly fix the issue by resizing the backend's persistent disk (PD). 
-How you need to create an availability Service Level Indicator (SLI) for the report generation feature. 
+Now you need to create an availability Service Level Indicator (SLI) for the report generation feature. 
 How would you define it?
 ```
 
