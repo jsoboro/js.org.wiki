@@ -282,7 +282,7 @@ C. Integrate a code linting tool to validate coding standards before any code is
 
 D. Require developers to run automated integration tests on their local development environments before release.
 
-**E. Configure a CI server. Add a suite of unit tests to your code and have your CI server run them on commit and verify any changes. **
+**E. Configure a CI server. Add a suite of unit tests to your code and have your CI server run them on commit and verify any changes.**
 
 
 ### Feedback
