@@ -305,8 +305,7 @@ You need to provide a secure solution that requires the least amount of configur
 How would you implement the solution on GCP?
 ```
 
-**A. - Deploy the Stackdriver logging agent to the application servers.
-- Give the developers the IAM Logs Viewer role to access Stackdriver and view logs.**
+**A. - Deploy the Stackdriver logging agent to the application servers. - Give the developers the IAM Logs Viewer role to access Stackdriver and view logs.**
 
 B. - Deploy the Stackdriver logging agent to the application servers. 
 - Give the developers the IAM Logs Private Logs Viewer role to access Stackdriver and view logs.
