@@ -213,9 +213,9 @@ What is the Google-recommended way of calculating this SLI?
 
 A. Bucketize the request latencies into ranges, and then compute the percentile at 100 ms.
 
-**B. Bucketize the request latencies into ranges, and then compute the median and 90th percentiles.**
+B. Bucketize the request latencies into ranges, and then compute the median and 90th percentiles.
 
-C. Count the number of home page requests that load in under 100 ms, and then divide by the total number of home page requests.
+**C. Count the number of home page requests that load in under 100 ms, and then divide by the total number of home page requests.**
 
 D. Count the number of home page request that load in under 100 ms, and then divide by the total number of all web application requests.
 
