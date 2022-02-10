@@ -1689,7 +1689,7 @@ B. Create an incident report for each of the alerts.
 
 C. Distribute the alerts to engineers in different time zones.
 
-D. Redefine the related Service Level Objective so that the error budget is not exhausted.
+**D. Redefine the related Service Level Objective so that the error budget is not exhausted.**
 
 ### Feedback
 D
