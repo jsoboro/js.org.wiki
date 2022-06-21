@@ -7,6 +7,7 @@
 * [[OS/Container|OS-Container]]
 * [[Network|Network]]
 * [[Storage|Storage]]
+* [[Agile Project|agile-project]]
 
 </details>
 <details open><summary>GCP DevOps Engineer</summary>
